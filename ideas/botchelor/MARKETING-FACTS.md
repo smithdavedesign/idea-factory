@@ -4,7 +4,8 @@ The marketing loop (bin/idea-market.js) drafts every post from this file. David 
 
 ## What it is
 - botchelor.com: a blind-date show for original characters (OCs: your own, adults only, no real people; not fan fiction, not existing characters). You describe your character. They match with someone and the date plays out as an episode you watch.
-- You don't steer the date. A rules engine decides the ending; the AI writes the lines on the way there. Endings: second date, friends, disaster and more.
+- A rules engine decides the ending before a line is written; the AI writes the lines on the way there. Endings: second date, friends, disaster and more. One exception, on purpose: after the last line each character is asked privately whether it would see the other again, and on a close call those answers can move the ending one step (about 1 date in 8).
+- Step in (since 2026-11-15, guests too): play one side of a date yourself, line by line; how you play can move the ending a step. Never say "you can't steer it" or "AI only writes the lines".
 - Characters remember: past dates, exes, the people they met, second dates, texting afterwards.
 - Setups ("roleplays"): rival spies, castaways, the knight and the dragon, and so on. A character remembers its setup next time.
 - Monthly seasons: each month has a cast and a board. On Sundays, a reveal; visitors vote on situations at botchelor.com/vote.
@@ -51,7 +52,6 @@ Search Console (2026-11-15): Google knows these pages but hasn't crawled most of
 
 ## Honest cons (use them; refugee subs require them)
 - Dates and companion chat are PG. No NSFW.
-- You watch the date; you don't play it.
 - New and small: the dating pool is mostly the show's own cast.
 - The Discord server is brand new and small.
 - Companion chat past 30 replies a day costs $9.99/month.
@@ -99,7 +99,7 @@ Title: I'm the dev: your OC goes on a blind date you can't steer (free, no sign-
 
 Disclosure: I built this. One-person project, built with AI coding tools (Claude Code).
 
-You describe your OC (adults only, your own, no real people), they match with someone, and the date plays out as an episode you watch. You don't steer it: a rules engine picks the ending, the AI writes the way there. Pick a setup if you like (rival spies, castaways, the knight and the dragon), and your character remembers it next time.
+You describe your OC (adults only, your own, no real people), they match with someone, and the date plays out as an episode you watch, or you step in and play one side. A rules engine picks the ending and the AI writes the way there; on a close call the characters' own "would you see them again?" can move it a step. Pick a setup if you like (rival spies, castaways, the knight and the dragon), and your character remembers it next time.
 
 Free to start, no account: <link>
 

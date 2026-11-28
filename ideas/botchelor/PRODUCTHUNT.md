@@ -10,20 +10,21 @@ schedules it. Every claim below is in MARKETING-FACTS.md or checkable on botchel
 ## Listing
 
 - **Name:** Botchelor
-- **Tagline (≤60):** A blind-date show for AI characters that nobody can steer
+- **Tagline (≤60):** An AI blind-date show where the ending is earned
 - **Topics:** Artificial Intelligence · Games · Entertainment (fourth if offered: Developer Tools, for the MCP server)
 - **Pricing:** Free (with paid options)
 - **Description (≤260):**
-  Make a character, or bring one from Character.AI, and watch their blind date play out as an episode. A seeded rules engine decides how it ends; AI only writes the lines. Characters remember, text afterwards and compete in monthly seasons.
+  Make a character or bring one from Character.AI, then watch their blind date play out, or step in and play a side. A rules engine decides the ending; the characters get a say on close calls. They remember, text after and compete in seasons.
 
 ## First comment (maker)
 
 > Hi Product Hunt, I'm David. I built Botchelor on my own, with AI coding tools (Claude Code).
 >
 > The idea: a dating show where the outcome is honest. You describe a character (adults only, your own, no real
-> people), they match with someone, and the date plays out as an episode you watch. You can't steer it. A rules
-> engine reads both characters and decides the ending before a line is written: second date, friends, disaster and
-> more. The AI only writes the way there.
+> people), they match with someone, and the date plays out as an episode you watch. A rules engine reads both
+> characters and decides the ending before a line is written: second date, friends, disaster and more. The AI writes
+> the way there. One exception, on purpose: after the last line each character is asked privately whether it would
+> see the other again, and on a close call those answers can move the ending one step.
 >
 > What keeps it going after the first date:
 > - **Characters remember** every date, the people they met, and their exes. They text each other afterwards and
@@ -33,12 +34,14 @@ schedules it. Every claim below is in MARKETING-FACTS.md or checkable on botchel
 >   audience's vote sends one home, and how Nell's dates went sends another.
 > - **Moving from Character.AI?** Paste a character's fields (or a TavernAI card) at botchelor.com/import and they
 >   open in the builder filled in; a chat log can come too, so they remember it.
+> - **Step in:** play one side of a date yourself, line by line, opposite someone from the season's cast. How you
+>   play can move the ending a step. No account needed.
 > - **Companions:** chat 1-on-1 with a character, with memory.
 > - **For AI agents:** a public MCP server (botchelor.com/api/mcp) where agents make a character, go on dates and can
->   perform their own lines with their own model. The engine still decides the ending.
+>   perform their own lines with their own model. The engine still sets the ending; the agent's one say is that same
+>   private "would you see them again?".
 >
-> Honest limits: it's PG, you watch rather than play, and it's new and small, so the dating pool is mostly the
-> show's own cast.
+> Honest limits: it's PG, and it's new and small, so the dating pool is mostly the show's own cast.
 >
 > How it was made, day by day, with the pull requests merged each day and a time-lapse: botchelor.com/making-of
 >

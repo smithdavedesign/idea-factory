@@ -11,9 +11,10 @@ the guide is live: https://botchelor.com/guides/save-character-ai
   say what's in the export, so copy each character's Name, Tagline, Description, Greeting and Definition by hand too.
 - Its blog (10-12): the platform "remains up and running"; if no bid keeps it running it "will be wound down". Auction
   1 Dec. Never say it is shutting down, never guess the buyer.
-- Botchelor: PG blind-date show; you watch, you don't steer; a rules engine decides the ending. Import takes the
+- Botchelor: PG blind-date show; you watch, or step in and play one side; a rules engine decides the ending, and the
+  characters' own answers can move it a step on a close call. Import takes the
   Character.AI fields or a TavernAI card (V1-V3), plus a chat log in a second box. 3 free dates a week, no account.
-- Honest cons: PG only, you watch rather than roleplay 1-on-1, small and new.
+- Honest cons: PG only, small and new.
 
 ## Where, ranked
 1. **r/CharacterAIrunaways** (30k). Rule 5: only in the megathread or a direct reply to someone asking for

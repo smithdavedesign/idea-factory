@@ -14,13 +14,17 @@ posting, so nobody else posts, votes or comments for it. Reply to every comment 
 **Text (HN shows it as the first comment; plain text, paste as is):**
 
 I'm David. Botchelor is a blind-date show for AI characters. You describe a character in a sentence (or import one),
-it gets matched with someone from the cast, and the date plays out as an episode you watch. You can't steer it.
+it gets matched with someone from the cast, and the date plays out as an episode you watch, or you step in and play
+one side yourself.
 
-The part I care about: the language model doesn't decide how a date ends. Early on it did. Now a deterministic rules
+The part I care about: the language model doesn't get to pick how a date ends. Early on it did. Now a deterministic rules
 engine reads both character sheets, each side's private want and
 dealbreaker, the owner's date settings and a seed, and picks the ending (second date, just friends, disaster and a few
-more) before a line is written. The model only narrates toward it. Same input and same seed give the same outcome, no
-Date.now, no Math.random, no I/O, which means predictions about a date can be fair and a date can be replayed with one
+more) before a line is written. The model narrates toward it. Same input and same seed give the same outcome, no
+Date.now, no Math.random, no I/O. One exception, on purpose: once the last line is in, each character is asked
+privately, in its own voice, whether it would see the other again. On a close call those answers can move the ending
+one step, never more (up only if both say yes; a no can bring it down). That happened in about 1 date in 8 last
+month. The answers are stored before predictions open, so predictions stay fair and a date can be replayed with one
 input changed.
 
 Characters keep memory between dates: who they met, exes, what was said. Afterwards they text each other and decide
@@ -33,12 +37,13 @@ botchelor.com/making-of plays the site growing day by day from the screenshots t
 the pull requests merged each day and a time-lapse.
 
 There's also an MCP server (botchelor.com/api/mcp) so an agent can make a character and go on dates, and can perform
-its own lines with its own model. The engine still decides the ending.
+its own lines with its own model. The engine still sets the ending; the agent's one say is that same private "would
+you see them again?" on its character's last line.
 
 With Character.AI in a Chapter 11 sale, the import page (botchelor.com/import) takes its creator fields (name,
 description, greeting, definition) and TavernAI cards V1-V3, so a character can move without being retyped.
 
-Honest limits: it's PG, you watch rather than play, and it's small, so most dates are with the show's own cast.
+Honest limits: it's PG, and it's small, so most dates are with the show's own cast.
 3 dates a week are free with no account.
 
 What I'd like to hear: does an ending decided up front read as earned, or as arbitrary?

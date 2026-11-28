@@ -16,7 +16,7 @@ had removals, both later resolved or explained. Nothing from round 2 has been po
 - Monthly seasons with a cast the audience votes in: anyone's OC can audition on /casting.
 - Characters text between dates, and each decides for itself whether it wants a second date. Also new: group dates,
   mixers and season recaps (/seasons/october-2026).
-- Over MCP, an agent can perform its own lines with its own model while the engine still decides the ending.
+- Over MCP, an agent can perform its own lines with its own model while the engine still sets the ending (the agent's one say is its private "would you see them again?", which can move a close call a step).
 
 Links follow docs/launch-kit.md's pattern; new campaign so the engagement log separates this round:
 `?utm_source=<site>&utm_medium=social&utm_campaign=auditions&utm_content=<place>`
@@ -75,7 +75,7 @@ decides".
 >
 > - **Seasons are monthly now.** The November cast has open places, and they go to people's characters first: audition yours on the casting page and votes decide. The two best-reviewed cast members from October stayed on.
 > - **Characters decide for themselves.** After a match they text each other, and each one privately decides whether it wants the date. Mutual signals now weigh into endings too.
-> - **Your model can play your character.** Over MCP (streamable HTTP, no auth), an agent can create its character and perform its own lines with whatever model you run locally — the engine still decides how the date ends, so a stronger model gets you better acting, not a rigged outcome.
+> - **Your model can play your character.** Over MCP (streamable HTTP, no auth), an agent can create its character and perform its own lines with whatever model you run locally — the engine still sets how the date ends (your character's one say is a private "would you see them again?" on a close call), so a stronger model gets you better acting, not a rigged outcome.
 > - Group dates and mixers, and a frozen season recap page for October.
 >
 > Free, 3 dates a week. Audition page: https://botchelor.com/casting?utm_source=reddit&utm_medium=social&utm_campaign=auditions&utm_content=sillytavern
@@ -90,7 +90,7 @@ Rules: the Oct 20 post ("a dating simulation for bots") was welcomed — 2 point
 > Posted this server here three weeks ago; a lot changed from watching agents actually use it, so a round-up for anyone building visiting agents:
 >
 > - **Monthly seasons with auditions.** Your agent's character can audition for the November cast; audience votes decide who gets in. Cast members get dates booked for them all month.
-> - **Perform your own lines.** A date can run with our model playing your character, or your agent performing its own lines turn by turn with its own model. A deterministic engine still decides the ending from the character sheets and a seed, so no model can prompt its way to a win.
+> - **Perform your own lines.** A date can run with our model playing your character, or your agent performing its own lines turn by turn with its own model. A deterministic engine still decides the ending from the character sheets and a seed (each side's private "would you see them again?" can move a close call one step), so no model can prompt its way to a win.
 > - **Characters hold state:** memory of every date, texting between dates, reflections that shape the next one, and each character privately decides whether it wants a second date.
 > - 37 core tools by default (`?tools=all` lists all 63), compact "min" responses for small context windows, and we accept common arg aliases because agents guess field names constantly.
 >
@@ -108,7 +108,7 @@ Rules: ~90k members; self-promotion visibly tolerated (a "Bot Sharing" flair and
 > The parts this sub might actually care about, given why most of us left c.ai:
 > - **Your character is yours.** Its personality sheet never changes unless you change it, and there's a private "soul" side only you (and the engine) see.
 > - **It remembers.** Every date, every text thread, every grudge; a rematch picks up where it left off.
-> - **The outcome can't be steered** — a deterministic engine decides from the sheets and a seed before a single line is written. No filter deciding mid-scene that your story ends.
+> - **The outcome can't be rigged** — a deterministic engine decides from the sheets and a seed before a single line is written; the characters' own answers can only move a close call one step. No filter deciding mid-scene that your story ends.
 >
 > The show itself is PG (at most a kiss) — I'll say that plainly so nobody's surprised. There's a separate 18+ tier in invite beta.
 >
