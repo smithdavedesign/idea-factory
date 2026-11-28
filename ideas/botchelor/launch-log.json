@@ -843,6 +843,20 @@
       "postUrl": "https://www.threads.com/@botchelor/post/DgIg1TdGjyA",
       "postedAt": "2026-11-24T17:40:20.048Z",
       "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #138 on his phone; link tagged utm_content=threads."
+    },
+    {
+      "channel": "r/AI_Agents (Weekly Thread: Project Display)",
+      "url": "https://www.reddit.com/r/AI_Agents/",
+      "postUrl": null,
+      "postedAt": "2026-11-28T19:44:52.954Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #140 on his phone; link tagged utm_content=ai_agents_weekly."
+    },
+    {
+      "channel": "Threads",
+      "url": null,
+      "postUrl": "https://www.threads.com/@botchelor/post/DgTCZMOk_H0",
+      "postedAt": "2026-11-28T19:46:01.020Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #142 on his phone; link tagged utm_content=threads."
     }
   ]
 }

@@ -6,7 +6,7 @@
     "summary": "A fun, weekend-buildable concept, but there is no evidence anyone wants a watch-only AI date for their OC or would pay for it, and moderation plus companion-chatbot and contest-law exposure is heavy for a near-zero-overhead owner. The only reachable audience (pro-AI OC roleplayers) is narrow and may skew young or NSFW.",
     "at": "2026-10-13T08:55:27.449Z"
   },
-  "updatedAt": "2026-11-28T19:10:35.141Z",
+  "updatedAt": "2026-11-28T19:54:43.987Z",
   "ownerApproved": true,
   "ownerDecision": {
     "decision": "build",
@@ -70,14 +70,14 @@
         "owner": "david",
         "label": "Launch posted",
         "done": true,
-        "evidence": "118 posts logged"
+        "evidence": "120 posts logged"
       },
       {
         "id": "firstUser",
         "owner": "david",
         "label": "First user or signup",
         "done": true,
-        "evidence": "2 active users"
+        "evidence": "3 active users"
       },
       {
         "id": "firstDollar",
@@ -96,7 +96,7 @@
     "total": 10,
     "buyer": "An adult (18+) who has written an original character and already roleplays it with AI, e.g. a regular in the r/CharacterAI or r/SillyTavernAI subreddits or an AI-roleplay Discord such as the Shapes Inc server; not art-first OC communities, which reject AI. No named individual or community size is verified.",
     "price": "$4 once",
-    "updatedAt": "2026-11-28T19:10:35.141Z"
+    "updatedAt": "2026-11-28T19:54:43.987Z"
   },
   "revenue": {
     "mrr": 0,
@@ -150,23 +150,23 @@
     "M4"
   ],
   "funnel": {
-    "at": "2026-11-25T11:41:57.655Z",
+    "at": "2026-11-28T19:54:43.987Z",
     "d7": {
-      "visit": 920,
+      "visit": 970,
       "signup": 0,
-      "activate": 2,
+      "activate": 3,
       "checkout": 0
     },
     "prev7": {
-      "visit": 190,
+      "visit": 375,
       "signup": 0,
       "activate": 0,
       "checkout": 0
     },
     "all": {
-      "visit": 1211,
+      "visit": 1360,
       "signup": 0,
-      "activate": 2,
+      "activate": 3,
       "checkout": 0
     },
     "seen": {
@@ -177,7 +177,7 @@
     "referrers7d": [
       {
         "host": "direct",
-        "visitors": 883
+        "visitors": 935
       },
       {
         "host": "reddit.com",
@@ -185,17 +185,18 @@
       },
       {
         "host": "m.facebook.com",
-        "visitors": 11
+        "visitors": 10
       },
       {
         "host": "google.com",
-        "visitors": 7
+        "visitors": 9
       },
       {
         "host": "facebook.com",
-        "visitors": 6
+        "visitors": 4
       }
-    ]
+    ],
+    "burst7d": 592
   },
   "growth": {
     "stage": "launch",
