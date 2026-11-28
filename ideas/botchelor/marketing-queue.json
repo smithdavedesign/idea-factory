@@ -3648,7 +3648,7 @@
     },
     {
       "id": 144,
-      "status": "approved",
+      "status": "posted",
       "createdAt": "2026-11-28T19:44:50.333Z",
       "channel": "reply:ClaudeCode",
       "kind": "reddit",
@@ -3664,7 +3664,10 @@
       "hash": "1c90b613d4ff1f2b",
       "approvedAt": "2026-11-28T19:44:50.333Z",
       "approvedBy": "auto",
-      "error": "waiting for the next run: Reddit blocked this request (HTTP 404, a web page instead of JSON); waiting for the next run"
+      "error": "waiting for the next run: Reddit blocked this request (HTTP 404, a web page instead of JSON); waiting for the next run",
+      "postedAt": "2026-11-28T20:17:01.975Z",
+      "postUrl": null,
+      "thing": "t1_19tc0g94tunmp"
     }
   ],
   "seen": {
