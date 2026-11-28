@@ -6,7 +6,7 @@
     "summary": "Etsy shows people pay $9–$45 for pet wanted posters and cards, but review counts are not sales and ChatGPT does the pet-persona trick free. There is no channel, no named buyer, and the Oct–Dec window would be mostly gone after a test plus a build.",
     "at": "2026-10-13T08:37:03.455Z"
   },
-  "updatedAt": "2026-11-20T20:29:43.488Z",
+  "updatedAt": "2026-11-28T19:10:35.141Z",
   "ownerApproved": true,
   "ownerDecision": {
     "decision": "build",
@@ -34,22 +34,22 @@
         "id": "deployed",
         "owner": "agent",
         "label": "Live on a free tier",
-        "done": true,
-        "evidence": "https://alterpaw.1426davejobs.workers.dev"
+        "done": false,
+        "evidence": "no live URL answered yet (Vercel project via the credential broker)"
       },
       {
         "id": "legal",
         "owner": "agent",
         "label": "Privacy policy and terms pages",
-        "done": true,
-        "evidence": "live on the site"
+        "done": false,
+        "evidence": "not checked yet"
       },
       {
         "id": "launchReady",
         "owner": "agent",
         "label": "Launch-ready: SEO basics, share image, sitemap, privacy and terms live",
-        "done": true,
-        "evidence": "9/9 launch checks"
+        "done": false,
+        "evidence": "checked once it's live (the go-live build adds what's missing)"
       },
       {
         "id": "price",
@@ -88,15 +88,15 @@
       }
     ],
     "next": {
-      "id": "payments",
-      "label": "Stripe product created and mapped to the repo in RepoHQ",
-      "owner": "david"
+      "id": "deployed",
+      "label": "Live on a free tier",
+      "owner": "agent"
     },
-    "done": 7,
+    "done": 4,
     "total": 10,
     "buyer": "A dog or cat owner who posts their pet often on Instagram, TikTok or Reddit, or a friend or relative buying that owner a funny gift in the Oct–Dec gift season",
     "price": "$9 once",
-    "updatedAt": "2026-11-13T20:22:55.565Z"
+    "updatedAt": "2026-11-28T19:10:35.141Z"
   },
   "revenue": {
     "mrr": 0,
