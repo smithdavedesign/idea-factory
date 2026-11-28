@@ -3723,7 +3723,12 @@
       "t1_19t3v62glmmg4",
       "t1_19t4s4bkgdjvk",
       "t1_19t59l2afp8v7",
-      "t1_19ta9qvz42jol"
+      "t1_19ta9qvz42jol",
+      "t1_19tc4ywxhuns3",
+      "t1_19tc4sluwn1c2",
+      "t1_19tc3w02k3if8",
+      "t1_19tc3w2lt4z5t",
+      "t1_19tc3w02k3if8"
     ],
     "news": {
       "https://blog.character.ai/rss/": [
@@ -3747,7 +3752,7 @@
     "asks": []
   },
   "last": {
-    "watch": "2026-11-28T19:44:50.335Z",
+    "watch": "2026-11-28T22:48:20.349Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
@@ -3808,7 +3813,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-11-28T19:40:14.495Z",
+    "syncAt": "2026-11-28T22:48:13.755Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
@@ -3829,6 +3834,6 @@
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
     "newsAt": "2026-11-28T19:40:14.495Z",
-    "asksAt": "2026-11-28T19:40:14.495Z"
+    "asksAt": "2026-11-28T22:48:13.755Z"
   }
 }
