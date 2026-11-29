@@ -3691,7 +3691,7 @@
     },
     {
       "id": 146,
-      "status": "approved",
+      "status": "posted",
       "createdAt": "2026-11-29T16:52:39.840Z",
       "channel": "threads",
       "kind": "threads",
@@ -3707,7 +3707,17 @@
       },
       "hash": "0a9a58031ba90b50",
       "approvedAt": "2026-11-29T16:52:39.841Z",
-      "approvedBy": "auto"
+      "approvedBy": "auto",
+      "postedAt": "2026-11-29T16:53:14.529Z",
+      "postUrl": "https://www.threads.com/@botchelor/post/DgVTalxmJNH",
+      "thing": "DgVTalxmJNH",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/f69dc80c-c89c-4e64-8660-565df17038e3/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+        "ok": true,
+        "how": "attached",
+        "at": "2026-11-29T16:53:14.530Z"
+      }
     }
   ],
   "seen": {
@@ -3793,7 +3803,7 @@
     "asks": []
   },
   "last": {
-    "watch": "2026-11-29T13:50:46.067Z",
+    "watch": "2026-11-29T16:52:46.678Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
@@ -3855,7 +3865,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-11-29T13:50:42.150Z",
+    "syncAt": "2026-11-29T16:52:25.185Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
