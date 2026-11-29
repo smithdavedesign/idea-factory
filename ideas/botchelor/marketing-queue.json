@@ -3808,7 +3808,7 @@
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
     },
-    "listingsAt": "2026-11-28T19:46:34.974Z",
+    "listingsAt": "2026-11-29T19:55:27.258Z",
     "warned:draft indiehackers:2026-11-10": true,
     "warned:watch:2026-11-10": true,
     "warned:watch:2026-11-11": true,
@@ -3829,7 +3829,7 @@
       "draft ai_agents_weekly": "ok",
       "draft help-indiehackers": "ok",
       "draft help-mcp": "ok",
-      "watch": "ok",
+      "watch": "fail",
       "listings": "ok",
       "draft modelcontextprotocol": "ok",
       "draft bluesky": "ok",
@@ -3865,7 +3865,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-11-29T16:52:25.185Z",
+    "syncAt": "2026-11-29T19:54:44.779Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
@@ -3885,8 +3885,9 @@
     "warned:draft x:2026-11-22": true,
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
-    "newsAt": "2026-11-29T13:50:42.150Z",
+    "newsAt": "2026-11-29T19:54:44.779Z",
     "asksAt": "2026-11-29T19:23:51.597Z",
-    "warned:asks:2026-11-29": true
+    "warned:asks:2026-11-29": true,
+    "warned:watch:2026-11-29": true
   }
 }
