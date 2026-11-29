@@ -1,0 +1,36 @@
+{
+  "title": "tallybinder — treasurer report and audit binder from a bank CSV",
+  "repoName": "tallybinder",
+  "oneLiner": "For volunteer PTA, PTO and booster treasurers who keep books in a spreadsheet, it turns the bank CSV into a balanced monthly report and a year-end audit binder in the browser, for a proposed $39 a year instead of a $139–$550+ ledger subscription.",
+  "overlaps": "none",
+  "tags": [
+    "serious",
+    "business",
+    "one-time",
+    "reach:search",
+    "nonprofit",
+    "bookkeeping",
+    "schools"
+  ],
+  "effort": "Low",
+  "confidence": "Low",
+  "sources": [
+    "http://ptachc.org/wp-content/uploads/2011/04/AUDIT.pdf",
+    "https://moneyminder.com/pricing/",
+    "https://volocash.com/guides/best-pta-treasurer-software",
+    "https://www.trustpilot.com/review/moneyminder.com",
+    "https://www.capterra.com/p/147716/MoneyMinder/reviews/",
+    "https://www.boosterledger.com/",
+    "https://www.getmarinette.com/treasurer-spreadsheet",
+    "https://www.irs.gov/charities-non-profits/annual-electronic-filing-requirement-for-small-exempt-organizations-form-990-n-e-postcard",
+    "https://hccptaptsatampafl.ptaptsa.org/_cache/files/9/8/98217c6f-655c-459f-a4f2-bee4621e95b3/658FFE90A154168D0434B1308DEADDF9.23-24-treasurer-forms.pdf",
+    "https://moneyminder.com/blog/15-reasons-spreadsheets-dont-work-for-nonprofit-accounting/",
+    "https://test1.texags.com/forums/57/topics/3533316",
+    "https://www.Wikipedia.org/wiki/P.T.A",
+    "https://www.causeiq.com/directory/ptas-list/",
+    "https://tayfg.gumroad.com/l/free-treasurer-report",
+    "https://boosterthon.com/blog/free-pto-spreadsheet-template-monthly-bill-tracker/"
+  ],
+  "slug": "tallybinder",
+  "recordedAt": "2026-11-29T17:04:25.752Z"
+}
