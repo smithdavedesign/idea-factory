@@ -1,0 +1,56 @@
+{
+  "verdict": "pass",
+  "score": 4,
+  "summary": "Easy to build, but no treasurer has asked for it and free or cheap templates cover most of the job. At $39 a year with a June audit season, it isn't worth the reach work now.",
+  "forcingQuestions": {
+    "demand": {
+      "score": 2,
+      "evidence": "Groups pay $139–$550+ for ledgers, but no first-hand request for a bank-CSV-to-binder tool was found, and no one has paid or committed."
+    },
+    "statusQuo": {
+      "score": 4,
+      "evidence": "Spreadsheet plus paper audit file; the duty and common errors are in a 2011 council packet. Time cost is unmeasured and free templates and forms are available."
+    },
+    "specificity": {
+      "score": 3,
+      "evidence": "A new treasurer facing a handover audit is plausible (Florida form, seen in a search summary), but nobody is named or quoted and that moment falls mostly in May–August."
+    },
+    "wedge": {
+      "score": 4,
+      "evidence": "A one-page CSV reconciliation and monthly report fits in a weekend, but that part is free; the paid binder is M3 and needed in June."
+    },
+    "futureFit": {
+      "score": 3,
+      "evidence": "The audit duty persists, but ledgers already import bank files and general AI or spreadsheet tools can increasingly produce the report."
+    }
+  },
+  "premises": [
+    "Treasurers must reconcile, report and hand over an audit file: partly supported (one council, one Florida form).",
+    "Spreadsheet users find this painful enough to pay $39: no evidence.",
+    "They avoid ledgers because of price: unknown; habit or board rules are possible.",
+    "CSV-to-binder beats free templates and the $99 kit: untested.",
+    "Search will reach them: doubtful; terms look contested and volume is unmeasured.",
+    "A late-November 14-day test measures demand: no; the audit season is June–August."
+  ],
+  "alternatives": [
+    "A: free single-page CSV reconciliation and monthly report, no payment (small; measures completion only).",
+    "B: full roadmap with splits, handover file, binder, licence and state presets (large; high risk before proof).",
+    "C: $19 printable audit and handover kit tested in April–May (small; competes with free forms).",
+    "D (recommended): park, and retest in April 2027 only after finding three treasurers with real pain. No existing repo of David's to extend."
+  ],
+  "wedge": "Drop a bank CSV, enter the statement balance and outstanding items, and get a balanced-or-off-by-X reconciliation with a one-page monthly report PDF, entirely in the browser.",
+  "feasibility": {
+    "m1Weekend": true,
+    "zeroCost": true,
+    "notes": "Static TypeScript + Vite, Papa Parse, pdf-lib, Cloudflare free hosting. Proof test: browser import of the fixture twice yields 4 transactions, correct totals and 'balanced' with no statement data sent. Fix dedupe so identical real rows survive, and reconcile the zero-network rule with the visit beacon."
+  },
+  "risks": [
+    "Demand is inferred from ledger sales.",
+    "Free and very cheap templates cover much of the job.",
+    "Wrong season: first real revenue window is June 2027.",
+    "Low ceiling: 100 groups is $3,900 a year, and volunteer turnover weakens repeat purchase.",
+    "Search is contested and parent communities may restrict promotion.",
+    "Sensitive payee names, wrong totals in a signed report, and varying state rules."
+  ],
+  "killCriteria": "If revisited in April 2027, drop it if after 14 days: fewer than 50 relevant visitors are reachable for free, under 10% of 100 visitors finish a report, fewer than 3 click to pay $39, or fewer than 3 of 5 treasurers can state what their current method costs."
+}
