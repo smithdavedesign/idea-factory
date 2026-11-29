@@ -3850,7 +3850,7 @@
       "draft mcp": "ok",
       "draft discord": "ok",
       "news": "ok",
-      "asks": "ok",
+      "asks": "fail",
       "remind chatbotrefugees_sunday": "ok",
       "draft aigamedev": "ok"
     },
@@ -3886,6 +3886,7 @@
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
     "newsAt": "2026-11-29T13:50:42.150Z",
-    "asksAt": "2026-11-29T16:21:13.569Z"
+    "asksAt": "2026-11-29T19:23:51.597Z",
+    "warned:asks:2026-11-29": true
   }
 }
