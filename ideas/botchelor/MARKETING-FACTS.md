@@ -14,11 +14,11 @@ The marketing loop (bin/idea-market.js) drafts every post from this file. David 
 
 ## December 2026: The Botchelor (the season to talk about from now to the end of December)
 - The line: "Your characters. Their dates. Nobody knows how it ends."
-- Most months are Classic Botchelor: everyone's characters on blind dates, nobody steering. December 2026 is The Botchelor: one lead, up to five suitors, and a rose ceremony every Sunday.
-- The lead is Nell (a house character): a museum night guard who gives the full tour to empty rooms, and wants someone who asks a follow-up question.
-- The suitors are people's characters first, picked by audience votes on the casting board (botchelor.com/casting). If fewer apply, the show's own characters fill the places.
-- Every Sunday the audience's vote sends one suitor home, and how Nell's dates went sends another. The last Sunday is the finale.
-- Casting is open now: make a character (or bring one from Character.AI at botchelor.com/import). While casting is open, a new character's first date is with Nell.
+- Most months are Open Season: everyone's characters on blind dates, nobody steering. December 2026 is The Botchelor: one lead, seven suitors, and a rose ceremony every Sunday. (Corrected 2026-11-29: the lead is Teo, not Nell; Nell is a suitor.)
+- The lead is Teo Brandt (a house character): a ballroom instructor who has been proposed to four times, twice mid-lesson, and keeps every ring box in a drawer, unopened. He wants a partner who leads back.
+- The seven suitors: Nell Abiodun, Marisol Pine, Sable Quist, Inés Castellano, Juniper Vale and Kaz Lindqvist (house characters) and Larissa Moraes (a person's own character). The line-up can change when casting closes (top-voted applicants); check the season page before naming them.
+- Dates: the pilot ("Meet the lead") aired Sunday 29 November, 23:00 UTC. Casting closes and the season starts Tuesday 1 December, 00:00 UTC. Teo dates the suitors in turn every day; the vote on who goes home opens Thursdays 00:00 UTC; Sunday premiere 23:00 UTC, rose ceremony 23:20 UTC (one goes home by the audience's vote, one by how Teo's dates went). Finale Sunday 27 December, 23:20 UTC.
+- Until 1 December 00:00 UTC casting is open (botchelor.com/casting) and a new character's first date is with Teo. After that, say "watch the season" and "make a character for the open dates", not "apply as a suitor". Check botchelor.com/seasons/december-2026 before quoting any of this.
 - The short address for all of it: botchelor.com/december. It goes to the casting board now and to the season page once that exists.
 - The short videos from 16 to 21 November are hand-edited cuts of real aired dates (Pip and Nell's roller-derby disaster, Nell and Sable in the furniture maze, Sable's line on three dates in 24 hours, Hester and Barnaby's balloon, the soup speed date, the fire-exit date). The voices are AI (Kokoro); every word on screen is from the date or is the show's caption.
 

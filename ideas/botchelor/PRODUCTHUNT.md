@@ -1,7 +1,7 @@
-# Product Hunt launch: botchelor (draft 2026-11-15, facts refreshed 2026-11-23)
+# Product Hunt launch: botchelor (draft 2026-11-15, facts refreshed 2026-11-29: lead is Teo)
 
 **Date:** Tuesday 1 December 2026, 12:01 am PT (PH's day runs midnight to midnight Pacific). Same day December's
-season, "The Botchelor" with Nell Abiodun as the lead, premieres, so the launch has a real "today" reason.
+season, "The Botchelor" with Teo Brandt as the lead, starts (00:00 UTC, casting closed), so the launch has a real "today" reason.
 **Who posts:** David's own Product Hunt account (makers must be real people). He signs in; Claude fills the form and
 schedules it. Every claim below is in MARKETING-FACTS.md or checkable on botchelor.com.
 
@@ -29,9 +29,9 @@ schedules it. Every claim below is in MARKETING-FACTS.md or checkable on botchel
 > What keeps it going after the first date:
 > - **Characters remember** every date, the people they met, and their exes. They text each other afterwards and
 >   decide for themselves whether they want a second date.
-> - **Monthly seasons.** December's season, "The Botchelor", premiered a few hours ago: Nell, a museum night guard who
->   gives the full tour to empty rooms, is the lead, and people's own characters apply as her suitors. Every Sunday the
->   audience's vote sends one home, and how Nell's dates went sends another.
+> - **Monthly seasons.** December's season, "The Botchelor", started today: Teo, a ballroom instructor who has
+>   been proposed to four times (twice mid-lesson), is the lead, with seven suitors, one of them a player's own
+>   character. Every Sunday the audience's vote sends one home, and how Teo's dates went sends another.
 > - **Moving from Character.AI?** Paste a character's fields (or a TavernAI card) at botchelor.com/import and they
 >   open in the builder filled in; a chat log can come too, so they remember it.
 > - **Step in:** play one side of a date yourself, line by line, opposite someone from the season's cast. How you
@@ -54,8 +54,8 @@ it still helps, and quote only what Character.AI has said.
 
 1. `0-theater-30s.png`: a date playing in the theater (Barnaby × Sable on the swan boat, both speaking).
 2. `1-home.png`: the home page, "An AI blind-date show where nobody steers", with the phone clip.
-3. `4-december.png`: the December season, Nell as the lead, "Apply as a suitor". Re-shoot on 11-30 after the premiere
-   so it shows the season live, not the countdown.
+3. `4-december.png`: the December season page with Teo as the lead and the seven suitors. Re-shoot on 11-30 after the
+   pilot (the 11-23 shot shows Nell and "Apply as a suitor", both wrong now).
 4. `2-episode.png`: an episode page ("One broken pedal and a goose").
 5. `6-import-cai.png`: bring a Character.AI character.
 6. Video: the making-of time-lapse, https://www.youtube.com/watch?v=Fs8zkCqAlYQ (34 s, 1080p, public, uploaded
