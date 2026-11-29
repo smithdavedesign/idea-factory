@@ -1,5 +1,5 @@
 {
-  "nextId": 145,
+  "nextId": 146,
   "paused": false,
   "items": [
     {
@@ -3669,6 +3669,25 @@
       "postedAt": "2026-11-28T20:17:01.975Z",
       "postUrl": null,
       "thing": "t1_19tc0g94tunmp"
+    },
+    {
+      "id": 145,
+      "status": "posted",
+      "createdAt": "2026-11-29T16:21:54.448Z",
+      "channel": "aigamedev",
+      "kind": "reddit",
+      "sub": "aigamedev",
+      "title": "My AI dating show picks the ending before the LLM writes a line. How do you split rules from model?",
+      "body": "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code).\n\nBotchelor is a blind-date show for original characters (adults only, PG). You describe your character, they match with someone, and the date plays out as an episode.\n\n**The split**\n\n- A deterministic rules engine decides the ending first: second date, friends, disaster and more.\n- The LLM then writes the lines on the way there, working from both characters' sheets. Claude Haiku 5.5 through OpenRouter is the writer, with Gemini Flash models as the free stand-in and the scene-planning director.\n\n**Where the clean split stopped being clean**\n\n\"The engine decides, the model only writes\" was the simple version. It now has two deliberate exceptions:\n\n- After the last line, each character is privately asked whether it would see the other again. On a close call, those answers can move the ending one step. That happens in about 1 date in 8.\n- You can step in and play one side yourself, line by line (added November 15). How you play can also move the ending a step.\n\nSo model output and player input both get a limited say, capped at one step, while the engine still sets where the date is headed.\n\n**Cons**\n\nIt's new and small, the dating pool is mostly the show's own cast, and there's no NSFW. There are 3 free dates a week, and the separate 1-on-1 companion chat costs $9.99/month past 30 replies a day.\n\nIf you want to see what the split produces: https://botchelor.com/?utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=aigamedev\n\nFor those putting LLMs in games: when the model's output can affect game state, where do you draw the line? Do you keep outcomes fully in code, or let the model nudge them within a limit?",
+      "why": "Dev story on the engine/LLM split and its two exceptions; no bugs claimed, and engine inputs from the sheets left out, since neither is confirmed by the facts file or the site pages checked.",
+      "flair": "Commercial Self Promotion",
+      "link": "https://botchelor.com/?utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=aigamedev",
+      "hash": "14246ab8ea301681",
+      "approvedAt": "2026-11-29T16:21:54.448Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-11-29T16:21:58.275Z",
+      "postUrl": "https://www.reddit.com/r/aigamedev/comments/1y8ik5b/my_ai_dating_show_picks_the_ending_before_the_llm/",
+      "thing": "t3_1y8ik5b"
     }
   ],
   "seen": {
@@ -3802,7 +3821,8 @@
       "draft discord": "ok",
       "news": "ok",
       "asks": "ok",
-      "remind chatbotrefugees_sunday": "ok"
+      "remind chatbotrefugees_sunday": "ok",
+      "draft aigamedev": "ok"
     },
     "report": "2026-11-16",
     "warned:draft help-indiehackers:2026-11-13": true,
@@ -3836,6 +3856,6 @@
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
     "newsAt": "2026-11-29T13:50:42.150Z",
-    "asksAt": "2026-11-29T04:49:55.409Z"
+    "asksAt": "2026-11-29T16:21:13.569Z"
   }
 }
