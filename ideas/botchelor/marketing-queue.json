@@ -3754,7 +3754,7 @@
     "asks": []
   },
   "last": {
-    "watch": "2026-11-29T04:49:59.314Z",
+    "watch": "2026-11-29T07:50:15.666Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
@@ -3815,7 +3815,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-11-29T04:49:55.409Z",
+    "syncAt": "2026-11-29T07:50:11.141Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
@@ -3835,7 +3835,7 @@
     "warned:draft x:2026-11-22": true,
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
-    "newsAt": "2026-11-29T01:48:46.134Z",
+    "newsAt": "2026-11-29T07:50:11.141Z",
     "asksAt": "2026-11-29T04:49:55.409Z"
   }
 }
