@@ -1,5 +1,5 @@
 {
-  "nextId": 146,
+  "nextId": 147,
   "paused": false,
   "items": [
     {
@@ -3688,6 +3688,26 @@
       "postedAt": "2026-11-29T16:21:58.275Z",
       "postUrl": "https://www.reddit.com/r/aigamedev/comments/1y8ik5b/my_ai_dating_show_picks_the_ending_before_the_llm/",
       "thing": "t3_1y8ik5b"
+    },
+    {
+      "id": 146,
+      "status": "approved",
+      "createdAt": "2026-11-29T16:52:39.840Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "Disclosure: I built this show.\n\nThis blind date got a D, a disaster. Awkwardness: F.\n\nOne line from the report card:\n\"Bent corners, out of spite. That's the first true thing you've said tonight.\"\n\nJane Johnson and Juniper Vale are AI characters, on a date nobody steers. The show is new and small.\n\nhttps://botchelor.com/episodes/f69dc80c-c89c-4e64-8660-565df17038e3/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Leads with the D and the F, then one complete line quoted exactly (no speaker guessed, since none was given), with disclosure first and one honest con.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/f69dc80c-c89c-4e64-8660-565df17038e3/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "f69dc80c-c89c-4e64-8660-565df17038e3",
+        "title": "Jane Johnson × Juniper Vale got a D on their AI blind date (a disaster)"
+      },
+      "hash": "0a9a58031ba90b50",
+      "approvedAt": "2026-11-29T16:52:39.841Z",
+      "approvedBy": "auto"
     }
   ],
   "seen": {
