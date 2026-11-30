@@ -1,5 +1,5 @@
 {
-  "nextId": 151,
+  "nextId": 155,
   "paused": false,
   "items": [
     {
@@ -3808,6 +3808,92 @@
       "approvedAt": "2026-11-30T02:32:45.169Z",
       "approvedBy": "auto",
       "error": "Instagram didn't publish the Reel: {\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207085,\"is_transient\":false,\"error_user_msg\":\"An internal server error occurred. Please try again later.\",\"error_user_title\":\"Gene"
+    },
+    {
+      "id": 151,
+      "status": "sent",
+      "createdAt": "2026-11-30T16:06:49.965Z",
+      "channel": "janitorai_refuges",
+      "kind": "reddit",
+      "sub": "JanitorAI_Refuges",
+      "title": "",
+      "body": "",
+      "hand": true,
+      "flair": "self advertising",
+      "hash": "6943a4d6c640cc8d",
+      "sentAt": "2026-11-30T16:06:49.966Z"
+    },
+    {
+      "id": 152,
+      "status": "posted",
+      "createdAt": "2026-11-30T16:07:35.032Z",
+      "channel": "bluesky",
+      "kind": "bluesky",
+      "sub": null,
+      "title": "",
+      "body": "I built this. An F in trust, a B- in chemistry: Greta Harlow × Dax Veer's blind date was a disaster. Both characters and the date are AI.\nhttps://botchelor.com/episodes/b21abedf-69a1-4632-9581-e252aacc5ec9/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "why": "Leads with the contrast between the F in trust and the B- in chemistry, with disclosure first, in about 295 of 300 characters, so no hashtag or quote.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/b21abedf-69a1-4632-9581-e252aacc5ec9/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "reportCard": {
+        "episodeId": "b21abedf-69a1-4632-9581-e252aacc5ec9",
+        "title": "Greta Harlow × Dax Veer got a D on their AI blind date (a disaster)"
+      },
+      "hash": "98636cfad94d005d",
+      "approvedAt": "2026-11-30T16:07:35.032Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-11-30T16:08:59.664Z",
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n3k4kec4cx2u",
+      "thing": "at://did:plc:wrbm5blnt2i4p5fe7hhdyfzv/app.bsky.feed.post/3n3k4kec4cx2u",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/b21abedf-69a1-4632-9581-e252aacc5ec9/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+        "ok": true,
+        "how": "link card",
+        "at": "2026-11-30T16:08:59.665Z"
+      }
+    },
+    {
+      "id": 153,
+      "status": "approved",
+      "createdAt": "2026-11-30T16:07:50.145Z",
+      "channel": "x",
+      "kind": "x",
+      "sub": null,
+      "title": "",
+      "body": "I built this. D, a disaster: Dax Veer × Emeric Cloudwater, AI characters on an AI date. Attraction B-, Trust F. #OC\nhttps://botchelor.com/episodes/3d0f8f92-1bb6-4895-94cd-3c7905f2a81b/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "why": "Short disclosure, then the verdict, with the B- attraction against the F trust as the hook for this date's report card.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/3d0f8f92-1bb6-4895-94cd-3c7905f2a81b/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "reportCard": {
+        "episodeId": "3d0f8f92-1bb6-4895-94cd-3c7905f2a81b",
+        "title": "Dax Veer × Emeric Cloudwater got a D on their AI blind date (a disaster)"
+      },
+      "hash": "d062cdd5bf89f4ee",
+      "approvedAt": "2026-11-30T16:07:50.145Z",
+      "approvedBy": "auto",
+      "error": "waiting for the next run: the automated browser won't start: [browse] Connect failed: Server failed to start: [browse] Failed to start: [browse] Port 34567 (from BROWSE_PORT env) is in use; port 34567 is held by pid 16244 (bun), another session's headed browse (gstack pins this port for every one): once it's gone the loop reconnects on its next run"
+    },
+    {
+      "id": 154,
+      "status": "approved",
+      "createdAt": "2026-11-30T16:08:04.142Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "I built this, solo, with Claude Code.\n\nVerdict: C, a disaster. Chemistry F for Lee Lane Willows × Nell Abiodun.\n\nA line from the card:\n\"You didn't ask me a question. You asked me to agree the laces were a stretch.\"\n\nAI characters on a blind date nobody steers. It's new and small, mostly our own cast.\n\nhttps://botchelor.com/episodes/79495fa1-7a09-484f-8f3c-a61dba19b578/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Disclosure, then the verdict and the sharpest line from the card, with one line of AI context and an honest con.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/79495fa1-7a09-484f-8f3c-a61dba19b578/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "79495fa1-7a09-484f-8f3c-a61dba19b578",
+        "title": "Lee Lane Willows × Nell Abiodun got a C on their AI blind date (a disaster)"
+      },
+      "hash": "f278e74575e99fe1",
+      "approvedAt": "2026-11-30T16:08:04.143Z",
+      "approvedBy": "auto",
+      "error": "waiting for the next run: the automated browser won't start: [browse] Connect failed: Server failed to start: [browse] Failed to start: [browse] Port 34567 (from BROWSE_PORT env) is in use; port 34567 is held by pid 16244 (bun), another session's headed browse (gstack pins this port for every one): once it's gone the loop reconnects on its next run"
     }
   ],
   "seen": {
@@ -3942,7 +4028,8 @@
       "news": "ok",
       "asks": "fail",
       "remind chatbotrefugees_sunday": "ok",
-      "draft aigamedev": "ok"
+      "draft aigamedev": "ok",
+      "remind janitorai_refuges": "ok"
     },
     "report": "2026-11-16",
     "warned:draft help-indiehackers:2026-11-13": true,
@@ -3976,10 +4063,11 @@
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
     "newsAt": "2026-11-30T14:35:46.736Z",
-    "asksAt": "2026-11-30T04:35:27.256Z",
+    "asksAt": "2026-11-30T16:06:41.127Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,
-    "warned:news:2026-11-30": true
+    "warned:news:2026-11-30": true,
+    "warned:asks:2026-11-30": true
   }
 }

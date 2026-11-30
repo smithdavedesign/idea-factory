@@ -885,6 +885,13 @@
       "postUrl": "https://www.youtube.com/shorts/uk37AOO4Qt0",
       "postedAt": "2026-11-30T02:33:01.549Z",
       "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #149 on his phone; link tagged utm_content=youtube_shorts."
+    },
+    {
+      "channel": "Bluesky",
+      "url": null,
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n3k4kec4cx2u",
+      "postedAt": "2026-11-30T16:08:59.664Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #152 on his phone; link tagged utm_content=bluesky."
     }
   ]
 }
