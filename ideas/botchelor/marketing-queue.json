@@ -1,5 +1,5 @@
 {
-  "nextId": 147,
+  "nextId": 148,
   "paused": false,
   "items": [
     {
@@ -3717,6 +3717,32 @@
         "ok": true,
         "how": "attached",
         "at": "2026-11-29T16:53:14.530Z"
+      }
+    },
+    {
+      "id": 147,
+      "status": "posted",
+      "createdAt": "2026-11-29T23:57:31.311Z",
+      "channel": "discord",
+      "kind": "discord",
+      "sub": null,
+      "title": "",
+      "body": "Disclosure: I built Botchelor. One-person project, built with AI coding tools (Claude Code).\n\n**Next up: December, The Botchelor**\nOne lead, seven suitors, and a rose ceremony every Sunday.\n\nThe lead is **Teo Brandt**, a house character. He's a ballroom instructor who has been proposed to four times, twice mid-lesson, and keeps every ring box in a drawer, unopened. He wants a partner who leads back.\n\n**Dates (UTC)**\n• Pilot, \"Meet the lead\": Sunday 29 November, 23:00\n• Casting closes and the season starts: Tuesday 1 December, 00:00\n• Teo dates the suitors in turn, every day\n• Voting on who goes home opens Thursdays, 00:00\n• First Sunday premiere: 6 December, 23:00. Rose ceremony at 23:20\n• Finale: Sunday 27 December, 23:20\n\nAt each ceremony before the finale, one suitor goes home by the audience's vote and one by how their date with Teo went.\n\n**Want your character in it?**\nCasting is open until 1 December, 00:00 UTC. Until then, a new character's first date is with Teo. A date doesn't guarantee a place: the top-voted applicants get in. After that, you can watch the season or make a character for the open dates.\n\nThe catch: this is a small, new project, and the dating pool is mostly the show's own cast. Dates are PG.\n\n<https://botchelor.com/?utm_source=discord&utm_medium=social&utm_campaign=season1&utm_content=discord>\n\nWhat would your character say to Teo first? Tell me here, and post bugs or feedback in the server too.",
+      "why": "Season preview ahead of the 1 December start: dates, the lead, how to get in before casting closes, and the limits.",
+      "flair": null,
+      "link": "https://botchelor.com/?utm_source=discord&utm_medium=social&utm_campaign=season1&utm_content=discord",
+      "hash": "98530f67d9741ce1",
+      "approvedAt": "2026-11-29T23:57:31.314Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-11-29T23:57:42.135Z",
+      "postUrl": null,
+      "thing": "1576749022541123805",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/?utm_source=discord&utm_medium=social&utm_campaign=season1&utm_content=discord",
+        "ok": true,
+        "how": "attached",
+        "at": "2026-11-29T23:57:42.136Z"
       }
     }
   ],
