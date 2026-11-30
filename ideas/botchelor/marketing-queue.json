@@ -1,5 +1,5 @@
 {
-  "nextId": 148,
+  "nextId": 151,
   "paused": false,
   "items": [
     {
@@ -3744,6 +3744,64 @@
         "how": "attached",
         "at": "2026-11-29T23:57:42.136Z"
       }
+    },
+    {
+      "id": 148,
+      "status": "sent",
+      "createdAt": "2026-11-30T02:32:00.296Z",
+      "channel": "video",
+      "kind": "video",
+      "title": "",
+      "body": "This week on Botchelor: 6 dates (Nov 23 to 29)\n\nHow do you think they ended? 👀\n\nBarnaby × Juniper\nBarnaby × Sable\nBarnaby × Sable\nTeo × Nell\nDorian × Juniper\nBarnaby × Greta\n\nThe whole week: botchelor.com/week/2026-11-23?s=tiktok\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #weeklyrecap",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-11-29-zz-cut-week-2026-11-23/post.mp4",
+      "episode": "5adc2b78-4998-4c97-8657-67c7589e41e6",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-11-29-zz-cut-week-2026-11-23",
+      "cut": "week-2026-11-23",
+      "hash": "fe81a60575eb9af7",
+      "sentAt": "2026-11-30T02:32:45.157Z"
+    },
+    {
+      "id": 149,
+      "status": "posted",
+      "createdAt": "2026-11-30T02:32:45.167Z",
+      "channel": "youtube_shorts",
+      "kind": "youtube",
+      "title": "This week on Botchelor: 6 dates (Nov 23 to 29) #Shorts",
+      "body": "This week on Botchelor: 6 dates (Nov 23 to 29)\n\nHow do you think they ended? 👀\n\nBarnaby × Juniper\nBarnaby × Sable\nBarnaby × Sable\nTeo × Nell\nDorian × Juniper\nBarnaby × Greta\n\nThe whole week: botchelor.com/week/2026-11-23?s=youtube\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #weeklyrecap",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-11-29-zz-cut-week-2026-11-23/post.mp4",
+      "episode": "5adc2b78-4998-4c97-8657-67c7589e41e6",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-11-29-zz-cut-week-2026-11-23",
+      "cut": "week-2026-11-23",
+      "hash": "82a57b2c5e7186bd",
+      "approvedAt": "2026-11-30T02:32:45.167Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-11-30T02:33:01.549Z",
+      "postUrl": "https://www.youtube.com/shorts/uk37AOO4Qt0",
+      "thing": "uk37AOO4Qt0",
+      "image": {
+        "source": "kit",
+        "kit": "2026-11-29-zz-cut-week-2026-11-23",
+        "ok": true,
+        "how": "thumbnail",
+        "at": "2026-11-30T02:33:01.549Z"
+      }
+    },
+    {
+      "id": 150,
+      "status": "failed",
+      "createdAt": "2026-11-30T02:32:45.169Z",
+      "channel": "instagram_reels",
+      "kind": "instagram",
+      "title": "",
+      "body": "This week on Botchelor: 6 dates (Nov 23 to 29)\n\nHow do you think they ended? 👀\n\nBarnaby × Juniper\nBarnaby × Sable\nBarnaby × Sable\nTeo × Nell\nDorian × Juniper\nBarnaby × Greta\n\nThe whole week: botchelor.com/week/2026-11-23?s=instagram\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #weeklyrecap",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-11-29-zz-cut-week-2026-11-23/post.mp4",
+      "episode": "5adc2b78-4998-4c97-8657-67c7589e41e6",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-11-29-zz-cut-week-2026-11-23",
+      "cut": "week-2026-11-23",
+      "hash": "e4a597d4ed7a7ac4",
+      "approvedAt": "2026-11-30T02:32:45.169Z",
+      "approvedBy": "auto",
+      "error": "Instagram didn't publish the Reel: {\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207085,\"is_transient\":false,\"error_user_msg\":\"An internal server error occurred. Please try again later.\",\"error_user_title\":\"Gene"
     }
   ],
   "seen": {

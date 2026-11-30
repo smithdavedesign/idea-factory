@@ -878,6 +878,13 @@
       "postUrl": null,
       "postedAt": "2026-11-29T23:57:42.135Z",
       "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #147 on his phone; link tagged utm_content=discord."
+    },
+    {
+      "channel": "YouTube Shorts",
+      "url": null,
+      "postUrl": "https://www.youtube.com/shorts/uk37AOO4Qt0",
+      "postedAt": "2026-11-30T02:33:01.549Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #149 on his phone; link tagged utm_content=youtube_shorts."
     }
   ]
 }
