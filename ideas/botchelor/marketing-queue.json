@@ -3933,7 +3933,7 @@
       "draft taaft_thread": "ok",
       "draft mcp": "ok",
       "draft discord": "ok",
-      "news": "ok",
+      "news": "fail",
       "asks": "fail",
       "remind chatbotrefugees_sunday": "ok",
       "draft aigamedev": "ok"
@@ -3949,7 +3949,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-11-30T05:05:44.812Z",
+    "syncAt": "2026-11-30T08:06:52.344Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
@@ -3969,9 +3969,11 @@
     "warned:draft x:2026-11-22": true,
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
-    "newsAt": "2026-11-30T01:59:12.133Z",
+    "newsAt": "2026-11-30T08:06:52.344Z",
     "asksAt": "2026-11-30T04:35:27.256Z",
     "warned:asks:2026-11-29": true,
-    "warned:watch:2026-11-29": true
+    "warned:watch:2026-11-29": true,
+    "warned:watch:2026-11-30": true,
+    "warned:news:2026-11-30": true
   }
 }
