@@ -1,0 +1,32 @@
+{
+  "title": "chatsalvage — save your Drift chat history before the shutdown",
+  "repoName": "chatsalvage",
+  "oneLiner": "For ops owners at companies still on Drift with no developer to spare, it runs on their own machine and turns every chat into a searchable, count-checked archive before the January 2027 retirement.",
+  "overlaps": "none",
+  "tags": [
+    "serious",
+    "business",
+    "one-time",
+    "reach:search",
+    "data-export",
+    "migration"
+  ],
+  "effort": "Low",
+  "confidence": "Low",
+  "sources": [
+    "https://devdocs.drift.com/docs/how-to-export-conversations-from-drift",
+    "https://devdocs.drift.com/docs/bulk-conversations-transcript-export",
+    "https://devdocs.drift.com/docs/quick-start.md",
+    "https://devdocs.drift.com/docs/faqs.md",
+    "https://github.com/Driftt/Drift-Bulk-Export-Transcript",
+    "https://clonepartner.com/blog/drift-sunset-export-chat-history-and-pick-a-replacement",
+    "https://dev.to/david_dcosta_8c9187ffc2d/drift-shuts-off-on-january-31-2027-heres-the-developer-checklist-id-run-before-picking-an-3f90",
+    "https://community.intercom.com/api-webhooks-23/drift-is-sunsetting-here-s-how-to-get-your-data-to-fin-out-without-losing-what-matters-14872",
+    "https://help-desk-migration.com/drift-alternatives/",
+    "https://www.spara.com/blog/drift-sunset",
+    "https://devdocs.drift.com/docs/retrieving-a-conversations-transcript",
+    "https://devdocs.drift.com/docs/authentication-and-scopes.md"
+  ],
+  "slug": "chatsalvage",
+  "recordedAt": "2026-11-30T17:03:47.217Z"
+}
