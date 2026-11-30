@@ -353,8 +353,8 @@
       "from": "2026-11-25",
       "cooldownDays": 35,
       "logName": "Show HN",
-      "angle": "Show HN for agent builders: send your agent on a blind date over MCP; the house's own agent-made characters filling open places in the monthly cast (outside agents' characters can't audition) and the deterministic ending engine are the technical news since the Oct 24 post. Title starts \"Show HN: \", under 80 characters; body plain text, first person, what it is, how it works, what's hard, no marketing words. David posts it himself from his HN account, weekday 8–10am PT.",
-      "note": "Oct 24 Show HN got 1 point. HN frowns on automated or coordinated posting, so this is drafted for David and never auto-posted. 2026-11-23: drafted by hand in SHOWHN.md (title options, text, checked claims) and given to David to post Wed 2026-11-25 8-9am PT (or Mon 11-30). Status set to waiting so the loop does not draft a second one; set back to active only if David asks the loop to redraft.",
+      "angle": "The text is SHOWHN.md, the only Show HN draft (docs/launch-kit.md in the repo points to it). Engine first: a deterministic rules engine picks each date's ending from both character sheets and a seed before a line is written, and the model narrates toward it; each character's private \"would you see them again?\" can move a close call one step, never more. Then what it is (a blind-date show for AI characters: describe or import one, watch the date or step in and play one side), one line on December (Teo and seven suitors; each Sunday one goes home by how his dates ended and one by the audience's vote), the cost of a date, built in public with Claude Code (/making-of), and agents over MCP. Title starts \"Show HN: \", under 80 characters; body plain text, first person, about 250 words, no marketing words. Never claim nobody can steer a date (Step in and the see-again answers can). David posts it himself from his HN account.",
+      "note": "Oct 24 Show HN got 1 point. HN frowns on automated or coordinated posting, so this is drafted for David and never auto-posted. 2026-11-23: drafted by hand in SHOWHN.md (title options, text, checked claims) and given to David to post Wed 2026-11-25 8-9am PT (or Mon 11-30). Status set to waiting so the loop does not draft a second one; set back to active only if David asks the loop to redraft. 2026-11-30: SHOWHN.md tightened (engine first, December line, about 250 words) for Wed 2026-12-02 16:00 UTC; the merge hold for that window is in hold-until.",
       "publicNote": "Drafted for the founder, who posts it himself; Hacker News doesn't want automated posts."
     },
     {
@@ -362,7 +362,7 @@
       "kind": "producthunt",
       "status": "waiting",
       "logName": "Product Hunt",
-      "note": "One launch, when the YouTube/Reels clips give a gallery to show. David's account posts it (hunters must be real people); a 12:01am PT Tuesday–Thursday launch. Draft the tagline, description, first comment and gallery from the kit when David picks a date. 2026-11-15: David said yes; date Tue 2026-12-01 12:01am PT (December season premiere, The Botchelor with Nell). Draft in PRODUCTHUNT.md. David signs in to Product Hunt, Claude fills the form and schedules it.",
+      "note": "One launch, when the YouTube/Reels clips give a gallery to show. David's account posts it (hunters must be real people); a 12:01am PT Tuesday–Thursday launch. Draft the tagline, description, first comment and gallery from the kit when David picks a date. 2026-11-15: David said yes; date Tue 2026-12-01 12:01am PT (December season premiere, The Botchelor with Teo). Draft in PRODUCTHUNT.md. David signs in to Product Hunt, Claude fills the form and schedules it.",
       "publicNote": "Launching Tue 1 Dec 2026."
     },
     {
@@ -532,6 +532,16 @@
       "type": "listing",
       "title": "Launch day, with December's season premiere",
       "source": "product_hunt",
+      "note": "Posted from the founder's own account; no vote-asking."
+    },
+    {
+      "id": "show-hn-2026-12-02",
+      "at": "2026-12-02T16:00:00Z",
+      "channel": "show_hn",
+      "name": "Show HN",
+      "type": "post",
+      "title": "Show HN, the day after December's season starts",
+      "source": "hn",
       "note": "Posted from the founder's own account; no vote-asking."
     }
   ],
