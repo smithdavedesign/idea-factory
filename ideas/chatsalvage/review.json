@@ -1,0 +1,56 @@
+{
+  "verdict": "pass",
+  "score": 3,
+  "summary": "Pass: no Drift customer has been found asking for this, and we can't test it without their admin token. Free or vendor routes exist, and the market ends within about nine weeks.",
+  "forcingQuestions": {
+    "demand": {
+      "score": 2,
+      "evidence": "No first-hand complaint, customer count or proof anyone bought the $500 service. Demand is inferred from the deadline, the missing bulk export button and vendors selling migration help."
+    },
+    "statusQuo": {
+      "score": 4,
+      "evidence": "Buyers can ask Salesloft for an export, run Drift's free script (developer needed, CSV, filtered set), pay ClonePartner from $500 or take a replacement vendor's claimed free migration. An unverified search summary says message content can be requested from Salesloft."
+    },
+    "specificity": {
+      "score": 3,
+      "evidence": "The buyer is a role (marketing-ops or RevOps with no developer), with no named or quoted person. Companies with Drift-sized budgets can usually find a developer and will question an unknown tool holding an admin token."
+    },
+    "wedge": {
+      "score": 5,
+      "evidence": "A resumable all-status export with a count report and a searchable offline archive is small and clear. The $149 price is a guess with no evidence behind it."
+    },
+    "futureFit": {
+      "score": 0,
+      "evidence": "Value ends January 31, 2027 or at contract end, with no repeat purchase, and the plan releases the tool free after May 1, 2027."
+    }
+  },
+  "premises": [
+    "Drift retires January 31, 2027 and deletes unexported data: mostly supported by third parties; the official FAQ was not read.",
+    "Customers can't get a usable export without this: not supported; Salesloft requests, a free script and migration services exist.",
+    "Non-developer buyers will pay $149: no evidence.",
+    "Customers can still create a private app and token: unknown, and the product fails if they can't.",
+    "A mock API is close enough to the real one: weak, because documented endpoint paths disagree.",
+    "Buyers can be reached through search in time: doubtful, since many vendors already publish Drift sunset pages."
+  ],
+  "alternatives": [
+    "Free open-source exporter (M1 only): one weekend, easier to trust, $0 revenue. The only version worth doing, and only as a public good.",
+    "Paid local app as planned: serves non-developers but needs M1 to M3, a merchant account and probably paid code signing within weeks.",
+    "Done-for-you export service: tests payment directly but puts customer data and admin tokens in David's hands and takes his time. Reject.",
+    "Extend an existing repo of David's: none found."
+  ],
+  "wedge": "A command-line export of every conversation status that resumes after interruption, reports listed = exported + failed, and writes a searchable offline archive. No licence, installers or attachments.",
+  "feasibility": {
+    "m1Weekend": true,
+    "zeroCost": true,
+    "notes": "TypeScript CLI with a local mock server and Vitest on one worker; no paid services for M1. Proving test: kill at 60 of 120, resume, finish with 120 exported and no repeat fetches. This proves only the mock, not Drift. M2's signed macOS and Windows downloads would likely cost money (not verified)."
+  },
+  "risks": [
+    "No Drift test account, so the first real run is a customer's.",
+    "New private apps may no longer be creatable during the sunset.",
+    "Salesloft's export or a vendor's free migration removes the need.",
+    "About nine weeks including holidays, shorter for earlier contract ends, then no revenue ever.",
+    "Security teams may refuse an unknown tool that holds an admin token and handles personal data.",
+    "Listed = exported can't catch conversations the API never lists."
+  ],
+  "killCriteria": "Already a pass. If overridden, stop if new apps can't be created, Salesloft's export delivers full messages within about two weeks, there is no real-account run by December 11 (hard stop December 18), no sale by December 20, or paid code signing is required before any sale."
+}

@@ -1,0 +1,10 @@
+{
+  "stage": "pass",
+  "review": {
+    "verdict": "pass",
+    "score": 3,
+    "summary": "Pass: no Drift customer has been found asking for this, and we can't test it without their admin token. Free or vendor routes exist, and the market ends within about nine weeks.",
+    "at": "2026-11-30T17:44:11.727Z"
+  },
+  "updatedAt": "2026-11-30T17:44:11.727Z"
+}
