@@ -3855,7 +3855,7 @@
     },
     {
       "id": 153,
-      "status": "approved",
+      "status": "failed",
       "createdAt": "2026-11-30T16:07:50.145Z",
       "channel": "x",
       "kind": "x",
@@ -3872,7 +3872,7 @@
       "hash": "d062cdd5bf89f4ee",
       "approvedAt": "2026-11-30T16:07:50.145Z",
       "approvedBy": "auto",
-      "error": "waiting for the next run: the automated browser won't start: [browse] Connect failed: Server failed to start: [browse] Failed to start: [browse] Port 34567 (from BROWSE_PORT env) is in use; port 34567 is held by pid 16244 (bun), another session's headed browse (gstack pins this port for every one): once it's gone the loop reconnects on its next run"
+      "error": "X's composer didn't take the text exactly (tried twice); nothing was posted"
     },
     {
       "id": 154,
