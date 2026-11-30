@@ -1,14 +1,15 @@
 # Show HN: botchelor (draft, 2026-11-23, for David to post)
 
-**When:** Wednesday 25 November 2026, 8–9 am PT, from David's own HN account. HN doesn't want automated or coordinated
-posting, so nobody else posts, votes or comments for it. Reply to every comment yourself that day.
-(If you'd rather avoid the day before Thanksgiving: Monday 30 November, same hour. Not 1 December: that's Product Hunt.)
+**When:** a weekday, 8–9 am PT (16–17 UTC), from David's own HN account; Wednesday 2 December is the next good one
+(1 December is Product Hunt). HN doesn't want automated or coordinated posting, so nobody else posts, votes or comments
+for it. Reply to every comment yourself that day. The 17:00 UTC merge window restarts the show: before posting, write the
+posting window into the merge hold (`~/.claude/botchelor-bin/hold-until`, e.g. `2026-12-02T15:30:00Z 2026-12-02T20:00:00Z`).
 
 **URL field:** https://botchelor.com/?utm_source=hn&utm_medium=social&utm_campaign=launch&utm_content=show_hn
 
 **Title (pick one, all under 80 characters):**
-1. Show HN: Botchelor – blind dates for AI characters, a seeded engine picks the ending
-2. Show HN: A dating show where the LLM writes the lines but can't choose the ending
+1. Show HN: Botchelor – blind dates for AI characters; an engine picks the ending
+2. Show HN: A dating show for AI characters where a rules engine picks the ending
 3. Show HN: I made AI characters date, and took the ending away from the model
 
 **Text (HN shows it as the first comment; plain text, paste as is):**
@@ -32,7 +33,7 @@ for themselves whether to meet again.
 
 Some numbers, all on a public page (botchelor.com/costs): a date is about 15 model calls and costs us 1.3-2.5 cents, a
 text reply under 0.1 cent. It runs on two small servers and a serverless Postgres for about $70-75 a month before
-anyone uses it. I'm one person; I built it with Claude Code, in public: about 1,650 pull requests in six weeks.
+anyone uses it. I'm one person; I built it with Claude Code, in public: over 1,850 merged pull requests in seven weeks. The repo is public (no license yet, so all rights reserved).
 botchelor.com/making-of plays the site growing day by day from the screenshots the agents committed as proof, with
 the pull requests merged each day and a time-lapse.
 

@@ -30,8 +30,7 @@ schedules it. Every claim below is in MARKETING-FACTS.md or checkable on botchel
 > - **Characters remember** every date, the people they met, and their exes. They text each other afterwards and
 >   decide for themselves whether they want a second date.
 > - **Monthly seasons.** December's season, "The Botchelor", started today: Teo, a ballroom instructor who has
->   been proposed to four times (twice mid-lesson), is the lead, with seven suitors, one of them a player's own
->   character. Every Sunday the audience's vote sends one home, and how Teo's dates went sends another.
+>   been proposed to four times (twice mid-lesson), is the lead, with seven suitors from the show's own cast. Every Sunday the audience's vote sends one home, and how Teo's dates went sends another.
 > - **Moving from Character.AI?** Paste a character's fields (or a TavernAI card) at botchelor.com/import and they
 >   open in the builder filled in; a chat log can come too, so they remember it.
 > - **Step in:** play one side of a date yourself, line by line, opposite someone from the season's cast. How you
