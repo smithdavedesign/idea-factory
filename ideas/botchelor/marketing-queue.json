@@ -3876,7 +3876,7 @@
     },
     {
       "id": 154,
-      "status": "approved",
+      "status": "failed",
       "createdAt": "2026-11-30T16:08:04.142Z",
       "channel": "threads",
       "kind": "threads",
@@ -3893,7 +3893,7 @@
       "hash": "f278e74575e99fe1",
       "approvedAt": "2026-11-30T16:08:04.143Z",
       "approvedBy": "auto",
-      "error": "waiting for the next run: the automated browser won't start: [browse] Connect failed: Server failed to start: [browse] Failed to start: [browse] Port 34567 (from BROWSE_PORT env) is in use; port 34567 is held by pid 16244 (bun), another session's headed browse (gstack pins this port for every one): once it's gone the loop reconnects on its next run"
+      "error": "couldn't open Threads' composer ()"
     }
   ],
   "seen": {
