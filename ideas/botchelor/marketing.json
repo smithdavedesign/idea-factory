@@ -302,9 +302,9 @@
       "kind": "instagram",
       "follows": "video",
       "source": "instagram",
-      "status": "active",
+      "status": "paused",
       "logName": "Instagram Reels",
-      "note": "Each day's kit as a Reel (io.instagramReel). LIVE 2026-11-11: @botchelor (IG user 17841464970954936) in the Botchelor business portfolio (1599859378877687, not smithdavedesign's), Meta app \"Botchelor marketing\" 2226376481650794 with Unified login (Facebook Login for Business config 1638703558035470): a system-user token that never expires in vault/botchelor/INSTAGRAM_TOKEN, the id in INSTAGRAM_USER_ID, app secret in INSTAGRAM_APP_SECRET. The caption carries the AI disclosure; the API has no field for Instagram's own AI label. share_to_feed is on.",
+      "note": "Each day's kit as a Reel (io.instagramReel). LIVE 2026-11-11: @botchelor (IG user 17841464970954936) in the Botchelor business portfolio (1599859378877687, not smithdavedesign's), Meta app \"Botchelor marketing\" 2226376481650794 with Unified login (Facebook Login for Business config 1638703558035470): a system-user token that never expires in vault/botchelor/INSTAGRAM_TOKEN, the id in INSTAGRAM_USER_ID, app secret in INSTAGRAM_APP_SECRET. The caption carries the AI disclosure; the API has no field for Instagram's own AI label. share_to_feed is on. PAUSED 2026-11-30: the last two Reels (queue 128 on 11-23, 150 on 11-30) failed at publish with OAuthException subcode 2207085 \"Fatal\", is_transient false; resume once a manual test upload of the same kit works (check the video's codec/length against Instagram's Reels specs and the token in Meta's Access Token Debugger).",
       "from": "2026-11-11",
       "publicNote": "The day's clip as a Reel."
     },
