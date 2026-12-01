@@ -1,5 +1,5 @@
 {
-  "nextId": 155,
+  "nextId": 158,
   "paused": false,
   "items": [
     {
@@ -3900,6 +3900,82 @@
       "approvedAt": "2026-11-30T16:08:04.143Z",
       "approvedBy": "auto",
       "error": "couldn't open Threads' composer ()"
+    },
+    {
+      "id": 155,
+      "status": "sent",
+      "createdAt": "2026-12-01T16:24:42.557Z",
+      "channel": "aichapp",
+      "kind": "reddit",
+      "sub": "aichapp",
+      "title": "I'm the dev: in my OC dating app, rules decide how a date ends before the AI writes it",
+      "body": "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code).\n\nBotchelor is a blind-date show for your original characters (adults only, no real people, no existing characters). You describe your character, they match with someone, and the date plays out as an episode you watch.\n\nThe part that differs from a normal character chat is who decides the outcome. A rules engine picks the ending (second date, friends, disaster and more) before a line is written, and the AI writes the lines on the way there.\n\nTwo things can move it:\n\n- After the last line, each character is privately asked whether it would see the other again. On a close call, those answers can move the ending one step. That happens in about 1 date in 8.\n- You can step in and play one side yourself, line by line. How you play can move the ending a step too.\n\nCharacters also remember who they dated and how it went. They can text afterwards and go on second dates.\n\nThe cons:\n\n- It's PG. No NSFW, in dates or in companion chat.\n- It's new and small, so the dating pool is mostly the show's own cast.\n- You get 3 free dates a week (back every Monday 00:00 UTC). 1-on-1 companion chat is 30 free replies a day with a free account, and the plan past that is $9.99/month.\n\nNo account needed to start: https://botchelor.com/?utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=aichapp\n\nWhen you roleplay, do you want the ending decided by something other than the chat model, or does that take the fun out of it for you?",
+      "hand": true,
+      "flair": "App Promotion",
+      "hash": "c1ed4e779245611d",
+      "why": "How endings get decided (rules engine, two ways to move them, memory), a mechanics angle instead of the 17 Nov December season post, with real cons and a discussion question.",
+      "link": "https://botchelor.com/?utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=aichapp",
+      "sentAt": "2026-12-01T16:25:08.872Z"
+    },
+    {
+      "id": 156,
+      "status": "posted",
+      "createdAt": "2026-12-01T16:25:54.232Z",
+      "channel": "x",
+      "kind": "x",
+      "sub": null,
+      "title": "",
+      "body": "I built this. D, a disaster: Sigrid Croft × Nell Abiodun's blind date. AI characters, AI date. Attraction F, Trust F.\nhttps://botchelor.com/episodes/43a7f9c7-e0e0-407e-b617-a6ded9f0faaf/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "why": "Short disclosure, then the overall grade and ending with both names and the two F grades; fits 280 even counting the full link.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/43a7f9c7-e0e0-407e-b617-a6ded9f0faaf/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "reportCard": {
+        "episodeId": "43a7f9c7-e0e0-407e-b617-a6ded9f0faaf",
+        "title": "Sigrid Croft × Nell Abiodun got a D on their AI blind date (a disaster)"
+      },
+      "hash": "51a78045279fee9c",
+      "approvedAt": "2026-12-01T16:25:54.232Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-01T16:27:28.865Z",
+      "postUrl": "https://x.com/botchelorLLC/status/2127801667882258853",
+      "thing": "2127801667882258853",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/43a7f9c7-e0e0-407e-b617-a6ded9f0faaf/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+        "ok": true,
+        "how": "attached",
+        "at": "2026-12-01T16:27:28.866Z"
+      }
+    },
+    {
+      "id": 157,
+      "status": "posted",
+      "createdAt": "2026-12-01T16:26:10.414Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "Disclosure: I built this.\n\nThe date got a C and ended in disaster. Trust got a D. And still, this is Juniper on the report card:\n\n“Nell hid her golden-hour disaster well enough, but the way she dared me to ask who else had heard it made me like her more than I wanted to.”\n\nJuniper and Nell are AI characters on an AI blind date.\n\nhttps://botchelor.com/episodes/40a7eac5-c6dd-4914-ba67-321e7fd07188/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Leads with the verdict against Juniper's soft line; leaves out \"nobody steers\" because the facts file says guests can now step in and I can't confirm nobody did here.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/40a7eac5-c6dd-4914-ba67-321e7fd07188/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "40a7eac5-c6dd-4914-ba67-321e7fd07188",
+        "title": "Juniper Vale × Nell Abiodun got a C on their AI blind date (a disaster)"
+      },
+      "hash": "5bc7f8ccfdf74282",
+      "approvedAt": "2026-12-01T16:26:10.414Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-01T16:28:41.949Z",
+      "postUrl": "https://www.threads.com/@botchelor/post/DgaaMmZGsn4",
+      "thing": "DgaaMmZGsn4",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/40a7eac5-c6dd-4914-ba67-321e7fd07188/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+        "ok": true,
+        "how": "attached",
+        "at": "2026-12-01T16:28:41.949Z"
+      }
     }
   ],
   "seen": {
@@ -3982,7 +4058,9 @@
         "https://blog.character.ai/cai-books/"
       ]
     },
-    "asks": []
+    "asks": [
+      "t3_1ya0r2i"
+    ]
   },
   "last": {
     "watch": "2026-12-01T15:54:39.494Z",
@@ -4035,7 +4113,8 @@
       "asks": "ok",
       "remind chatbotrefugees_sunday": "ok",
       "draft aigamedev": "ok",
-      "remind janitorai_refuges": "ok"
+      "remind janitorai_refuges": "ok",
+      "remind aichapp": "ok"
     },
     "report": "2026-11-16",
     "warned:draft help-indiehackers:2026-11-13": true,
@@ -4069,7 +4148,7 @@
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
     "newsAt": "2026-12-01T15:24:07.131Z",
-    "asksAt": "2026-12-01T04:52:54.586Z",
+    "asksAt": "2026-12-01T16:24:39.584Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,

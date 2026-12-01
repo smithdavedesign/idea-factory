@@ -6,7 +6,7 @@
     "summary": "A fun, weekend-buildable concept, but there is no evidence anyone wants a watch-only AI date for their OC or would pay for it, and moderation plus companion-chatbot and contest-law exposure is heavy for a near-zero-overhead owner. The only reachable audience (pro-AI OC roleplayers) is narrow and may skew young or NSFW.",
     "at": "2026-10-13T08:55:27.449Z"
   },
-  "updatedAt": "2026-12-01T16:19:55.374Z",
+  "updatedAt": "2026-12-01T16:34:59.283Z",
   "ownerApproved": true,
   "ownerDecision": {
     "decision": "build",
@@ -70,7 +70,7 @@
         "owner": "david",
         "label": "Launch posted",
         "done": true,
-        "evidence": "125 posts logged"
+        "evidence": "127 posts logged"
       },
       {
         "id": "firstUser",
@@ -96,7 +96,7 @@
     "total": 10,
     "buyer": "An adult (18+) who has written an original character and already roleplays it with AI, e.g. a regular in the r/CharacterAI or r/SillyTavernAI subreddits or an AI-roleplay Discord such as the Shapes Inc server; not art-first OC communities, which reject AI. No named individual or community size is verified.",
     "price": "$4 once",
-    "updatedAt": "2026-11-30T16:11:07.518Z"
+    "updatedAt": "2026-12-01T16:34:59.283Z"
   },
   "revenue": {
     "mrr": 0,
@@ -150,21 +150,21 @@
     "M4"
   ],
   "funnel": {
-    "at": "2026-12-01T16:19:55.374Z",
+    "at": "2026-12-01T16:34:59.283Z",
     "d7": {
-      "visit": 1360,
+      "visit": 1362,
       "signup": 0,
       "activate": 1,
       "checkout": 0
     },
     "prev7": {
-      "visit": 592,
+      "visit": 596,
       "signup": 0,
       "activate": 2,
       "checkout": 0
     },
     "all": {
-      "visit": 1784,
+      "visit": 1786,
       "signup": 0,
       "activate": 3,
       "checkout": 0
@@ -177,7 +177,7 @@
     "referrers7d": [
       {
         "host": "direct",
-        "visitors": 1330
+        "visitors": 1331
       },
       {
         "host": "reddit.com",
@@ -193,7 +193,7 @@
       },
       {
         "host": "m.facebook.com",
-        "visitors": 3
+        "visitors": 5
       }
     ],
     "burst7d": 592
