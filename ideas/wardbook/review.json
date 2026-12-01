@@ -1,0 +1,57 @@
+{
+  "verdict": "pass",
+  "score": 3,
+  "summary": "No California family filer has been found who wants this, the eligible audience is uncounted and buys rarely, and the five-page cap may push real users outside the tool. Charging for court-form preparation also carries an unresolved legal-registration risk.",
+  "forcingQuestions": {
+    "demand": {
+      "score": 2,
+      "evidence": "No first-hand complaint, request or purchase by a California family conservator. Preparer quotes (from about $2,500) and Court Ledger ($350, for professionals) show paid work, not demand for self-serve software."
+    },
+    "statusQuo": {
+      "score": 4,
+      "evidence": "Paid preparers, spreadsheets, blank forms and court self-help. Preparer price is sourced; a self-filer's hours and rejection rate are not, and the estate may be paying anyway."
+    },
+    "specificity": {
+      "score": 2,
+      "evidence": "A category narrowed by four eligibility conditions and self-filing, with no named person and no count of such filers."
+    },
+    "wedge": {
+      "score": 4,
+      "evidence": "A CSV-to-balance check is small and clear, but acceptance of a look-alike schedule is unknown and GC-405(A)/(C) are capped at five pages each."
+    },
+    "futureFit": {
+      "score": 3,
+      "evidence": "The court duty persists, but statement extraction is commoditising, Court Ledger could open to families, forms need upkeep and each case buys every one to two years."
+    }
+  },
+  "premises": [
+    "Family conservators prepare simplified accounts themselves in meaningful numbers: not supported.",
+    "Arithmetic and schedules are the main pain: partly supported by form complexity and preparer prices.",
+    "They would pay $59 for a draft: untested hypothesis.",
+    "Their transactions fit the five-page simplified schedules: doubtful, unmeasured.",
+    "Selling this needs no legal-document-assistant registration: open; B&P 6400 covers paid ministerial form completion and software is not addressed there.",
+    "Browser-only processing keeps cost at $0 and records private: supported.",
+    "No cheap tool already does it: only 'not found'; a search summary names Custos with GC-405 and CSV import, unverified because its page did not resolve."
+  ],
+  "alternatives": [
+    "Free eligibility checker and statement checklist with no form completion or payment (small, low risk, earns nothing).",
+    "The PRD: CSV to GC-405 draft with a $59 unlock (medium effort, high legal, accuracy and demand risk).",
+    "Sell to paralegals and registered legal document assistants who file repeatedly (competes with Court Ledger, needs standard GC-400).",
+    "Share an import-categorise-balance engine with the tallybinder idea (reuse, but creates no demand)."
+  ],
+  "wedge": "Ask a county probate self-help center and a few family filers first; if anything is built, a free eligibility check plus a CSV charges-versus-credits balance check, with no paid form preparation.",
+  "feasibility": {
+    "m1Weekend": true,
+    "zeroCost": true,
+    "notes": "Vite + TypeScript static site, Papa Parse, IndexedDB, integer-cents core, print CSS. The proving test: sample estate totals match a manual calculation to the cent and a 10.00 gap shows as unbalanced. Charging may not be $0 if legal-document-assistant registration applies."
+  },
+  "risks": [
+    "Demand is inferred and the audience is uncounted.",
+    "Document-assistant or unauthorised-practice rules may block charging.",
+    "A wrong court account harms the filer and the protected person.",
+    "Five-page cap may force standard GC-400 schedules, which are out of scope.",
+    "Court acceptance of a non-official layout is unknown.",
+    "Rare purchase, unmeasured search reach, form upkeep and possible existing competitors."
+  ],
+  "killCriteria": "Drop it if paid preparation needs registration, courts reject non-official schedules, most real exports exceed five pages, fewer than 3 California family filers with a due date appear in 21 days, or nobody pays $59 in advance."
+}
