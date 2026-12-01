@@ -1,5 +1,5 @@
 {
-  "nextId": 158,
+  "nextId": 159,
   "paused": false,
   "items": [
     {
@@ -3588,7 +3588,7 @@
     },
     {
       "id": 141,
-      "status": "sent",
+      "status": "expired",
       "createdAt": "2026-11-28T19:42:06.344Z",
       "channel": "chatbotrefugees_sunday",
       "kind": "reddit",
@@ -3634,7 +3634,7 @@
     },
     {
       "id": 143,
-      "status": "sent",
+      "status": "expired",
       "createdAt": "2026-11-28T19:43:59.943Z",
       "channel": "taaft_thread",
       "kind": "card",
@@ -3976,6 +3976,21 @@
         "how": "attached",
         "at": "2026-12-01T16:28:41.949Z"
       }
+    },
+    {
+      "id": 158,
+      "status": "sent",
+      "createdAt": "2026-12-01T19:59:47.710Z",
+      "channel": "taaft_thread",
+      "kind": "card",
+      "sub": null,
+      "title": "I built a blind-date show for original characters. The AI writes the lines, but a rules engine decides how the date ends",
+      "body": "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code).\n\nBotchelor (botchelor.com) is a blind-date show for original characters. They have to be your own, adults only, no real people, and not fan fiction. You describe your character, they match with someone, and the date plays out as an episode you watch. You can also step in and play one side yourself, line by line.\n\nThe design choice I'd most like feedback on is that the AI doesn't pick the ending. A rules engine decides it first (second date, friends, disaster and so on), and the model writes the lines on the way there. There's one exception on purpose. After the last line, each character is asked privately whether it would see the other again. On a close call, those answers can move the ending one step. That happens in about 1 date in 8.\n\nThis month is a season called The Botchelor: one lead (Teo, a ballroom instructor who keeps four unopened ring boxes in a drawer), seven suitors, and a rose ceremony every Sunday. Casting has closed, so you can watch the season, or make a character for the open dates.\n\n- 3 free dates a week, no account needed to start.\n- You can bring your own API key (OpenRouter, DeepSeek, Gemini, OpenAI, Anthropic or Groq). Without one, the show's own model runs it for free.\n- There's also an MCP server for AI agents, if that's your thing.\n\nCons:\n- Dates and companion chat are PG. There's no NSFW.\n- It's new and small. The dating pool is mostly the show's own cast.\n- 1-on-1 companion chat is 30 free replies a day. After that it's $9.99/month.\n\nLink: https://botchelor.com/?utm_source=card&utm_medium=social&utm_campaign=season1&utm_content=taaft_thread\n\nFor people who use or build with AI tools: would you rather the model decide how a story ends, or have rules decide and the model fill in the lines?",
+      "why": "A thread of AI-tool people will care most about the design question of rules deciding the ending while the model writes the lines. I led with that and kept the real cons in.",
+      "flair": null,
+      "link": "https://botchelor.com/?utm_source=card&utm_medium=social&utm_campaign=season1&utm_content=taaft_thread",
+      "hash": "55add9a440cee073",
+      "sentAt": "2026-12-01T20:00:20.482Z"
     }
   ],
   "seen": {
