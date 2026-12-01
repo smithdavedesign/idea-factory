@@ -1,0 +1,38 @@
+{
+  "title": "wardbook — California conservatorship court accounting from bank CSVs",
+  "repoName": "wardbook",
+  "oneLiner": "For California family conservators and guardians facing a court accounting, it turns bank CSVs into a balanced draft of the simplified GC-405 schedules for a one-time fee instead of a preparer quoting about $2,500.",
+  "overlaps": "none (nearest in shape is the passed idea tallybinder, a bank-CSV report for volunteer treasurers; different buyer and a court-mandated filing)",
+  "tags": [
+    "serious",
+    "consumer",
+    "one-time",
+    "reach:search",
+    "compliance",
+    "legal",
+    "caregiving"
+  ],
+  "effort": "Medium",
+  "confidence": "Low",
+  "sources": [
+    "https://courts.ca.gov/cms/rules/index/seven/rule7_575",
+    "https://courts.ca.gov/system/files?file=itc%2Fsp07-16.pdf",
+    "https://californiacarecompass.com/planning/conservatorship-california",
+    "https://www.laleablack.com/conservatorship-accounting",
+    "https://court-ledger.com/",
+    "https://www.fidura.app/",
+    "https://guardianpad.com/",
+    "https://www.etsy.com/listing/4623578931/guardianship-accounting-spreadsheet",
+    "https://dynastylegaldoc.com/family-law/conservatorship-annual-accounting/",
+    "https://www.justanswer.com/estate-law/6rkm1-i-21-year-old-son-s-guardian-nebraska.html",
+    "https://www.justanswer.com/family-law/n3s3h-fill-final-report-questions-schedule.html",
+    "https://riverside.courts.ca.gov/SelfHelp/Conservatorship/standardacctforms.pdf",
+    "https://www.laleablack.com/guardianship-accounting",
+    "https://guardianshipsoftware.com/advocord/Advocord-Guardianship-Software",
+    "https://www.banana.ch/apps/en/node/8978",
+    "https://www.courts.ca.gov/documents/gc400b.pdf",
+    "https://www.riverside.courts.ca.gov/system/files?file=simplifiedacctforms.pdf"
+  ],
+  "slug": "wardbook",
+  "recordedAt": "2026-12-01T17:05:01.792Z"
+}
