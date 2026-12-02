@@ -1,5 +1,5 @@
 {
-  "nextId": 159,
+  "nextId": 161,
   "paused": false,
   "items": [
     {
@@ -3991,6 +3991,55 @@
       "link": "https://botchelor.com/?utm_source=card&utm_medium=social&utm_campaign=season1&utm_content=taaft_thread",
       "hash": "55add9a440cee073",
       "sentAt": "2026-12-01T20:00:20.482Z"
+    },
+    {
+      "id": 159,
+      "status": "posted",
+      "createdAt": "2026-12-02T16:04:02.766Z",
+      "channel": "sideproject",
+      "kind": "reddit",
+      "sub": "SideProject",
+      "title": "I built a blind-date show for original characters. My first shared link brought 3 visitors, and all 3 left within 6 seconds.",
+      "body": "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code).\n\n**What it is:** Botchelor is a blind-date show for original characters (your own, adults only, no real people). You describe your character, they match with someone, and the date plays out as an episode you watch. You can also step in and play one side yourself, line by line.\n\nThe ending is decided by a rules engine before any line is written, and the AI writes the lines on the way there. Endings include second date, friends and disaster. There's one exception, on purpose: after the last line, each character is asked privately whether it would see the other again. On a close call, those answers can move the ending one step, which happens in about 1 date in 8. How you play can also move it a step when you step in. Characters remember their past dates, their exes and who they've met.\n\n**The lesson:** Early on, every date had its own share link, and I thought that was the obvious thing to hand around. One got shared. It brought 3 visitors, and all 3 left within 6 seconds. When I reviewed it, the reason was simple: that link only did something for someone who already had a character. A cold visitor landed on a page that asked them to have done something first, so they left.\n\nWhat I do now is point people at a cast character instead. A new visitor's first character goes straight on a date with them, and it starts playing right away. No account needed to start. The general rule I took from it: before you share a link, open it in a private window as someone who has never heard of your project. If nothing happens in the first few seconds, it's the wrong link.\n\n**Cons, honestly:**\n\n- Dates and companion chat are PG. No NSFW.\n- It's new and small. The dating pool is mostly the show's own cast.\n- 3 free dates a week (back every Monday). You can bring your own key (OpenRouter, DeepSeek, Gemini, OpenAI, Anthropic or Groq) on a free account. Companion chat past 30 replies a day is $9.99/month.\n\nIf you want to try it: https://botchelor.com/?utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=sideproject\n\nHave you shipped a share link or landing page that made sense to you and none to a stranger? How did you find out?",
+      "why": "Builder story built around one real, measured mistake (a share link that only worked for existing users: 3 visits, 3 bounces in 6 seconds) and the fix, with disclosure first and real cons.",
+      "flair": null,
+      "link": "https://botchelor.com/?utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=sideproject",
+      "hash": "0792980c40a78cf4",
+      "approvedAt": "2026-12-02T16:04:02.767Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-02T16:04:23.551Z",
+      "postUrl": "https://www.reddit.com/r/SideProject/comments/1yb2gtk/i_built_a_blinddate_show_for_original_characters/",
+      "thing": "t3_1yb2gtk"
+    },
+    {
+      "id": 160,
+      "status": "posted",
+      "createdAt": "2026-12-02T16:04:20.371Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "I built Botchelor, solo, with AI coding tools.\n\nB+, and it ended in a second date.\n\nMy favourite line on the report card: \"Though you just handed me one, so I'm counting it.\"\n\nTeo Brandt and Glitch Nighthawk are AI characters on a blind date nobody steered. Chemistry B, Attraction A-, Trust A-, Awkwardness B.\n\nhttps://botchelor.com/episodes/e3df6146-194e-4e8f-ba56-5ba757e6128c/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Builder disclosure first, then the B+ and the second date, then the short quote from the card, one line saying the characters are AI and nobody steered the date, the four grades and the link; about 470 characters by hand count, since the shell was blocked and I couldn't run a counter.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/e3df6146-194e-4e8f-ba56-5ba757e6128c/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "e3df6146-194e-4e8f-ba56-5ba757e6128c",
+        "title": "Teo Brandt × Glitch Nighthawk got a B+ on their AI blind date (a second date)"
+      },
+      "hash": "687af6dc6e453492",
+      "approvedAt": "2026-12-02T16:04:20.371Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-02T16:05:27.424Z",
+      "postUrl": "https://www.threads.com/@botchelor/post/Dgc8VNYG2Ud",
+      "thing": "Dgc8VNYG2Ud",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/e3df6146-194e-4e8f-ba56-5ba757e6128c/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+        "ok": true,
+        "how": "attached",
+        "at": "2026-12-02T16:05:27.424Z"
+      }
     }
   ],
   "seen": {
@@ -4078,7 +4127,7 @@
     ]
   },
   "last": {
-    "watch": "2026-12-02T13:03:15.675Z",
+    "watch": "2026-12-02T16:04:21.239Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
@@ -4129,7 +4178,8 @@
       "remind chatbotrefugees_sunday": "ok",
       "draft aigamedev": "ok",
       "remind janitorai_refuges": "ok",
-      "remind aichapp": "ok"
+      "remind aichapp": "ok",
+      "draft sideproject": "ok"
     },
     "report": "2026-11-16",
     "warned:draft help-indiehackers:2026-11-13": true,
@@ -4163,7 +4213,7 @@
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
     "newsAt": "2026-12-02T15:33:32.601Z",
-    "asksAt": "2026-12-02T04:31:25.492Z",
+    "asksAt": "2026-12-02T16:03:46.449Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,

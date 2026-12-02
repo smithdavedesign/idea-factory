@@ -906,6 +906,20 @@
       "postUrl": "https://www.threads.com/@botchelor/post/DgaaMmZGsn4",
       "postedAt": "2026-12-01T16:28:41.949Z",
       "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #157 on his phone; link tagged utm_content=threads."
+    },
+    {
+      "channel": "r/SideProject",
+      "url": "https://www.reddit.com/r/SideProject/",
+      "postUrl": "https://www.reddit.com/r/SideProject/comments/1yb2gtk/i_built_a_blinddate_show_for_original_characters/",
+      "postedAt": "2026-12-02T16:04:23.551Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #159 on his phone; link tagged utm_content=sideproject."
+    },
+    {
+      "channel": "Threads",
+      "url": null,
+      "postUrl": "https://www.threads.com/@botchelor/post/Dgc8VNYG2Ud",
+      "postedAt": "2026-12-02T16:05:27.424Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #160 on his phone; link tagged utm_content=threads."
     }
   ]
 }

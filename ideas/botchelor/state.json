@@ -6,7 +6,7 @@
     "summary": "A fun, weekend-buildable concept, but there is no evidence anyone wants a watch-only AI date for their OC or would pay for it, and moderation plus companion-chatbot and contest-law exposure is heavy for a near-zero-overhead owner. The only reachable audience (pro-AI OC roleplayers) is narrow and may skew young or NSFW.",
     "at": "2026-10-13T08:55:27.449Z"
   },
-  "updatedAt": "2026-12-02T15:57:21.964Z",
+  "updatedAt": "2026-12-02T16:12:27.315Z",
   "ownerApproved": true,
   "ownerDecision": {
     "decision": "build",
@@ -70,7 +70,7 @@
         "owner": "david",
         "label": "Launch posted",
         "done": true,
-        "evidence": "127 posts logged"
+        "evidence": "129 posts logged"
       },
       {
         "id": "firstUser",
@@ -96,7 +96,7 @@
     "total": 10,
     "buyer": "An adult (18+) who has written an original character and already roleplays it with AI, e.g. a regular in the r/CharacterAI or r/SillyTavernAI subreddits or an AI-roleplay Discord such as the Shapes Inc server; not art-first OC communities, which reject AI. No named individual or community size is verified.",
     "price": "$4 once",
-    "updatedAt": "2026-12-01T16:34:59.283Z"
+    "updatedAt": "2026-12-02T16:12:27.315Z"
   },
   "revenue": {
     "mrr": 0,
@@ -150,9 +150,9 @@
     "M4"
   ],
   "funnel": {
-    "at": "2026-12-02T15:57:21.964Z",
+    "at": "2026-12-02T16:12:27.315Z",
     "d7": {
-      "visit": 1425,
+      "visit": 1428,
       "signup": 0,
       "activate": 1,
       "checkout": 0
@@ -164,7 +164,7 @@
       "checkout": 0
     },
     "all": {
-      "visit": 1925,
+      "visit": 1929,
       "signup": 0,
       "activate": 3,
       "checkout": 0
@@ -177,11 +177,15 @@
     "referrers7d": [
       {
         "host": "direct",
-        "visitors": 1397
+        "visitors": 1399
       },
       {
         "host": "reddit.com",
         "visitors": 18
+      },
+      {
+        "host": "facebook.com",
+        "visitors": 5
       },
       {
         "host": "google.com",
@@ -190,10 +194,6 @@
       {
         "host": "m.facebook.com",
         "visitors": 4
-      },
-      {
-        "host": "facebook.com",
-        "visitors": 3
       }
     ],
     "burst7d": 592
