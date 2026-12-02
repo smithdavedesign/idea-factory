@@ -4119,7 +4119,8 @@
         "https://blog.character.ai/creator-bundle/",
         "https://blog.character.ai/memory/",
         "https://blog.character.ai/characters-character-the-women-powering-character-ai/",
-        "https://blog.character.ai/cai-books/"
+        "https://blog.character.ai/cai-books/",
+        "https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/"
       ]
     },
     "asks": [
@@ -4192,7 +4193,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-12-02T18:35:58.300Z",
+    "syncAt": "2026-12-02T21:36:19.343Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
@@ -4212,12 +4213,19 @@
     "warned:draft x:2026-11-22": true,
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
-    "newsAt": "2026-12-02T15:33:32.601Z",
+    "newsAt": "2026-12-02T21:36:19.343Z",
     "asksAt": "2026-12-02T19:06:12.426Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,
     "warned:news:2026-11-30": true,
     "warned:asks:2026-11-30": true
+  },
+  "newsHold": {
+    "name": "Character.AI",
+    "topic": "Character.AI",
+    "title": "Character.ai Announces Successful Completion of Section 363 Sales Auction",
+    "link": "https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/",
+    "since": "2026-12-02T21:36:19.343Z"
   }
 }
