@@ -1,0 +1,37 @@
+{
+  "title": "townround — a sourced local trivia round for bar-trivia hosts, every Monday",
+  "repoName": "townround",
+  "oneLiner": "For independent bar-trivia hosts who already buy national question packs, it delivers a weekly 10-question round about each venue's own town, every answer backed by a source link and dispute card, for $24 a month per venue.",
+  "overlaps": "none — no portfolio repo serves trivia hosts; the nearest is squadwrap (generated group content), which is consumer and friend-submitted",
+  "tags": [
+    "serious",
+    "business",
+    "saas",
+    "reach:community",
+    "ai",
+    "events",
+    "hospitality"
+  ],
+  "effort": "Medium",
+  "confidence": "Low",
+  "sources": [
+    "https://quizrunners.com",
+    "https://orb-cricket-3jsn.squarespace.com/trivia-content-solutions",
+    "https://quizado.com/compare/bar-trivia-company-vs-software",
+    "https://quizado.com/compare/quiz-runners-alternative",
+    "https://quizado.com/blog/how-to-plan-pub-trivia-night",
+    "https://www.thepennyhoarder.com/make-money/side-gigs/how-to-become-a-trivia-host",
+    "https://lastcalltrivia.com/diy/hosting/pricing-trivia-night/",
+    "https://trivnow.com/",
+    "https://www.watercoolertrivia.com/blog/four-trivia-questions-chatgpt-got-wrong-that-youll-get-right",
+    "https://www.nbcsportsboston.com/mlb/boston-red-sox/ai-chatbot-baseball-trivia/658795/?amp=1",
+    "https://www.geekswhodrink.com/about/who-we-are/",
+    "https://www.beer52.com/ferment/article/704/anything-but-trivial",
+    "https://community.openai.com/t/two-problems-easy-questions-and-false-responses/311427",
+    "https://longform.social/post/did:plc:tevykrhi4kibtsipzci76d76/2024-08-12-hosting-a-genai-trivia-night",
+    "https://questionone.com/faq/",
+    "https://triviaflow.io/pub-trivia-software"
+  ],
+  "slug": "townround",
+  "recordedAt": "2026-12-02T17:06:57.988Z"
+}
