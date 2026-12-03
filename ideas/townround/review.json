@@ -1,0 +1,89 @@
+{
+  "verdict": "pass",
+  "score": 4,
+  "summary": "Hosts do pay weekly for national trivia packs, but nobody was found asking for a local round, and Wikidata/Wikipedia can't supply ~520 fresh local facts a year for most towns. A $24/month add-on sold to a scattered audience one DM at a time is weak demand on top of a structural supply problem.",
+  "forcingQuestions": {
+    "demand": {
+      "score": 3,
+      "evidence": "Spend on national packs is documented (QuizRunners $27/kit, Big Dumb Face $51.75–$69/event), but demand for a local round rests on one hosting guide's advice (quizado.com blog) and one UK anecdote (beer52.com). RESEARCH.md: 'No first-hand request … was found.'"
+    },
+    "statusQuo": {
+      "score": 4,
+      "evidence": "Hosts write the local round from Wikipedia and their own knowledge, or skip it. The '1–2 hours a week' figure is unsourced, and the host's own local lore is better material than Wikidata. National packs already include current events."
+    },
+    "specificity": {
+      "score": 4,
+      "evidence": "A clear role and moment (an independent host, 2–6 nights, $50–$250 a night per thepennyhoarder.com; Sunday prep or Wednesday disputes), but no named host or quote. The dispute pain comes from AI-written nights (longform.social), not from fact-checked pro packs."
+    },
+    "wedge": {
+      "score": 6,
+      "evidence": "One emailed PDF round about your town, each answer sourced, can be made by hand or with the M1 CLI. But the subscription needs ~520 non-repeating facts per venue per year, and small towns run out (RESEARCH.md risk)."
+    },
+    "futureFit": {
+      "score": 4,
+      "evidence": "Search-grounded LLMs with citations make sourced local questions a free prompt. Quizado and Trivnow already generate AI rounds (Trivnow reportedly with source URLs), so a 'local' preset is a small feature for them."
+    }
+  },
+  "premises": [
+    "Hosts already pay weekly for question content (supported: vendor prices documented).",
+    "Hosts want a local round and see writing it as a chore, not their craft (no evidence; the research flags the opposite risk).",
+    "Wikidata/Wikipedia hold enough facts within ~25 miles for a 52-week no-repeat weekly round (unverified; likely false under ~100k population).",
+    "Encyclopedic town facts make a fun bar round (unverified; good local rounds are lore and current events).",
+    "Source links matter to hosts using fact-checked pro packs (weak; the dispute evidence comes from AI-written nights).",
+    "Independent hosts can be reached for $0 (weak; groups restrict promotion, so the plan relies on one-by-one DMs)."
+  ],
+  "alternatives": [
+    "Concierge test (S, low risk): DM 30 hosts from trivia-finder sites, hand-make one sourced local round each with an LLM plus a manual check, and ask for $24 for the next four weeks. No code.",
+    "Full roadmap (M–L, high risk): the CLI and verification gate, then slides, Stripe and the Monday scheduler. It builds the subscription machine before measuring fact coverage.",
+    "Lateral (M, medium risk): sell the verification gate instead. 'Check my round' adds a source link or a flag to every answer in any host's questions, AI-made or hand-written, which removes the fact-supply limit.",
+    "Extend an existing repo: none fits; no trivia, events or hospitality repo in David's portfolio (squadwrap is consumer, friend-submitted content)."
+  ],
+  "wedge": "One free emailed PDF: a 10-question round about the host's own town with a source link under every answer, followed by a $24 ask for the next month. Measure fact coverage for the town first.",
+  "feasibility": {
+    "m1Weekend": true,
+    "zeroCost": true,
+    "notes": "Node + TypeScript CLI: Wikidata SPARQL and the Wikipedia REST API, a local Ollama model, a substring and second-pass gate, pdfkit; about 6–8 files with fixture tests and nothing hosted. Use a different model or a deterministic check for the 'independent' second pass, normalise units in numeric answers, and cite Wikipedia permalinks (oldid). The one test that proves M1: across 20 real towns of 10k–100k people, ≥80% yield 10 gate-passed questions within 25 miles, and a human check of 200 shipped answers finds ≤4 wrong (plus the fixture test that rejects '1858 vs 1859')."
+  },
+  "risks": [
+    "Demand is entirely inferred; no host was found asking for this.",
+    "Fact exhaustion: ~520 facts per venue per year exceeds what Wikidata holds for most towns, so the radius widens and the round stops being local.",
+    "Encyclopedic facts (elevation, sister cities) are dull at a bar; the fun local material isn't in Wikidata.",
+    "Small ticket for a scattered audience: $24/month per venue sold by individual DMs; 50 venues is about $1,200/month at best.",
+    "Hosts may see local knowledge as their craft and refuse to outsource it.",
+    "Easy to copy: incumbents with AI rounds, or a host with any search-grounded chatbot.",
+    "One wrong answer read aloud damages trust; a source link shifts the blame but doesn't remove it."
+  ],
+  "killCriteria": "Drop it if fewer than 10 of 30 DM'd hosts accept a free sample round, if none pay $24 for month two, if the median 25-mile radius for a 10k–100k town yields fewer than ~150 verified facts, or if sample users say they'd rewrite most of the questions.",
+  "landing": {
+    "headline": "A local round about your town, every Monday, every answer sourced",
+    "subhead": "10 questions about your venue's own town each week, each answer with a source link to show when a team disputes it. Use it alongside the pack you already buy.",
+    "bullets": [
+      "Skip the Sunday-night Wikipedia hunt for local questions",
+      "Every answer comes with a source link to settle disputes on the spot",
+      "Mixed difficulty: 4 easy, 4 medium, 2 hard, plus a tiebreaker",
+      "Works on paper or pasted into Quizado, Trivnow or Kahoot"
+    ],
+    "cta": "Get a free round",
+    "audience": "Independent bar-trivia hosts running 2–6 weekly nights who already buy a national question pack"
+  },
+  "launch": {
+    "channels": [
+      {
+        "name": "r/trivia",
+        "url": "https://www.reddit.com/r/trivia/",
+        "why": "Hosts and quiz writers gather there; a free sample round is a giveaway, not an ad."
+      },
+      {
+        "name": "r/pubquiz",
+        "url": "https://www.reddit.com/r/pubquiz/",
+        "why": "Pub-quiz hosts, the core buyers, where local rounds are a common topic."
+      },
+      {
+        "name": "Direct DMs to hosts listed on trivia-finder sites",
+        "url": "https://www.geekswhodrink.com/venues/",
+        "why": "Finder listings name the venues and hosts in each metro; DMs are the channel the research expects to work."
+      }
+    ],
+    "post": "Trivia hosts: do you run a local round about your venue's town, and how long does it take you to write? I'm testing a weekly 10-question local round where every answer comes with a source link you can show when a team argues. Free sample for your town here: {url}. Honest question: would you use a ready-made local round, or is writing it part of the fun of hosting?"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "verdict": "pass",
+  "score": 5,
+  "summary": "Unpaid hotel commissions are a real, documented pain (ASTA and Onyx both built tools for it), but host agencies and $20/mo tools like JourneyFuse already cover tracking, and ASTA's ~$60k a year in recoveries suggests few cases. The thin wedge (template letters plus a due date), the ~$1.6k ARR ceiling and no advisor reach for David make it a pass.",
+  "forcingQuestions": {
+    "demand": {
+      "score": 5,
+      "evidence": "Institutional signals are strong: ASTA's Report a Hotel tool and Watch List, Onyx's status tool (Aug 2026), named advisors recovering $3k–$16k (globalagents.us, onyxcentersource.com). But ASTA recovered only ~$60k across all of 2026, no first-hand thread was found, and nobody has said they would pay for a tracker. The wins came from ASTA's leverage, not from noticing sooner."
+    },
+    "statusQuo": {
+      "score": 4,
+      "evidence": "Host-agency back offices usually include commission tracking (Fora, search summary). JourneyFuse sells outstanding-commission alerts at $20–25/mo, Tern AI-reads statements, and free spreadsheets (Voyagr) and Etsy templates exist. Onyx lookup plus ASTA report cover escalation. What remains is drafting a letter a few times a year."
+    },
+    "specificity": {
+      "score": 5,
+      "evidence": "Real names (Toni Temple, Joyce Davis, Kelli Benitez), but Temple is at Cruise Planners, a host with its own back office. The likeliest buyer is an IATA-independent group or wedding specialist with no host. That segment's size is unmeasured (RESEARCH.md risks)."
+    },
+    "wedge": {
+      "score": 5,
+      "evidence": "Paste a confirmation to get the expected commission and checkout+45 due date, plus one overdue email with a drafted hotel letter: shippable in days. The moat is only price ($79/yr vs $240/yr JourneyFuse), JourneyFuse could add letters in an afternoon, and 20 payers is ~$1,580 ARR."
+    },
+    "futureFit": {
+      "score": 4,
+      "evidence": "Onyx payment visibility, ASTA's public watch list, CRM AI reconciliation (Tern) and centralised commission payment are each closing the gap. Only the dispute evidence trail lasts, and ASTA could absorb it."
+    }
+  },
+  "premises": [
+    "Advisors lose meaningful money to unpaid hotel commissions: supported (ASTA recoveries, named cases), size unmeasured.",
+    "The bottleneck is noticing the miss and knowing the escalation steps: partly supported (Onyx CCO quote); the wins came from ASTA's leverage.",
+    "A meaningful share of advisors chase hotels themselves rather than through a host: unsupported, flagged as unmeasured.",
+    "Advisors will forward guest confirmations to a new tool: unsupported, PII trust concern.",
+    "Plan Harmony's Dec 31, 2026 shutdown creates switchers: single source, a small one-time window that closes in four weeks.",
+    "Advisors are reachable for $0: weak; advisor Facebook groups and host communities restrict promotion."
+  ],
+  "alternatives": [
+    "A (minimal): a free static commission due-date + ASTA-eligibility + chase-letter generator, no accounts; measures use via search traffic. Effort S, risk Low. Recommended if anything.",
+    "B (ideal): the full PRD ledger with email-in, digest, chase steps, PDF packet, import and stats. Effort M–L, risk High.",
+    "C (lateral): a Plan Harmony exit importer that turns the CSV export into an overdue-commission report; rides the why-now but the window ends 2026-12-31.",
+    "D (reuse): no existing repo of David's fits. A shared 'evidence ledger + dated escalation packet' kit could serve the sibling ideas proofpack, listvault and stayproof, none of them built yet."
+  ],
+  "wedge": "Paste one hotel confirmation and get the expected commission and its checkout+45 due date, then one email when it goes overdue with the hotel chase letter already drafted. No PDF, import, stats or email-in.",
+  "feasibility": {
+    "m1Weekend": true,
+    "zeroCost": true,
+    "notes": "Cloudflare Workers + Hono + D1 + Pages, pdf-lib, all free tier (policy's second host), workers.dev URL, no paid API; LLM fallback dev-only. About 6 files, one table. Needs per-advisor auth (magic link or secret URL), UTC whole-day date math, and card-number stripping before persisting. The proving test: a stay with checkOut 2026-10-05, 250 x 3 nights at 10% gives expectedCommission 75.00 and dueDate 2026-11-19; overdue filter excludes it on 2026-11-19 and includes it on 2026-11-20."
+  },
+  "risks": [
+    "Hosted advisors are already covered by their host; the real market may be a small IATA-independent slice.",
+    "JourneyFuse ($20–25/mo) already alerts on outstanding commissions and can add chase letters trivially.",
+    "Tiny revenue ceiling: $79/yr x 20 = ~$1,580 ARR as the continue bar.",
+    "No $0 distribution: advisor communities ban promotion, and David has no travel-trade presence (low founder fit).",
+    "PII trust: forwarding guest names and stay dates to an unknown tool.",
+    "Confirmation formats vary widely; extraction accuracy is unknown.",
+    "The why-now (Plan Harmony shutdown) expires 2026-12-31, before a test plus build.",
+    "Onyx, ASTA and CRMs are each closing part of the gap."
+  ],
+  "killCriteria": "Drop it if any of these happens: fewer than 5 signups from at least 150 targeted advisor visitors in 14 days; zero $79/yr clicks; more than half of the first 10 advisors contacted say their host already tracks and chases hotel commissions; no advisor can name an unpaid hotel commission from the last year that they only found late; JourneyFuse or Tern ships chase letters or an ASTA packet.",
+  "landing": {
+    "headline": "Hotels still owe you commission. Do you know which ones?",
+    "subhead": "Paste a hotel confirmation. stayowed works out the commission you're owed, flags it 45 days after checkout and drafts the chase to the hotel, Onyx and ASTA.",
+    "bullets": [
+      "Expected commission and due date from a pasted confirmation",
+      "An overdue alert 45 days after checkout, ASTA's own threshold",
+      "Drafted hotel chase letters with dates logged for your records",
+      "A one-page evidence summary for ASTA's Report a Hotel or your host",
+      "$79/year: no full CRM needed"
+    ],
+    "cta": "Find my unpaid stays",
+    "audience": "IATA-independent and boutique travel advisors who book hotel groups, weddings and luxury stays and track commissions in a spreadsheet or Plan Harmony"
+  },
+  "launch": {
+    "channels": [
+      {
+        "name": "r/TravelAgents",
+        "url": "https://www.reddit.com/r/TravelAgents/",
+        "why": "Independent advisors discuss commissions and back-office pain; ask a question rather than promote."
+      },
+      {
+        "name": "Host Agency Reviews community",
+        "url": "https://hostagencyreviews.com/",
+        "why": "Home-based advisors comparing hosts and back-office tools; shows whether hosts already cover chasing."
+      }
+    ],
+    "post": "Hotel commissions that never arrive: ASTA has recovered about $60k for advisors this year, including one paid 113 days late. I'm testing a small tool that flags a stay 45 days after checkout and drafts the chase letters to the hotel, Onyx and ASTA: {url}. Question for advisors: does your host agency chase unpaid hotel commissions for you, or do you do it yourself?"
+  }
+}
