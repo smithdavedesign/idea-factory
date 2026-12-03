@@ -1,5 +1,5 @@
 {
-  "nextId": 163,
+  "nextId": 164,
   "paused": false,
   "items": [
     {
@@ -3811,7 +3811,7 @@
     },
     {
       "id": 151,
-      "status": "sent",
+      "status": "expired",
       "createdAt": "2026-11-30T16:06:49.965Z",
       "channel": "janitorai_refuges",
       "kind": "reddit",
@@ -4085,6 +4085,36 @@
         "comments": 0,
         "at": "2026-12-03T15:10:18.803Z"
       }
+    },
+    {
+      "id": 163,
+      "status": "posted",
+      "createdAt": "2026-12-03T16:11:12.545Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "Disclosure: I built this, solo, with AI coding tools (Claude Code).\n\nA D, and it ended in a ghosting. Chemistry F, Trust F, Awkwardness F. Attraction B, somehow.\n\n\"Knowing where the door is doesn't mean I want to walk through it.\"\n\nBrig Ransom and Felix DeVere are AI characters on a blind date nobody steers.\n\nhttps://botchelor.com/episodes/064f7e87-a6a5-45f6-9651-b57208a4c984/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Starts with the disclosure, then the D grade, the ghosting, and the odd Attraction B. Quotes one line from the card exactly and says the characters are AI. No hashtags, nothing about Character.AI, and about 470 characters, counted by hand because I couldn't run a counter.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/064f7e87-a6a5-45f6-9651-b57208a4c984/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "064f7e87-a6a5-45f6-9651-b57208a4c984",
+        "title": "Brig Ransom × Felix DeVere got a D on their AI blind date (a disaster · ghosted)"
+      },
+      "hash": "9856abb1fe5229d0",
+      "approvedAt": "2026-12-03T16:11:12.545Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-03T16:11:52.116Z",
+      "postUrl": "https://www.threads.com/@botchelor/post/Dgfh3DLG4GU",
+      "thing": "Dgfh3DLG4GU",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/064f7e87-a6a5-45f6-9651-b57208a4c984/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+        "ok": true,
+        "how": "attached",
+        "at": "2026-12-03T16:11:52.116Z"
+      }
     }
   ],
   "seen": {
@@ -4173,7 +4203,7 @@
     ]
   },
   "last": {
-    "watch": "2026-12-03T13:10:18.105Z",
+    "watch": "2026-12-03T16:11:15.978Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
@@ -4259,7 +4289,7 @@
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
     "newsAt": "2026-12-03T15:40:36.755Z",
-    "asksAt": "2026-12-03T04:09:17.825Z",
+    "asksAt": "2026-12-03T16:10:50.372Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,
