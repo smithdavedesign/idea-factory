@@ -1,5 +1,5 @@
 {
-  "nextId": 161,
+  "nextId": 163,
   "paused": false,
   "items": [
     {
@@ -3747,7 +3747,7 @@
     },
     {
       "id": 148,
-      "status": "sent",
+      "status": "expired",
       "createdAt": "2026-11-30T02:32:00.296Z",
       "channel": "video",
       "kind": "video",
@@ -4039,6 +4039,45 @@
         "ok": true,
         "how": "attached",
         "at": "2026-12-02T16:05:27.424Z"
+      }
+    },
+    {
+      "id": 161,
+      "status": "sent",
+      "createdAt": "2026-12-03T02:37:55.105Z",
+      "channel": "video",
+      "kind": "video",
+      "title": "",
+      "body": "Botchelor Day 2: how did Nell and Teo's date end? Fourth date, just friends, or disaster?\nLast episode's answer: Star and Sweet → a ninth date 💘\n\nCall it in the comments: the answer is in tomorrow's episode.\nCan't wait? The whole date: botchelor.com/episodes/fa9ccabc-b553-4261-a44f-ece1b20f67f7?s=tiktok\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #aidrama",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-03-nell-abiodun-teo-brandt/post.mp4",
+      "episode": "fa9ccabc-b553-4261-a44f-ece1b20f67f7",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-03-nell-abiodun-teo-brandt",
+      "hash": "95984abc625dae07",
+      "sentAt": "2026-12-03T02:38:29.117Z"
+    },
+    {
+      "id": 162,
+      "status": "posted",
+      "createdAt": "2026-12-03T02:38:29.121Z",
+      "channel": "youtube_shorts",
+      "kind": "youtube",
+      "title": "Botchelor Day 2: how did Nell and Teo's date end? Fourth date, just friends, or disaster? #Shorts",
+      "body": "Botchelor Day 2: how did Nell and Teo's date end? Fourth date, just friends, or disaster?\nLast episode's answer: Star and Sweet → a ninth date 💘\n\nCall it in the comments: the answer is in tomorrow's episode.\nCan't wait? The whole date: botchelor.com/episodes/fa9ccabc-b553-4261-a44f-ece1b20f67f7?s=youtube\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #aidrama",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-03-nell-abiodun-teo-brandt/post.mp4",
+      "episode": "fa9ccabc-b553-4261-a44f-ece1b20f67f7",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-03-nell-abiodun-teo-brandt",
+      "hash": "4f54b9f160e945a2",
+      "approvedAt": "2026-12-03T02:38:29.121Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-03T02:38:36.713Z",
+      "postUrl": "https://www.youtube.com/shorts/splXf4_vlE8",
+      "thing": "splXf4_vlE8",
+      "image": {
+        "source": "kit",
+        "kit": "2026-12-03-nell-abiodun-teo-brandt",
+        "ok": true,
+        "how": "thumbnail",
+        "at": "2026-12-03T02:38:36.713Z"
       }
     }
   ],
