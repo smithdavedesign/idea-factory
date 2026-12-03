@@ -1,0 +1,34 @@
+{
+  "title": "stayowed — unpaid hotel commission chaser for independent travel advisors",
+  "repoName": "stayowed",
+  "oneLiner": "For independent travel advisors, it turns forwarded hotel confirmations into an expected-commission ledger, flags each stay 45 days after checkout, and drafts the hotel → Onyx → ASTA chase, for $79/year instead of a $20–$49/month CRM.",
+  "overlaps": "Open-Travel (travel planning bot for travelers): same travel domain but a different user and job. This is back-office commission recovery for advisors. No existing repo covers it.",
+  "tags": [
+    "serious",
+    "business",
+    "saas",
+    "reach:community",
+    "travel"
+  ],
+  "effort": "Medium",
+  "confidence": "Low",
+  "sources": [
+    "https://globalagents.us/news/asta-opens-hotel-watch-list-public-commission-recoveries-near-60000",
+    "https://www.travelpulse.com/news/agents/asta-recovers-nearly-15-000-in-unpaid-hotel-commissions",
+    "https://www.travelmarketreport.com/hotels-resorts/articles/asta-publishes-quarterly-hotel-watch-list-recovered-commissions-top-45000",
+    "https://onyxcentersource.com/news/onyx-centersource-launches-commission-payment-status-tool-to-give-travel-advisors-clearer-payment-visibility/",
+    "https://www.dhitiservices.com/blog/unpaid-hotel-commissions/",
+    "https://journeyfuse.com/travel-commission-tracking",
+    "https://tern.travel/pricing",
+    "https://saascrmreview.com/traveljoy-pricing/",
+    "https://www.planharmony.com/blog/signs-youve-outgrown-spreadsheets-as-a-travel-advisor/",
+    "https://www.etsy.com/market/travel_agency_excel_template",
+    "https://saascrmreview.com/tern-review/",
+    "https://hostagencyreviews.com/travel-agency-software/traveljoy",
+    "https://www.foratravel.com/join/resources/travel-agent-commission-tracking-software",
+    "https://www.travelpulse.com/news/hotels-and-resorts/astas-hotel-reporting-tool-recovers-more-than-20k-in-travel-advisor-commissions",
+    "https://voyagr.travel/resources/commission-tracking-spreadsheet"
+  ],
+  "slug": "stayowed",
+  "recordedAt": "2026-12-03T17:04:35.073Z"
+}
