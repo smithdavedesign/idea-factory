@@ -1,5 +1,5 @@
 {
-  "nextId": 166,
+  "nextId": 167,
   "paused": false,
   "items": [
     {
@@ -3979,7 +3979,7 @@
     },
     {
       "id": 158,
-      "status": "sent",
+      "status": "expired",
       "createdAt": "2026-12-01T19:59:47.710Z",
       "channel": "taaft_thread",
       "kind": "card",
@@ -4161,6 +4161,21 @@
       "why": "The Character.AI rescue post David asked for, written as an update on the 21 Nov post so it isn't a repeat: it now takes card files and a history box, and it corrects that post's wrong 'you don't steer it'. Disclosure first, cons stated plainly, nothing on Character.AI's own situation, one question ",
       "link": "https://botchelor.com/import?from=cai&utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=chatbotrefugees_sunday",
       "sentAt": "2026-12-04T16:47:24.460Z"
+    },
+    {
+      "id": 166,
+      "status": "sent",
+      "createdAt": "2026-12-04T20:19:22.657Z",
+      "channel": "taaft_thread",
+      "kind": "card",
+      "sub": null,
+      "title": "Reply in TAAFT's monthly indie-tool thread on X",
+      "body": "Disclosure: I built this with Claude Code.\nBotchelor: a blind-date show for your own characters. Describe one, it gets a match, and you watch the date like an episode, or step in and play one side.\n3 free dates a week, no sign-up. PG only, still small.\nhttps://botchelor.com/?utm_source=card&utm_medium=social&utm_campaign=season1&utm_content=taaft_thread",
+      "why": "TAAFT's thread is a one-tool-per-reply pitch on X, so this is a short plain pitch under 280 characters (the link counts as 23): disclosure first, what the product does, the free tier and two honest cons, and nothing about Character.AI.",
+      "flair": null,
+      "link": "https://botchelor.com/?utm_source=card&utm_medium=social&utm_campaign=season1&utm_content=taaft_thread",
+      "hash": "ece1c4c832d521a7",
+      "sentAt": "2026-12-04T20:20:25.227Z"
     }
   ],
   "seen": {
