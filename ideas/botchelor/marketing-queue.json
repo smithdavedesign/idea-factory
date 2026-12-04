@@ -1,5 +1,5 @@
 {
-  "nextId": 165,
+  "nextId": 166,
   "paused": false,
   "items": [
     {
@@ -3903,7 +3903,7 @@
     },
     {
       "id": 155,
-      "status": "sent",
+      "status": "expired",
       "createdAt": "2026-12-01T16:24:42.557Z",
       "channel": "aichapp",
       "kind": "reddit",
@@ -4145,6 +4145,22 @@
         "how": "attached",
         "at": "2026-12-04T16:16:09.573Z"
       }
+    },
+    {
+      "id": 165,
+      "status": "sent",
+      "createdAt": "2026-12-04T16:46:45.028Z",
+      "channel": "chatbotrefugees_sunday",
+      "kind": "reddit",
+      "sub": "ChatbotRefugees",
+      "title": "I'm the dev: bring over a character you wrote, as pasted text or a card file, and watch a one-minute speed date (PG, 3 free a week)",
+      "body": "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code).\n\nI posted the character import here two weeks ago. Here's what it does now, plus one correction.\n\n- Paste the character as text, or drop in a card file (.json or .png). For text from a Character.AI creator page, label the fields (Name:, Tagline:, Description:, Greeting:, Definition:) and the builder opens filled in. Nothing is saved until you press Create.\n- There's an optional second box for a chat log, lorebook or example dialogue. It gets boiled down to at most 8 short lines, and you pick which ones to keep. The raw log isn't stored.\n- The correction: last time I said you don't steer the date. You can. Step in and play one side line by line, and how you play can move the ending a step.\n\nPlainly:\n\n- It's not a chat app. The first date is a speed date of about a minute, then the character texts you.\n- It's PG. A character written for adult chat keeps their personality and loses the scenes, and the builder tells you which lines it left out.\n- Nothing is fetched from your Character.AI account. You paste the text yourself, and it's not connected to Character.AI.\n- 3 free dates a week, no account needed to start.\n- It's new and small, so most of the dating pool is the show's own cast.\n\nBring one over: https://botchelor.com/import?from=cai&utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=chatbotrefugees_sunday\n\nDid the date sound like your character?",
+      "hand": true,
+      "flair": "Promotion Sunday",
+      "hash": "97fb2f2352dcf135",
+      "why": "The Character.AI rescue post David asked for, written as an update on the 21 Nov post so it isn't a repeat: it now takes card files and a history box, and it corrects that post's wrong 'you don't steer it'. Disclosure first, cons stated plainly, nothing on Character.AI's own situation, one question ",
+      "link": "https://botchelor.com/import?from=cai&utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=chatbotrefugees_sunday",
+      "sentAt": "2026-12-04T16:47:24.460Z"
     }
   ],
   "seen": {
