@@ -7,7 +7,7 @@
     "at": "2026-10-13T06:29:40.990Z",
     "notionAt": "2026-10-13T06:29:42.454Z"
   },
-  "updatedAt": "2026-12-04T22:47:03.069Z",
+  "updatedAt": "2026-12-04T23:32:44.764Z",
   "ownerApproved": true,
   "ownerDecision": {
     "decision": "build",
@@ -139,15 +139,15 @@
     "M4"
   ],
   "funnel": {
-    "at": "2026-12-04T22:47:03.069Z",
+    "at": "2026-12-04T23:32:44.764Z",
     "d7": {
-      "visit": 1,
+      "visit": 0,
       "signup": 0,
       "activate": 0,
       "checkout": 0
     },
     "prev7": {
-      "visit": 1,
+      "visit": 2,
       "signup": 0,
       "activate": 0,
       "checkout": 0
@@ -163,12 +163,7 @@
       "activate": false,
       "checkout": false
     },
-    "referrers7d": [
-      {
-        "host": "direct",
-        "visitors": 1
-      }
-    ]
+    "referrers7d": []
   },
   "golive": {
     "mergedAt": "2026-10-13T21:33:03.596Z",
