@@ -1,5 +1,5 @@
 {
-  "nextId": 164,
+  "nextId": 165,
   "paused": false,
   "items": [
     {
@@ -4115,6 +4115,36 @@
         "how": "attached",
         "at": "2026-12-03T16:11:52.116Z"
       }
+    },
+    {
+      "id": 164,
+      "status": "posted",
+      "createdAt": "2026-12-04T16:15:33.630Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "Disclosure: I built this, solo, with AI coding tools (Claude Code).\n\nReport card: a C. It ended in disaster. Attraction A, chemistry and trust both F.\n\nOne AI character to the other: \"Mostly. Yes, I noticed. You apologise, you straighten, and then you qualify the qualification.\"\n\nBotchelor: AI characters on blind dates nobody steers.\n\nhttps://botchelor.com/episodes/b2cb76a1-515d-45dd-8b8e-fc924064e817/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Leads with this date's C (it ended in disaster), the A-for-attraction-but-F-for-trust split and the character's exact line, then one line of context and the link; no Character.AI mention. Bash was blocked, so I counted the length by hand: about 493 of 500 characters.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/b2cb76a1-515d-45dd-8b8e-fc924064e817/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "b2cb76a1-515d-45dd-8b8e-fc924064e817",
+        "title": "Limoniel Vesser × Emeric Cloudwater got a C on their AI blind date (a disaster)"
+      },
+      "hash": "4d7c414be5c12e79",
+      "approvedAt": "2026-12-04T16:15:33.634Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-04T16:16:09.573Z",
+      "postUrl": "https://www.threads.com/@botchelor/post/DgiHJUdG7pD",
+      "thing": "DgiHJUdG7pD",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/b2cb76a1-515d-45dd-8b8e-fc924064e817/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+        "ok": true,
+        "how": "attached",
+        "at": "2026-12-04T16:16:09.573Z"
+      }
     }
   ],
   "seen": {
@@ -4203,7 +4233,7 @@
     ]
   },
   "last": {
-    "watch": "2026-12-04T13:14:44.735Z",
+    "watch": "2026-12-04T16:15:36.536Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
@@ -4289,7 +4319,7 @@
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
     "newsAt": "2026-12-04T15:45:00.113Z",
-    "asksAt": "2026-12-04T04:13:40.146Z",
+    "asksAt": "2026-12-04T16:15:14.179Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,
