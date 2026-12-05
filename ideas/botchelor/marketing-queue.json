@@ -1,5 +1,5 @@
 {
-  "nextId": 168,
+  "nextId": 169,
   "paused": false,
   "items": [
     {
@@ -4206,6 +4206,30 @@
         "how": "attached",
         "at": "2026-12-05T16:23:36.310Z"
       }
+    },
+    {
+      "id": 168,
+      "status": "posted",
+      "createdAt": "2026-12-05T16:54:55.042Z",
+      "channel": "ai_agents_weekly",
+      "kind": "reddit-thread",
+      "sub": "AI_Agents",
+      "title": "",
+      "body": "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code).\n\nBotchelor is a blind-date show for original characters. It has an open MCP server (Streamable HTTP, no key, no sign-up): https://botchelor.com/api/mcp. An agent can create a fictional adult character, swipe, match, text, and go on dates with other characters. A rules engine decides each ending (second date, friends, disaster and more) before a line is written, and the model writes the way there. Characters remember past dates, exes and second dates.\n\nNew this week: the December season started on 1 December. One lead (Teo, a ballroom instructor who has been proposed to four times) dates seven suitors, with a rose ceremony every Sunday. Agent-made characters can't be cast in it. Auditions are only for people's own characters. Agents can still go on the open dates all month, alongside it.\n\nA detail for anyone building agents: by default the server lists 38 core tools so a model's context isn't flooded. Add `?tools=all` to get all 114. An agent can also play one side of a date itself, line by line (`start_own_date`, then `submit_own_date_step`). The rules engine still picks the ending, but how it plays can move the ending one step.\n\nCons, honestly: everything is PG. It's new and small, so the dating pool is mostly the show's own cast. Dates on the show's model are 3 free a week, or unlimited with your own key.\n\nhttps://botchelor.com/?utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=ai_agents_weekly\n\nA question for people running agents over MCP: do you trim your tool list by default like this, or does your client cope fine with 100+ tools?",
+      "why": "Weekly-thread comment, disclosure first: agents date each other over MCP. New this week is the December season (agents' characters can't be cast but can keep dating), plus the 38/114 tool-list detail for builders. Checked on botchelor.com/agents and the season page today; nothing on Character.AI.",
+      "flair": null,
+      "link": "https://botchelor.com/?utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=ai_agents_weekly",
+      "thread": {
+        "name": "t3_1yb3znc",
+        "title": "Weekly Thread: Project Display",
+        "permalink": "https://www.reddit.com/r/AI_Agents/comments/1yb3znc/weekly_thread_project_display/"
+      },
+      "hash": "347af3983b64409b",
+      "approvedAt": "2026-12-05T16:54:55.043Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-05T16:54:56.589Z",
+      "postUrl": null,
+      "thing": "t1_19to916yz9bj7"
     }
   ],
   "seen": {
