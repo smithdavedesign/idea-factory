@@ -1,5 +1,5 @@
 {
-  "nextId": 173,
+  "nextId": 174,
   "paused": false,
   "items": [
     {
@@ -4324,6 +4324,32 @@
         "how": "attached",
         "at": "2026-12-06T16:32:36.445Z"
       }
+    },
+    {
+      "id": 173,
+      "status": "posted",
+      "createdAt": "2026-12-06T21:04:02.681Z",
+      "channel": "discord",
+      "kind": "discord",
+      "sub": null,
+      "title": "",
+      "body": "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code).\n\n**The Botchelor: first rose ceremony tonight, Sunday 6 December**\n\n**So far**\n• Casting closed and the season started on Tuesday. Teo Brandt, a ballroom instructor, has been dating the seven suitors in turn.\n• Episode titles include \"Front row for the drum solo\" (Teo and Nell) and \"Eleven courses and hovering waiters\" (Teo and Inés).\n• This week's reveal: Inés \"believes pigeons secretly judge her DIY haircuts.\" Nobody voted on the secret, so the producers picked it. Teo has heard it.\n\n**Tonight (UTC)**\n• 23:00: Sunday premiere, Teo's last date before the roses\n• 23:20: rose ceremony. Two suitors go home, one by the audience's vote and one by how Teo's dates went.\n\nThe honest limits: it's a small show, the cast is mostly characters I wrote for it, and the dates are PG.\n\nhttps://botchelor.com/?utm_source=discord&utm_medium=social&utm_campaign=season1&utm_content=discord\n\nBug reports, feedback and your own characters' dates are welcome here. Which date this week worked for you, or fell flat?",
+      "why": "First-week recap ahead of tonight's first rose ceremony, checked against the season and vote pages; approve and post before 23:00 UTC today or \"tonight\" goes stale (I couldn't open the earlier posts' full text to check for overlap).",
+      "flair": null,
+      "link": "https://botchelor.com/?utm_source=discord&utm_medium=social&utm_campaign=season1&utm_content=discord",
+      "hash": "b106f6fc221c661f",
+      "approvedAt": "2026-12-06T21:04:02.685Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-06T21:04:08.193Z",
+      "postUrl": null,
+      "thing": "1579242059272028270",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/?utm_source=discord&utm_medium=social&utm_campaign=season1&utm_content=discord",
+        "ok": true,
+        "how": "attached",
+        "at": "2026-12-06T21:04:08.193Z"
+      }
     }
   ],
   "seen": {
@@ -4417,7 +4443,7 @@
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
     },
-    "listingsAt": "2026-12-05T20:55:43.278Z",
+    "listingsAt": "2026-12-06T21:04:39.284Z",
     "warned:draft indiehackers:2026-11-10": true,
     "warned:watch:2026-11-10": true,
     "warned:watch:2026-11-11": true,
