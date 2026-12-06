@@ -962,6 +962,20 @@
       "postUrl": "https://www.youtube.com/shorts/-bcXAWznCOs",
       "postedAt": "2026-12-06T02:57:15.935Z",
       "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #170 on his phone; link tagged utm_content=youtube_shorts."
+    },
+    {
+      "channel": "r/mcp",
+      "url": "https://www.reddit.com/r/mcp/",
+      "postUrl": "https://www.reddit.com/r/mcp/comments/1yee5na/botchelor_mcp_update_toolslist_now_defaults_to_38/",
+      "postedAt": "2026-12-06T16:31:38.940Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #171 on his phone; flair \"showcase\"; link tagged utm_content=mcp."
+    },
+    {
+      "channel": "Threads",
+      "url": null,
+      "postUrl": "https://www.threads.com/@botchelor/post/DgnSnl6kXiq",
+      "postedAt": "2026-12-06T16:32:36.445Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #172 on his phone; link tagged utm_content=threads."
     }
   ]
 }
