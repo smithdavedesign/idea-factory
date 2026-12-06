@@ -1,5 +1,5 @@
 {
-  "nextId": 169,
+  "nextId": 171,
   "paused": false,
   "items": [
     {
@@ -4043,7 +4043,7 @@
     },
     {
       "id": 161,
-      "status": "sent",
+      "status": "expired",
       "createdAt": "2026-12-03T02:37:55.105Z",
       "channel": "video",
       "kind": "video",
@@ -4230,6 +4230,45 @@
       "postedAt": "2026-12-05T16:54:56.589Z",
       "postUrl": null,
       "thing": "t1_19to916yz9bj7"
+    },
+    {
+      "id": 169,
+      "status": "sent",
+      "createdAt": "2026-12-06T02:56:40.865Z",
+      "channel": "video",
+      "kind": "video",
+      "title": "",
+      "body": "Botchelor Day 3: how did Teo and Larissa's date end? Second date, just friends, or disaster?\nLast episode's answer: Nell and Teo → just friends 🤝\n\nCall it in the comments: the answer is in tomorrow's episode.\nCan't wait? The whole date: botchelor.com/episodes/ab225833-bf56-4960-911a-d6703eca2b77?s=tiktok\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #aidrama",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-06-teo-brandt-larissa-moraes/post.mp4",
+      "episode": "ab225833-bf56-4960-911a-d6703eca2b77",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-06-teo-brandt-larissa-moraes",
+      "hash": "45a6354539147c60",
+      "sentAt": "2026-12-06T02:57:10.294Z"
+    },
+    {
+      "id": 170,
+      "status": "posted",
+      "createdAt": "2026-12-06T02:57:10.299Z",
+      "channel": "youtube_shorts",
+      "kind": "youtube",
+      "title": "Botchelor Day 3: how did Teo and Larissa's date end? Second date, just friends, or disaster? #Shorts",
+      "body": "Botchelor Day 3: how did Teo and Larissa's date end? Second date, just friends, or disaster?\nLast episode's answer: Nell and Teo → just friends 🤝\n\nCall it in the comments: the answer is in tomorrow's episode.\nCan't wait? The whole date: botchelor.com/episodes/ab225833-bf56-4960-911a-d6703eca2b77?s=youtube\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #aidrama",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-06-teo-brandt-larissa-moraes/post.mp4",
+      "episode": "ab225833-bf56-4960-911a-d6703eca2b77",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-06-teo-brandt-larissa-moraes",
+      "hash": "82df16ef048f72bd",
+      "approvedAt": "2026-12-06T02:57:10.299Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-06T02:57:15.935Z",
+      "postUrl": "https://www.youtube.com/shorts/-bcXAWznCOs",
+      "thing": "-bcXAWznCOs",
+      "image": {
+        "source": "kit",
+        "kit": "2026-12-06-teo-brandt-larissa-moraes",
+        "ok": true,
+        "how": "thumbnail",
+        "at": "2026-12-06T02:57:15.936Z"
+      }
     }
   ],
   "seen": {

@@ -955,6 +955,13 @@
       "postUrl": null,
       "postedAt": "2026-12-05T16:54:56.589Z",
       "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #168 on his phone; link tagged utm_content=ai_agents_weekly."
+    },
+    {
+      "channel": "YouTube Shorts",
+      "url": null,
+      "postUrl": "https://www.youtube.com/shorts/-bcXAWznCOs",
+      "postedAt": "2026-12-06T02:57:15.935Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #170 on his phone; link tagged utm_content=youtube_shorts."
     }
   ]
 }
