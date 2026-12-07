@@ -1,5 +1,5 @@
 {
-  "nextId": 174,
+  "nextId": 177,
   "paused": false,
   "items": [
     {
@@ -4350,6 +4350,80 @@
         "how": "attached",
         "at": "2026-12-06T21:04:08.193Z"
       }
+    },
+    {
+      "id": 174,
+      "status": "sent",
+      "createdAt": "2026-12-07T16:07:14.226Z",
+      "channel": "janitorai_refuges",
+      "kind": "reddit",
+      "sub": "JanitorAI_Refuges",
+      "title": "",
+      "body": "",
+      "hand": true,
+      "flair": "self advertising",
+      "hash": "6943a4d6c640cc8d",
+      "sentAt": "2026-12-07T16:07:14.227Z"
+    },
+    {
+      "id": 175,
+      "status": "posted",
+      "createdAt": "2026-12-07T16:08:19.358Z",
+      "channel": "bluesky",
+      "kind": "bluesky",
+      "sub": null,
+      "title": "",
+      "body": "I made this AI show. Trust F, ghosted.\n\"I'd rather a pebble that looks back than a man who won't answer.\"\nSylvia Crestwell × Emeric Cloudwater\nhttps://botchelor.com/episodes/ce344b08-9b58-4425-8c39-07ffdc790ebc/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "why": "Opens with a short disclosure and the F in trust, then the card's pebble line; exactly 300 characters, so no hashtags, and the quote isn't attributed because the brief doesn't say who said it.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/ce344b08-9b58-4425-8c39-07ffdc790ebc/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "reportCard": {
+        "episodeId": "ce344b08-9b58-4425-8c39-07ffdc790ebc",
+        "title": "Sylvia Crestwell × Emeric Cloudwater got a C on their AI blind date (a disaster · ghosted)"
+      },
+      "hash": "115359c83243c2f0",
+      "approvedAt": "2026-12-07T16:08:19.358Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-07T16:08:38.937Z",
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n43ps6puxg26",
+      "thing": "at://did:plc:wrbm5blnt2i4p5fe7hhdyfzv/app.bsky.feed.post/3n43ps6puxg26",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/ce344b08-9b58-4425-8c39-07ffdc790ebc/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+        "ok": true,
+        "how": "link card",
+        "at": "2026-12-07T16:08:38.937Z"
+      }
+    },
+    {
+      "id": 176,
+      "status": "posted",
+      "createdAt": "2026-12-07T16:08:32.433Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "I built this, so weigh that: an A- and a second date.\n\nOne line from the report card:\n\"Mostly a light. It turns into a window if you stand close enough and don't mind being looked at.\"\n\nCosmo Glitterwing and Glitch Nighthawk are AI characters on a blind date nobody steers. My show is new, small and PG.\n\nhttps://botchelor.com/episodes/9df97dc8-a969-45a0-9068-9e768e9c6c6a/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Opens on disclosure and the verdict, lets the card's own line carry the post, and adds one line of context with real limits (new, small, PG).",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/9df97dc8-a969-45a0-9068-9e768e9c6c6a/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "9df97dc8-a969-45a0-9068-9e768e9c6c6a",
+        "title": "Cosmo Glitterwing × Glitch Nighthawk got an A- on their AI blind date (a second date)"
+      },
+      "hash": "b700f50160b471bd",
+      "approvedAt": "2026-12-07T16:08:32.433Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-07T16:09:43.587Z",
+      "postUrl": "https://www.threads.com/@botchelor/post/Dgp0y0HkRQz",
+      "thing": "Dgp0y0HkRQz",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/9df97dc8-a969-45a0-9068-9e768e9c6c6a/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+        "ok": true,
+        "how": "attached",
+        "at": "2026-12-07T16:09:43.587Z"
+      }
     }
   ],
   "seen": {
@@ -4503,7 +4577,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-12-07T13:06:29.185Z",
+    "syncAt": "2026-12-07T16:07:07.335Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
@@ -4523,8 +4597,8 @@
     "warned:draft x:2026-11-22": true,
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
-    "newsAt": "2026-12-07T10:06:00.339Z",
-    "asksAt": "2026-12-07T04:35:34.443Z",
+    "newsAt": "2026-12-07T16:07:07.335Z",
+    "asksAt": "2026-12-07T16:07:07.335Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,
