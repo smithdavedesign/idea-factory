@@ -1,5 +1,5 @@
 {
-  "nextId": 177,
+  "nextId": 178,
   "paused": false,
   "items": [
     {
@@ -4164,7 +4164,7 @@
     },
     {
       "id": 166,
-      "status": "sent",
+      "status": "expired",
       "createdAt": "2026-12-04T20:19:22.657Z",
       "channel": "taaft_thread",
       "kind": "card",
@@ -4424,6 +4424,21 @@
         "how": "attached",
         "at": "2026-12-07T16:09:43.587Z"
       }
+    },
+    {
+      "id": 177,
+      "status": "sent",
+      "createdAt": "2026-12-07T20:41:10.945Z",
+      "channel": "taaft_thread",
+      "kind": "card",
+      "sub": null,
+      "title": "I built this: an AI blind-date show where a rules engine decides the ending",
+      "body": "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code).\n\nBotchelor is a blind-date show for original characters. You describe your own (adults only, no real people, no existing characters), they match with someone, and you watch the date as an episode.\n\nThe part that may interest people here: a rules engine decides the ending before a line is written, and the AI writes the lines on the way there. There is one exception. After the last line, each character is privately asked whether it would see the other again, and on a close call that can move the ending a step. You can also step in and play one side yourself, which can move it too.\n\nDecember is a season with one lead, Teo, a ballroom instructor who has been proposed to four times. Seven suitors started. Two went home on 6 December, one by audience vote and one by how the dates with Teo went.\n\nThe downsides:\n- It's PG. No NSFW.\n- It's new and small, and the dating pool is mostly the show's own cast.\n- You get 3 free dates a week. More cost money (from $4).\n- 1-on-1 companion chat is 30 free replies a day with a free account (5 without). Past 30 it's $9.99/month.\n\nNo account needed to start: https://botchelor.com/?utm_source=card&utm_medium=social&utm_campaign=season1&utm_content=taaft_thread\n\nWould you rather an AI story had its ending decided by rules, or left to the model?",
+      "why": "TAAFT readers compare AI tools, so it leads with how the endings are decided, uses the current season as the concrete example, and states the limits and costs plainly.",
+      "flair": null,
+      "link": "https://botchelor.com/?utm_source=card&utm_medium=social&utm_campaign=season1&utm_content=taaft_thread",
+      "hash": "199cbace0dc1b2a1",
+      "sentAt": "2026-12-07T20:41:40.186Z"
     }
   ],
   "seen": {
