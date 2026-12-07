@@ -4148,7 +4148,7 @@
     },
     {
       "id": 165,
-      "status": "sent",
+      "status": "expired",
       "createdAt": "2026-12-04T16:46:45.028Z",
       "channel": "chatbotrefugees_sunday",
       "kind": "reddit",
