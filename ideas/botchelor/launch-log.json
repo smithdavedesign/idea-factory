@@ -997,6 +997,20 @@
       "postUrl": "https://www.threads.com/@botchelor/post/Dgp0y0HkRQz",
       "postedAt": "2026-12-07T16:09:43.587Z",
       "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #176 on his phone; link tagged utm_content=threads."
+    },
+    {
+      "channel": "X",
+      "url": null,
+      "postUrl": "https://x.com/botchelorLLC/status/2130335348274458827",
+      "postedAt": "2026-12-08T16:15:28.182Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #178 on his phone; link tagged utm_content=x."
+    },
+    {
+      "channel": "Threads",
+      "url": null,
+      "postUrl": "https://www.threads.com/@botchelor/post/DgsaZGLETMp",
+      "postedAt": "2026-12-08T16:16:44.621Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #179 on his phone; link tagged utm_content=threads."
     }
   ]
 }
