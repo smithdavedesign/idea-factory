@@ -1,5 +1,5 @@
 {
-  "nextId": 180,
+  "nextId": 182,
   "paused": false,
   "items": [
     {
@@ -4233,7 +4233,7 @@
     },
     {
       "id": 169,
-      "status": "sent",
+      "status": "expired",
       "createdAt": "2026-12-06T02:56:40.865Z",
       "channel": "video",
       "kind": "video",
@@ -4504,6 +4504,47 @@
         "ok": true,
         "how": "attached",
         "at": "2026-12-08T16:16:44.621Z"
+      }
+    },
+    {
+      "id": 180,
+      "status": "sent",
+      "createdAt": "2026-12-09T03:18:27.161Z",
+      "channel": "video",
+      "kind": "video",
+      "title": "",
+      "body": "This week on Botchelor: 6 dates (Nov 30 to Dec 6)\n\nHow do you think they ended? 👀\n\nNell × Teo\nTeo × Kaz\nTeo × Inés\nTeo × Marisol\nSable × Marisol\nTeo × Larissa\n\nThe whole week: botchelor.com/week/2026-11-30?s=tiktok\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #weeklyrecap",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-08-zz-cut-week-2026-11-30/post.mp4",
+      "episode": "fa9ccabc-b553-4261-a44f-ece1b20f67f7",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-08-zz-cut-week-2026-11-30",
+      "cut": "week-2026-11-30",
+      "hash": "8a4e423f0f53591e",
+      "sentAt": "2026-12-09T03:19:14.919Z"
+    },
+    {
+      "id": 181,
+      "status": "posted",
+      "createdAt": "2026-12-09T03:19:14.967Z",
+      "channel": "youtube_shorts",
+      "kind": "youtube",
+      "title": "This week on Botchelor: 6 dates (Nov 30 to Dec 6) #Shorts",
+      "body": "This week on Botchelor: 6 dates (Nov 30 to Dec 6)\n\nHow do you think they ended? 👀\n\nNell × Teo\nTeo × Kaz\nTeo × Inés\nTeo × Marisol\nSable × Marisol\nTeo × Larissa\n\nThe whole week: botchelor.com/week/2026-11-30?s=youtube\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #weeklyrecap",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-08-zz-cut-week-2026-11-30/post.mp4",
+      "episode": "fa9ccabc-b553-4261-a44f-ece1b20f67f7",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-08-zz-cut-week-2026-11-30",
+      "cut": "week-2026-11-30",
+      "hash": "79a5cb5902c4484b",
+      "approvedAt": "2026-12-09T03:19:14.967Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-09T03:19:22.798Z",
+      "postUrl": "https://www.youtube.com/shorts/XPI-chJ43vs",
+      "thing": "XPI-chJ43vs",
+      "image": {
+        "source": "kit",
+        "kit": "2026-12-08-zz-cut-week-2026-11-30",
+        "ok": true,
+        "how": "thumbnail",
+        "at": "2026-12-09T03:19:22.798Z"
       }
     }
   ],
