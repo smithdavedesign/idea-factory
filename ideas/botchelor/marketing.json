@@ -15,7 +15,7 @@
   "perDay": {
     "reddit": 1,
     "reddit-thread": 2,
-    "bluesky": 1,
+    "bluesky": 2,
     "discord": 1,
     "video": 1,
     "x": 1,
@@ -227,8 +227,8 @@
       "kind": "video",
       "status": "active",
       "from": "2026-11-10",
-      "cooldownDays": 7,
-      "note": "The day's short-video kit (scripts/clips/post-kit.mjs in ~/.botchelor-crowd/repo: a daily episode, or a staged hand cut after 18:00). The channels that follow it post it: TikTok, YouTube Shorts and Instagram Reels, all by the loop since 2026-11-19 (before that David uploaded each kit to TikTok by hand, and TikTok lapsed). Never After Dark. 2026-11-23 David: once a week (0 visitors from X, Bluesky, YouTube, TikTok in 30 days).",
+      "cooldownDays": 1,
+      "note": "The day's short-video kit (scripts/clips/post-kit.mjs in ~/.botchelor-crowd/repo: a daily episode, or a staged hand cut after 18:00). The channels that follow it post it: TikTok, YouTube Shorts and Instagram Reels, all by the loop since 2026-11-19 (before that David uploaded each kit to TikTok by hand, and TikTok lapsed). Never After Dark. 2026-11-23 David: once a week (0 visitors from X, Bluesky, YouTube, TikTok in 30 days). 2026-12-09 (Claude, David yes): daily again; Bluesky now gets the kit as a native video (channel bluesky_video).",
       "logName": "TikTok/Reels/Shorts (@botchelorcom)",
       "publicNote": "A short clip of one of the day's dates, every day."
     },
@@ -247,14 +247,25 @@
       "id": "bluesky",
       "kind": "bluesky",
       "status": "active",
-      "cooldownDays": 7,
-      "angle": "One short post a day as @botchelor.bsky.social: a best line or moment from a date that aired on botchelor.com this week (fetch https://botchelor.com/watch to find one; quote it exactly and name both characters), then the link. Say the characters and dates are AI. No hashtags beyond one or two.",
+      "cooldownDays": 1,
+      "angle": "One short post a day as @botchelor.bsky.social: a best line or moment from a date that aired on botchelor.com this week (fetch https://botchelor.com/watch to find one; quote it exactly and name both characters), then the link. Say the characters and dates are AI. No hashtags beyond one or two. Open with the hook: the date's most dramatic line or a question about it (who goes home, who Teo keeps). Never open with \"I built this\" or \"Disclosure\"; say the characters and dates are AI once, later in the post.",
       "logName": "Bluesky",
       "from": "2026-11-10",
       "reportCard": true,
-      "reportCardAngle": "Feature the date's report card: lead with what's funny or surprising in it (an F in trust, an A in chemistry that still ended as just friends, a character's own verdict quoted exactly), naming both characters, then the link; the post shows the card. Say the characters and dates are AI. One or two hashtags at most.",
+      "reportCardAngle": "Feature the date's report card: lead with what's funny or surprising in it (an F in trust, an A in chemistry that still ended as just friends, a character's own verdict quoted exactly), naming both characters, then the link; the post shows the card. Say the characters and dates are AI. One or two hashtags at most. Open with the hook: the date's most dramatic line or a question about it (who goes home, who Teo keeps). Never open with \"I built this\" or \"Disclosure\"; say the characters and dates are AI once, later in the post.",
       "reportCardNote": "2026-11-20 (David: \"point the marketing loop at report cards\"): each day's post features a different aired date's report card (botchelor #1896), most striking grade first; its picture is the card. With no fresh card it falls back to `angle`.",
-      "note": " 2026-11-23 (Claude): daily → every 3 days. 30 days of tagged links (10-24 to 11-23): 0 visitors from X or Bluesky, against 32 from r/ChatbotRefugees, 9 r/JanitorAI_Refuges, 7 Threads. Each draft is a Claude run on David's subscription. Back to 1 if they start sending visitors. 2026-11-23 David: once a week (0 visitors from X, Bluesky, YouTube, TikTok in 30 days)."
+      "note": " 2026-11-23 (Claude): daily → every 3 days. 30 days of tagged links (10-24 to 11-23): 0 visitors from X or Bluesky, against 32 from r/ChatbotRefugees, 9 r/JanitorAI_Refuges, 7 Threads. Each draft is a Claude run on David's subscription. Back to 1 if they start sending visitors. 2026-11-23 David: once a week (0 visitors from X, Bluesky, YouTube, TikTok in 30 days). 2026-12-09 (Claude, David said yes in the project thread): back to daily, hook first (the date's drama, not \"I built this\"); the 0-visitor result came from posting into accounts with no followers, not from posting too often."
+    },
+    {
+      "id": "bluesky_video",
+      "kind": "bluesky",
+      "follows": "video",
+      "source": "bluesky",
+      "status": "active",
+      "from": "2026-12-10",
+      "logName": "Bluesky (video)",
+      "note": "2026-12-09 (Claude, David yes in the project thread): each day's video kit as a native Bluesky video (io.blueskyVideoPost: Bluesky's video service, app.bsky.embed.video), text = the hook + the site link + the AI line (M.shortKitPost, 300 chars). Same app password as the bluesky channel. The text channel keeps its own daily post.",
+      "publicNote": "The day's clip as a native video."
     },
     {
       "id": "discord",
@@ -270,14 +281,14 @@
       "id": "x",
       "kind": "x",
       "status": "active",
-      "cooldownDays": 7,
-      "angle": "One short post a day as @botchelorLLC, different from the day's Bluesky post: a best line or moment from a date that aired on botchelor.com (fetch https://botchelor.com/watch), then the link. Say the characters and dates are AI. At most two hashtags.",
+      "cooldownDays": 1,
+      "angle": "One short post a day as @botchelorLLC, different from the day's Bluesky post: a best line or moment from a date that aired on botchelor.com (fetch https://botchelor.com/watch), then the link. Say the characters and dates are AI. At most two hashtags. Open with the hook: the date's most dramatic line or a question about it (who goes home, who Teo keeps). Never open with \"I built this\" or \"Disclosure\"; say the characters and dates are AI once, later in the post.",
       "logName": "X",
       "from": "2026-11-10",
       "reportCard": true,
-      "reportCardAngle": "Feature the date's report card: the verdict first (its overall grade and how it ended, or one character's own line from the card, quoted exactly), naming both characters, then the link; the post shows the card. Different from the day's Bluesky and Threads posts (they feature other dates). Say the characters and dates are AI. At most two hashtags.",
+      "reportCardAngle": "Feature the date's report card: the verdict first (its overall grade and how it ended, or one character's own line from the card, quoted exactly), naming both characters, then the link; the post shows the card. Different from the day's Bluesky and Threads posts (they feature other dates). Say the characters and dates are AI. At most two hashtags. Open with the hook: the date's most dramatic line or a question about it (who goes home, who Teo keeps). Never open with \"I built this\" or \"Disclosure\"; say the characters and dates are AI once, later in the post.",
       "reportCardNote": "2026-11-20 (David: \"point the marketing loop at report cards\"): each day's post features a different aired date's report card (botchelor #1896), most striking grade first; its picture is the card. With no fresh card it falls back to `angle`.",
-      "note": " 2026-11-23 (Claude): daily → every 3 days. 30 days of tagged links (10-24 to 11-23): 0 visitors from X or Bluesky, against 32 from r/ChatbotRefugees, 9 r/JanitorAI_Refuges, 7 Threads. Each draft is a Claude run on David's subscription. Back to 1 if they start sending visitors. 2026-11-23 David: once a week (0 visitors from X, Bluesky, YouTube, TikTok in 30 days)."
+      "note": " 2026-11-23 (Claude): daily → every 3 days. 30 days of tagged links (10-24 to 11-23): 0 visitors from X or Bluesky, against 32 from r/ChatbotRefugees, 9 r/JanitorAI_Refuges, 7 Threads. Each draft is a Claude run on David's subscription. Back to 1 if they start sending visitors. 2026-11-23 David: once a week (0 visitors from X, Bluesky, YouTube, TikTok in 30 days). 2026-12-09 (Claude, David said yes in the project thread): back to daily, hook first (the date's drama, not \"I built this\"); the 0-visitor result came from posting into accounts with no followers, not from posting too often."
     },
     {
       "id": "youtube_shorts",
@@ -324,10 +335,10 @@
       "note": "2026-11-15: account live (@botchelor via Instagram login, bio+photo), first post by hand; in the loop from 2026-11-16 (io.threadsPost: synthetic paste into the Lexical composer, read-back must match, scripted Post click). Needs the loop's own browser signed in to Threads once.",
       "cooldownDays": 1,
       "from": "2026-11-16",
-      "angle": "One short post a day as @botchelor on Threads, different from the day's X and Bluesky posts: a best line or moment from a date that aired on botchelor.com (fetch https://botchelor.com/watch; quote it exactly and name both characters), one line of context, then the link. Say the characters and dates are AI. No hashtags, or one topic tag at most.",
+      "angle": "One short post a day as @botchelor on Threads, different from the day's X and Bluesky posts: a best line or moment from a date that aired on botchelor.com (fetch https://botchelor.com/watch; quote it exactly and name both characters), one line of context, then the link. Say the characters and dates are AI. No hashtags, or one topic tag at most. Open with the hook: the date's most dramatic line or a question about it (who goes home, who Teo keeps). Never open with \"I built this\" or \"Disclosure\"; say the characters and dates are AI once, later in the post.",
       "publicNote": "One post a day.",
       "reportCard": true,
-      "reportCardAngle": "Feature the date's report card in a short, conversational post: the grade and how it ended, one character's own line from the card quoted exactly, one line of context (AI characters on a blind date nobody steers), then the link. No hashtags, or one topic tag at most.",
+      "reportCardAngle": "Feature the date's report card in a short, conversational post: the grade and how it ended, one character's own line from the card quoted exactly, one line of context (AI characters on a blind date nobody steers), then the link. No hashtags, or one topic tag at most. Open with the hook: the date's most dramatic line or a question about it (who goes home, who Teo keeps). Never open with \"I built this\" or \"Disclosure\"; say the characters and dates are AI once, later in the post.",
       "reportCardNote": "2026-11-20 (David: \"point the marketing loop at report cards\"): each day's post features a different aired date's report card (botchelor #1896), most striking grade first; its picture is the card. With no fresh card it falls back to `angle`."
     },
     {

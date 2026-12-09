@@ -80,7 +80,8 @@ He doesn't have experience with fundraising, hiring, running a team, paid ads at
 
 ## Voice
 - First person, as the one developer who built it. Plain words, short sentences, no hype, no emoji in Reddit posts.
-- Open with the disclosure: "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code)."
+- On Reddit and other people's communities, open with the disclosure: "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code)."
+- On our own accounts (X, Bluesky, Threads, Shorts, Reels, TikTok), open with the hook instead: the date's most dramatic line, or a question about it ("Who should Teo keep?"). Never open with "I built this" or "Disclosure" there; the profile says who built it. Say once, later in the post, that the characters and dates are AI. (David, 2026-12-09.)
 - One concrete detail beats three adjectives. End with one real question for that community.
 - Never the same text on two communities. Match each community's own format and rules.
 - Links carry the tag the loop gives you; use it exactly.

@@ -40,3 +40,15 @@ test('s3Sign: a presigned GET for the media bucket is deterministic and carries 
   const put = io.s3Sign({ ...args, method: 'PUT', presignSeconds: 0, payloadHash: 'abc' });
   assert.match(put.headers.authorization, /^AWS4-HMAC-SHA256 Credential=AKID\/20261111\/us-east-1\/s3\/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=[0-9a-f]{64}$/);
 });
+
+test('shortKitPost: hook, a real https link and the AI line, under the limit (Bluesky/Threads video posts)', () => {
+  const M2 = require('../lib/market');
+  const cap = "Botchelor Day 3: how did Teo and Larissa's date end? Second date, just friends, or disaster?\nLast episode's answer: x\n\nCan't wait? The whole date: botchelor.com/episodes/ab225833?s=tiktok\nEvery character is AI.\n\n#botchelor #aidrama";
+  const { body } = M2.kitPost(cap, 'bluesky', 'bluesky');
+  assert.ok(body.startsWith("Botchelor Day 3: how did Teo"));
+  assert.ok(body.includes('https://botchelor.com/episodes/ab225833?s=bluesky'));
+  assert.ok(!body.includes('#'));
+  assert.ok(body.length <= 300);
+  const long = M2.shortKitPost('x '.repeat(400) + '\nbotchelor.com/a', 300);
+  assert.ok(long.length <= 300 && long.includes('https://botchelor.com/a'));
+});
