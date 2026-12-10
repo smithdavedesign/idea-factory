@@ -295,10 +295,10 @@
       "kind": "x",
       "follows": "video",
       "source": "x",
-      "status": "waiting",
+      "status": "active",
       "from": "2026-12-10",
       "logName": "X (video)",
-      "note": "2026-12-09 (Claude, David: video on X through the official API, fine paying ~$1/month): each day's kit as a native X video via io.xApiVideoPost (v2 chunked upload, pay-per-use ~$0.015/post). Text = hook + AI line + 'link in bio', never a URL (a post with a URL costs $0.20). To start: David buys X API credits (console.x.com, Billing), runs node bin/x-auth.js signed in as @botchelorLLC, then status active.",
+      "note": "2026-12-09 (Claude, David: video on X through the official API, fine paying ~$1/month): each day's kit as a native X video via io.xApiVideoPost (v2 chunked upload, pay-per-use ~$0.015/post). Text = hook + AI line + 'link in bio', never a URL (a post with a URL costs $0.20). To start: David buys X API credits (console.x.com, Billing), runs node bin/x-auth.js signed in as @botchelorLLC, then status active. 2026-12-09 19:17 PT: signed in (@botchelorLLC), $25 credits, switched on.",
       "publicNote": "The day's clip as a native video."
     },
     {
