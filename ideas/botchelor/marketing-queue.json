@@ -1,5 +1,5 @@
 {
-  "nextId": 185,
+  "nextId": 187,
   "paused": false,
   "items": [
     {
@@ -4641,6 +4641,45 @@
         "ok": true,
         "how": "attached",
         "at": "2026-12-10T00:10:20.770Z"
+      }
+    },
+    {
+      "id": 185,
+      "status": "sent",
+      "createdAt": "2026-12-10T02:12:07.588Z",
+      "channel": "video",
+      "kind": "video",
+      "title": "",
+      "body": "Botchelor Day 4: how did Teo and Kaz's date end? Third date, just friends, or disaster?\nLast episode's answer: Teo and Larissa → a second date 💘\n\nCall it in the comments: the answer is in tomorrow's episode.\nWho should Teo keep Sunday? Vote: botchelor.com/watch?s=tiktok\nText Teo yourself, right now: botchelor.com/text/teo?s=tiktok\nCan't wait? The whole date: botchelor.com/episodes/eef3a9b9-92aa-4bb7-ab28-dec3010f6a02?s=tiktok\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #aidrama",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-10-teo-brandt-kaz-lindqvist/post.mp4",
+      "episode": "eef3a9b9-92aa-4bb7-ab28-dec3010f6a02",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-10-teo-brandt-kaz-lindqvist",
+      "hash": "d107baa9b9a3835d",
+      "sentAt": "2026-12-10T02:12:44.989Z"
+    },
+    {
+      "id": 186,
+      "status": "posted",
+      "createdAt": "2026-12-10T02:12:44.996Z",
+      "channel": "youtube_shorts",
+      "kind": "youtube",
+      "title": "Botchelor Day 4: how did Teo and Kaz's date end? Third date, just friends, or disaster? #Shorts",
+      "body": "Botchelor Day 4: how did Teo and Kaz's date end? Third date, just friends, or disaster?\nLast episode's answer: Teo and Larissa → a second date 💘\n\nCall it in the comments: the answer is in tomorrow's episode.\nWho should Teo keep Sunday? Vote: botchelor.com/watch?s=youtube\nText Teo yourself, right now: botchelor.com/text/teo?s=youtube\nCan't wait? The whole date: botchelor.com/episodes/eef3a9b9-92aa-4bb7-ab28-dec3010f6a02?s=youtube\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #aidrama",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-10-teo-brandt-kaz-lindqvist/post.mp4",
+      "episode": "eef3a9b9-92aa-4bb7-ab28-dec3010f6a02",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-10-teo-brandt-kaz-lindqvist",
+      "hash": "c8439eb494819012",
+      "approvedAt": "2026-12-10T02:12:44.996Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-10T02:12:52.061Z",
+      "postUrl": "https://www.youtube.com/shorts/5yqhMne4daI",
+      "thing": "5yqhMne4daI",
+      "image": {
+        "source": "kit",
+        "kit": "2026-12-10-teo-brandt-kaz-lindqvist",
+        "ok": true,
+        "how": "thumbnail",
+        "at": "2026-12-10T02:12:52.062Z"
       }
     }
   ],
