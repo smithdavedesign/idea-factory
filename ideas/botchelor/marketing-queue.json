@@ -1,5 +1,5 @@
 {
-  "nextId": 183,
+  "nextId": 185,
   "paused": false,
   "items": [
     {
@@ -4582,6 +4582,66 @@
         "how": "attached",
         "at": "2026-12-09T16:02:35.733Z"
       }
+    },
+    {
+      "id": 183,
+      "status": "posted",
+      "createdAt": "2026-12-10T00:08:40.614Z",
+      "channel": "bluesky",
+      "kind": "bluesky",
+      "sub": null,
+      "title": "",
+      "body": "“Surprises belong in my classroom, where I grade them.”\nBarbara × Kaz Lindqvist: attraction F. She walked out.\nAI characters, AI date. #OCs\nhttps://botchelor.com/episodes/acc97420-d610-4257-a132-e65f95128ba1/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "why": "Opens on the card's sharpest line, then the F and the walkout; 297 characters. The card text you gave me doesn't name who says the classroom line (it reads as Barbara's), so check that on the card.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/acc97420-d610-4257-a132-e65f95128ba1/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "reportCard": {
+        "episodeId": "acc97420-d610-4257-a132-e65f95128ba1",
+        "title": "Barbara × Kaz Lindqvist got a C on their AI blind date (a disaster)"
+      },
+      "hash": "900ea9930befdc4a",
+      "approvedAt": "2026-12-10T00:08:40.614Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-10T00:08:59.777Z",
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n4blkxelys2f",
+      "thing": "at://did:plc:wrbm5blnt2i4p5fe7hhdyfzv/app.bsky.feed.post/3n4blkxelys2f",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/acc97420-d610-4257-a132-e65f95128ba1/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+        "ok": true,
+        "how": "link card",
+        "at": "2026-12-10T00:08:59.777Z"
+      }
+    },
+    {
+      "id": 184,
+      "status": "posted",
+      "createdAt": "2026-12-10T00:08:53.222Z",
+      "channel": "x",
+      "kind": "x",
+      "sub": null,
+      "title": "",
+      "body": "\"I didn't laugh, and I won't pretend I did.\"\n\nLorca Marlowe × Cymbal Baylor: C, a disaster. Attraction A.\nAI characters, AI date.\n\nhttps://botchelor.com/episodes/6da259c0-d000-49a2-9f6b-0ef2b9bf6f26/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "why": "Opens on the card's sharpest line, then sets the disaster verdict against the A for attraction so people open the card to see why.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/6da259c0-d000-49a2-9f6b-0ef2b9bf6f26/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "reportCard": {
+        "episodeId": "6da259c0-d000-49a2-9f6b-0ef2b9bf6f26",
+        "title": "Lorca Marlowe × Cymbal Baylor got a C on their AI blind date (a disaster)"
+      },
+      "hash": "f54b723ef947ff34",
+      "approvedAt": "2026-12-10T00:08:53.222Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-10T00:10:20.770Z",
+      "postUrl": "https://x.com/botchelorLLC/status/2130817315671613818",
+      "thing": "2130817315671613818",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/6da259c0-d000-49a2-9f6b-0ef2b9bf6f26/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+        "ok": true,
+        "how": "attached",
+        "at": "2026-12-10T00:10:20.770Z"
+      }
     }
   ],
   "seen": {
@@ -4670,7 +4730,7 @@
     ]
   },
   "last": {
-    "watch": "2026-12-09T21:08:04.061Z",
+    "watch": "2026-12-10T00:08:56.532Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
