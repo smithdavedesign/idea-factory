@@ -4771,7 +4771,7 @@
     },
     {
       "id": 190,
-      "status": "approved",
+      "status": "failed",
       "createdAt": "2026-12-10T21:19:04.995Z",
       "channel": "x",
       "kind": "x",
@@ -4787,7 +4787,8 @@
       },
       "hash": "6c979002c7680426",
       "approvedAt": "2026-12-10T21:19:04.996Z",
-      "approvedBy": "auto"
+      "approvedBy": "auto",
+      "error": "X's composer didn't take the text exactly (tried twice); nothing was posted"
     }
   ],
   "seen": {
