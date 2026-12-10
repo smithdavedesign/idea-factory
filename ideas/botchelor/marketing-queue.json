@@ -1,5 +1,5 @@
 {
-  "nextId": 189,
+  "nextId": 191,
   "paused": false,
   "items": [
     {
@@ -4738,6 +4738,56 @@
       "link": "https://botchelor.com/?utm_source=card&utm_medium=social&utm_campaign=season1&utm_content=taaft_thread",
       "hash": "f8f8c37c6243f421",
       "sentAt": "2026-12-10T20:48:37.498Z"
+    },
+    {
+      "id": 189,
+      "status": "posted",
+      "createdAt": "2026-12-10T21:18:53.301Z",
+      "channel": "bluesky",
+      "kind": "bluesky",
+      "sub": null,
+      "title": "",
+      "body": "Attraction: A. Chemistry: F. Trust: F.\nCallan Skye and Vexille, AI characters, got a C on their blind date: just friends, a slow burn.\nhttps://botchelor.com/episodes/9fcee258-5182-4beb-9b7c-4e295040c818/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "why": "Opens on the clash between an A in attraction and two Fs, then names both characters and how it ended.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/9fcee258-5182-4beb-9b7c-4e295040c818/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "reportCard": {
+        "episodeId": "9fcee258-5182-4beb-9b7c-4e295040c818",
+        "title": "Callan Skye × Vexille got a C on their AI blind date (just friends · a slow burn)"
+      },
+      "hash": "63e13f85c8ffb805",
+      "approvedAt": "2026-12-10T21:18:53.308Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-10T21:19:12.835Z",
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n4dskbpiik2a",
+      "thing": "at://did:plc:wrbm5blnt2i4p5fe7hhdyfzv/app.bsky.feed.post/3n4dskbpiik2a",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/9fcee258-5182-4beb-9b7c-4e295040c818/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+        "ok": true,
+        "how": "link card",
+        "at": "2026-12-10T21:19:12.836Z"
+      }
+    },
+    {
+      "id": 190,
+      "status": "approved",
+      "createdAt": "2026-12-10T21:19:04.995Z",
+      "channel": "x",
+      "kind": "x",
+      "sub": null,
+      "title": "",
+      "body": "\"Fuel is fuel, Constance. Give me one straight number.\"\nVexille × Constance Whitaker: C, a disaster.\nAI characters, AI date.\nhttps://botchelor.com/episodes/525a89c1-346e-4ff6-9f3b-50b582244b16/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "why": "Opens on the card's own line, then names both characters with the grade and ending, and stays under 280 characters even counting the full link.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/525a89c1-346e-4ff6-9f3b-50b582244b16/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "reportCard": {
+        "episodeId": "525a89c1-346e-4ff6-9f3b-50b582244b16",
+        "title": "Vexille × Constance Whitaker got a C on their AI blind date (a disaster)"
+      },
+      "hash": "6c979002c7680426",
+      "approvedAt": "2026-12-10T21:19:04.996Z",
+      "approvedBy": "auto"
     }
   ],
   "seen": {
@@ -4826,7 +4876,7 @@
     ]
   },
   "last": {
-    "watch": "2026-12-10T18:17:19.248Z",
+    "watch": "2026-12-10T21:19:08.251Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
