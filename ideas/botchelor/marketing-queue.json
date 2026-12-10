@@ -1,5 +1,5 @@
 {
-  "nextId": 188,
+  "nextId": 189,
   "paused": false,
   "items": [
     {
@@ -4433,7 +4433,7 @@
     },
     {
       "id": 177,
-      "status": "sent",
+      "status": "expired",
       "createdAt": "2026-12-07T20:41:10.945Z",
       "channel": "taaft_thread",
       "kind": "card",
@@ -4723,6 +4723,21 @@
         "how": "attached",
         "at": "2026-12-10T16:16:24.748Z"
       }
+    },
+    {
+      "id": 188,
+      "status": "sent",
+      "createdAt": "2026-12-10T20:48:03.266Z",
+      "channel": "taaft_thread",
+      "kind": "card",
+      "sub": null,
+      "title": "I'm the dev: a blind-date show for your original characters, where rules pick the ending and AI writes the lines",
+      "body": "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code).\n\nBotchelor is a blind-date show for original characters (your own, adults only, no real people). You describe one, they match with someone, and the date plays out as an episode you watch. You can also step in and play one side yourself.\n\nThe part that may interest people here: the AI doesn't get to choose the ending up front. A rules engine decides it before a line is written, then the AI writes the way there. One exception: afterwards each character is asked privately if they'd see the other again, and on a close call that can move the ending one step (about 1 date in 8).\n\nDecember is a special season. Teo, a ballroom instructor who keeps every ring box in a drawer, unopened, started with seven suitors. Two went home at the first rose ceremony.\n\nCons: it's PG only, and it's new and small, so the dating pool is mostly the show's own cast.\n\nYou get 3 free dates a week, no account needed to start: https://botchelor.com/?utm_source=card&utm_medium=social&utm_campaign=season1&utm_content=taaft_thread\n\nShould an AI character's own opinion be able to change an ending the rules already picked?",
+      "why": "AI-tool readers are likeliest to care how rules and the model split the work; note that the pricing page showed 15 free companion replies a day against 30 in MARKETING-FACTS.md (not used here, but the file needs checking).",
+      "flair": null,
+      "link": "https://botchelor.com/?utm_source=card&utm_medium=social&utm_campaign=season1&utm_content=taaft_thread",
+      "hash": "f8f8c37c6243f421",
+      "sentAt": "2026-12-10T20:48:37.498Z"
     }
   ],
   "seen": {
