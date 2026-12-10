@@ -18,14 +18,14 @@
     "bluesky": 2,
     "discord": 1,
     "video": 1,
-    "x": 1,
+    "x": 2,
     "reddit-help": 2,
     "youtube": 1,
     "instagram": 1,
     "hn": 1,
     "producthunt": 1,
     "card": 2,
-    "threads": 1,
+    "threads": 2,
     "tiktok": 1
   },
   "draftAfterHour": 8,
@@ -291,6 +291,17 @@
       "note": " 2026-11-23 (Claude): daily → every 3 days. 30 days of tagged links (10-24 to 11-23): 0 visitors from X or Bluesky, against 32 from r/ChatbotRefugees, 9 r/JanitorAI_Refuges, 7 Threads. Each draft is a Claude run on David's subscription. Back to 1 if they start sending visitors. 2026-11-23 David: once a week (0 visitors from X, Bluesky, YouTube, TikTok in 30 days). 2026-12-09 (Claude, David said yes in the project thread): back to daily, hook first (the date's drama, not \"I built this\"); the 0-visitor result came from posting into accounts with no followers, not from posting too often."
     },
     {
+      "id": "x_video",
+      "kind": "x",
+      "follows": "video",
+      "source": "x",
+      "status": "waiting",
+      "from": "2026-12-10",
+      "logName": "X (video)",
+      "note": "2026-12-09 (Claude, David: video on X through the official API, fine paying ~$1/month): each day's kit as a native X video via io.xApiVideoPost (v2 chunked upload, pay-per-use ~$0.015/post). Text = hook + AI line + 'link in bio', never a URL (a post with a URL costs $0.20). To start: David buys X API credits (console.x.com, Billing), runs node bin/x-auth.js signed in as @botchelorLLC, then status active.",
+      "publicNote": "The day's clip as a native video."
+    },
+    {
       "id": "youtube_shorts",
       "kind": "youtube",
       "follows": "video",
@@ -340,6 +351,17 @@
       "reportCard": true,
       "reportCardAngle": "Feature the date's report card in a short, conversational post: the grade and how it ended, one character's own line from the card quoted exactly, one line of context (AI characters on a blind date nobody steers), then the link. No hashtags, or one topic tag at most. Open with the hook: the date's most dramatic line or a question about it (who goes home, who Teo keeps). Never open with \"I built this\" or \"Disclosure\"; say the characters and dates are AI once, later in the post.",
       "reportCardNote": "2026-11-20 (David: \"point the marketing loop at report cards\"): each day's post features a different aired date's report card (botchelor #1896), most striking grade first; its picture is the card. With no fresh card it falls back to `angle`."
+    },
+    {
+      "id": "threads_video",
+      "kind": "threads",
+      "follows": "video",
+      "source": "threads",
+      "status": "waiting",
+      "from": "2026-12-10",
+      "logName": "Threads (video)",
+      "note": "2026-12-09 (Claude, David yes): each day's kit as a native Threads video via io.threadsVideoPost (Threads API, Meta app Botchelor marketing 2226376481650794, Threads use case with threads_basic + threads_content_publish; @botchelor accepted the Threads tester invite 12-09). Video goes up through the media bucket link like Reels. To start: User Token Generator in the app's Threads settings, then ~/ai-stack/bin/secrets add botchelor THREADS_TOKEN, then status active. The loop refreshes the token weekly.",
+      "publicNote": "The day's clip as a native video."
     },
     {
       "id": "chub_cards",
@@ -453,7 +475,9 @@
     }
   ],
   "x": {
-    "handle": "botchelorLLC"
+    "handle": "botchelorLLC",
+    "clientId": "RDFBT2VMMmltbDR3S2xhRG9KTTM6MTpjaQ",
+    "_clientId_why": "X app 33726831 (console.x.com, developer account Botchelor, created 2026-12-09): Native app, OAuth 2.0 PKCE, callback http://127.0.0.1:8789/x-callback. Not a secret. Sign in once with node bin/x-auth.js."
   },
   "bluesky": {
     "handle": "botchelor.bsky.social"

@@ -52,3 +52,11 @@ test('shortKitPost: hook, a real https link and the AI line, under the limit (Bl
   const long = M2.shortKitPost('x '.repeat(400) + '\nbotchelor.com/a', 300);
   assert.ok(long.length <= 300 && long.includes('https://botchelor.com/a'));
 });
+
+test('kitPost for x: no URL at all (X API charges $0.20 for a post with one), under 280', () => {
+  const M3 = require('../lib/market');
+  const { body } = M3.kitPost('Who should Teo keep Sunday? Nell or Kaz?\nThe whole date: botchelor.com/episodes/1?s=tiktok\n#botchelor', 'x', 'x');
+  assert.ok(!/botchelor\.com|https?:/.test(body));
+  assert.ok(body.startsWith('Who should Teo keep Sunday?'));
+  assert.ok(body.length <= 280);
+});

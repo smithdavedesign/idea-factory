@@ -447,6 +447,8 @@ async function publish(ctx, item, reddit) {
   else if (item.kind === 'bluesky' && item.media) res = await io.blueskyVideoPost(item.body, { video: item.media, alt: item.kitDir ? MM.kitAltFor(item.kitDir) : '' });
   else if (item.kind === 'bluesky') res = await io.blueskyPost(item.body, { image });
   else if (item.kind === 'discord') res = await io.discordPost(item.body, { image });
+  else if (item.kind === 'x' && item.media) res = await io.xApiVideoPost(item.body, { video: item.media, clientId: ctx.cfg.x?.clientId, handle: ctx.cfg.x?.handle });
+  else if (item.kind === 'threads' && item.media) res = await io.threadsVideoPost(item.body, { video: item.media, handle: ctx.cfg.threads?.handle });
   else if (item.kind === 'x') res = await io.xPost(item.body, ctx.cfg.x?.handle, { image });
   else if (item.kind === 'threads') res = await io.threadsPost(item.body, ctx.cfg.threads?.handle, { image });
   else if (item.kind === 'youtube') res = await io.youtubeUpload({ video: item.media, title: item.title, description: item.body, tags: ch.tags || [], cover: image?.file });
