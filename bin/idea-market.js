@@ -453,6 +453,7 @@ async function publish(ctx, item, reddit) {
   else if (item.kind === 'threads') res = await io.threadsPost(item.body, ctx.cfg.threads?.handle, { image });
   else if (item.kind === 'youtube') res = await io.youtubeUpload({ video: item.media, title: item.title, description: item.body, tags: ch.tags || [], cover: image?.file });
   else if (item.kind === 'instagram') res = await io.instagramReel({ video: item.media, caption: item.body, cover: image?.file });
+  else if (item.kind === 'tiktok-inbox') res = await io.tiktokInboxUpload({ video: item.media });
   else if (item.kind === 'tiktok') res = await io.tiktokPost({ video: item.media, caption: item.body, cover: image?.file, handle: ctx.cfg.tiktok?.handle });
   else throw new Error(`I can't post ${item.kind} myself yet; post it and reply mk done ${item.id}`);
   item.status = 'posted';
