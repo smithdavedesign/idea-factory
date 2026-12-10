@@ -1,5 +1,5 @@
 {
-  "nextId": 191,
+  "nextId": 192,
   "paused": false,
   "items": [
     {
@@ -4789,6 +4789,36 @@
       "approvedAt": "2026-12-10T21:19:04.996Z",
       "approvedBy": "auto",
       "error": "X's composer didn't take the text exactly (tried twice); nothing was posted"
+    },
+    {
+      "id": 191,
+      "status": "posted",
+      "createdAt": "2026-12-10T21:51:30.664Z",
+      "channel": "x",
+      "kind": "x",
+      "sub": null,
+      "title": "",
+      "body": "\"Go on being strange, Valerian. It suits you.\"\n\nB+ and a second date for Valerian Moss × Callan Skye.\nAI characters, AI date.\n\nhttps://botchelor.com/episodes/e02fa2c2-07e8-421d-a116-be4051186dc3/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "why": "Opens on the card's own line, then the grade and ending with both names; short enough to fit 280 even counting the full link.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/e02fa2c2-07e8-421d-a116-be4051186dc3/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "reportCard": {
+        "episodeId": "e02fa2c2-07e8-421d-a116-be4051186dc3",
+        "title": "Valerian Moss × Callan Skye got a B+ on their AI blind date (a second date)"
+      },
+      "hash": "b7b6ec299da130cd",
+      "approvedAt": "2026-12-10T21:51:30.665Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-10T21:52:55.402Z",
+      "postUrl": "https://x.com/botchelorLLC/status/2131145102152417285",
+      "thing": "2131145102152417285",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/e02fa2c2-07e8-421d-a116-be4051186dc3/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+        "ok": true,
+        "how": "attached",
+        "at": "2026-12-10T21:52:55.402Z"
+      }
     }
   ],
   "seen": {
@@ -4882,7 +4912,7 @@
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
     },
-    "listingsAt": "2026-12-09T21:38:06.053Z",
+    "listingsAt": "2026-12-10T21:53:24.187Z",
     "warned:draft indiehackers:2026-11-10": true,
     "warned:watch:2026-11-10": true,
     "warned:watch:2026-11-11": true,
