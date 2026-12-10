@@ -1,5 +1,5 @@
 {
-  "nextId": 187,
+  "nextId": 188,
   "paused": false,
   "items": [
     {
@@ -4353,7 +4353,7 @@
     },
     {
       "id": 174,
-      "status": "sent",
+      "status": "expired",
       "createdAt": "2026-12-07T16:07:14.226Z",
       "channel": "janitorai_refuges",
       "kind": "reddit",
@@ -4693,6 +4693,26 @@
         "comments": 0,
         "at": "2026-12-10T15:15:10.661Z"
       }
+    },
+    {
+      "id": 187,
+      "status": "approved",
+      "createdAt": "2026-12-10T16:15:50.812Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "\"He caught my pause, which nobody has ever bothered to do, and he didn't even wait for the punchline to do it.\"\n\nThat's from Marisol Pine and Teo Brandt's report card: A- (a third date). Trust got an A, attraction only a B-.\n\nThey're AI characters on a blind date nobody steers.\n\nWould that B- worry you?\n\nhttps://botchelor.com/episodes/2c758681-b087-40af-a7fe-a7535b3ed9ef/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Opens on the card's most striking line, then sets the A- against the weaker B- attraction grade to invite replies.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/2c758681-b087-40af-a7fe-a7535b3ed9ef/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "2c758681-b087-40af-a7fe-a7535b3ed9ef",
+        "title": "Marisol Pine × Teo Brandt got an A- on their AI blind date (a third date)"
+      },
+      "hash": "059fde35cc9e1a34",
+      "approvedAt": "2026-12-10T16:15:50.815Z",
+      "approvedBy": "auto"
     }
   ],
   "seen": {
@@ -4867,7 +4887,7 @@
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
     "newsAt": "2026-12-10T10:44:35.387Z",
-    "asksAt": "2026-12-10T04:13:27.985Z",
+    "asksAt": "2026-12-10T16:15:32.909Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,
