@@ -248,10 +248,10 @@
       "kind": "tiktok-inbox",
       "follows": "video",
       "source": "tiktok",
-      "status": "waiting",
+      "status": "active",
       "from": "2026-12-11",
       "logName": "TikTok drafts (@botchelorcom)",
-      "note": "2026-12-10 (Claude, David: 'get it all the way into a draft and then I post from the mobile app'): each day's kit sent to @botchelorcom's TikTok inbox via the Content Posting API upload mode (io.tiktokInboxUpload). David opens the TikTok notification, pastes the caption from the loop's WhatsApp message, turns on the AI-generated label, posts. App Botchelor Clips 7717794452873644040, sandbox botchelor-drafts (TikTok won't approve own-account tools for production, so this runs in sandbox; can be shut off). Keychain: TIKTOK_CLIENT_KEY/_SECRET (sandbox), TIKTOK_REFRESH_TOKEN via node bin/tiktok-auth.js. The tiktok channel stays paused so the kit still goes to David with its caption.",
+      "note": "2026-12-10 (Claude, David: 'get it all the way into a draft and then I post from the mobile app'): each day's kit sent to @botchelorcom's TikTok inbox via the Content Posting API upload mode (io.tiktokInboxUpload). David opens the TikTok notification, pastes the caption from the loop's WhatsApp message, turns on the AI-generated label, posts. App Botchelor Clips 7717794452873644040, sandbox botchelor-drafts (TikTok won't approve own-account tools for production, so this runs in sandbox; can be shut off). Keychain: TIKTOK_CLIENT_KEY/_SECRET (sandbox), TIKTOK_REFRESH_TOKEN via node bin/tiktok-auth.js. The tiktok channel stays paused so the kit still goes to David with its caption. 2026-12-10 15:50 PT: signed in (botchelorcom, user.info.basic+video.upload), switched on.",
       "publicNote": "The day's clip, sent to our TikTok drafts; posted by hand from the app."
     },
     {
