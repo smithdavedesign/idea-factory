@@ -357,10 +357,10 @@
       "kind": "threads",
       "follows": "video",
       "source": "threads",
-      "status": "waiting",
+      "status": "active",
       "from": "2026-12-10",
       "logName": "Threads (video)",
-      "note": "2026-12-09 (Claude, David yes): each day's kit as a native Threads video via io.threadsVideoPost (Threads API, Meta app Botchelor marketing 2226376481650794, Threads use case with threads_basic + threads_content_publish; @botchelor accepted the Threads tester invite 12-09). Video goes up through the media bucket link like Reels. To start: User Token Generator in the app's Threads settings, then ~/ai-stack/bin/secrets add botchelor THREADS_TOKEN, then status active. The loop refreshes the token weekly.",
+      "note": "2026-12-09 (Claude, David yes): each day's kit as a native Threads video via io.threadsVideoPost (Threads API, Meta app Botchelor marketing 2226376481650794, Threads use case with threads_basic + threads_content_publish; @botchelor accepted the Threads tester invite 12-09). Video goes up through the media bucket link like Reels. To start: User Token Generator in the app's Threads settings, then ~/ai-stack/bin/secrets add botchelor THREADS_TOKEN, then status active. The loop refreshes the token weekly. 2026-12-09 19:20 PT: token stored (verified as @botchelor), switched on.",
       "publicNote": "The day's clip as a native video."
     },
     {
