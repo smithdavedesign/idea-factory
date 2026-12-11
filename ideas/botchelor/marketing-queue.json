@@ -1,5 +1,5 @@
 {
-  "nextId": 192,
+  "nextId": 197,
   "paused": false,
   "items": [
     {
@@ -4818,6 +4818,120 @@
         "ok": true,
         "how": "attached",
         "at": "2026-12-10T21:52:55.402Z"
+      }
+    },
+    {
+      "id": 192,
+      "status": "sent",
+      "createdAt": "2026-12-11T02:24:31.479Z",
+      "channel": "video",
+      "kind": "video",
+      "title": "",
+      "body": "Botchelor Day 5: how did Marisol and Teo's date end? Third date, just friends, or disaster?\nYesterday's answer: Teo and Kaz → a third date 💘\n\nCall it in the comments: the answer is in tomorrow's episode.\nWho should Teo keep Sunday? Vote: botchelor.com/watch?s=tiktok\nText Teo yourself, right now: botchelor.com/text/teo?s=tiktok\nCan't wait? The whole date: botchelor.com/episodes/2c758681-b087-40af-a7fe-a7535b3ed9ef?s=tiktok\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #aidrama",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-11-marisol-pine-teo-brandt/post.mp4",
+      "episode": "2c758681-b087-40af-a7fe-a7535b3ed9ef",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-11-marisol-pine-teo-brandt",
+      "hash": "b95e4e7ffdcf2fb8",
+      "sentAt": "2026-12-11T02:25:20.057Z"
+    },
+    {
+      "id": 193,
+      "status": "posted",
+      "createdAt": "2026-12-11T02:25:20.064Z",
+      "channel": "bluesky_video",
+      "kind": "bluesky",
+      "title": "",
+      "body": "Botchelor Day 5: how did Marisol and Teo's date end? Third date, just friends, or disaster?\n\nhttps://botchelor.com/watch?s=bluesky\nAI characters, AI-written date.",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-11-marisol-pine-teo-brandt/post.mp4",
+      "episode": "2c758681-b087-40af-a7fe-a7535b3ed9ef",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-11-marisol-pine-teo-brandt",
+      "hash": "32bdb925d031367f",
+      "approvedAt": "2026-12-11T02:25:20.065Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-11T02:25:43.898Z",
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n4edoekbi62g",
+      "thing": "at://did:plc:wrbm5blnt2i4p5fe7hhdyfzv/app.bsky.feed.post/3n4edoekbi62g",
+      "image": {
+        "source": "kit",
+        "kit": "2026-12-11-marisol-pine-teo-brandt",
+        "ok": true,
+        "how": "native video",
+        "at": "2026-12-11T02:25:43.898Z"
+      }
+    },
+    {
+      "id": 194,
+      "status": "posted",
+      "createdAt": "2026-12-11T02:25:20.068Z",
+      "channel": "x_video",
+      "kind": "x",
+      "title": "",
+      "body": "Botchelor Day 5: how did Marisol and Teo's date end? Third date, just friends, or disaster?\n\nAI characters, AI-written date. The whole date: link in bio.",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-11-marisol-pine-teo-brandt/post.mp4",
+      "episode": "2c758681-b087-40af-a7fe-a7535b3ed9ef",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-11-marisol-pine-teo-brandt",
+      "hash": "c4a5b956c13f4a95",
+      "approvedAt": "2026-12-11T02:25:20.068Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-11T02:26:29.093Z",
+      "postUrl": "https://x.com/botchelorLLC/status/2131214002571370563",
+      "thing": "2131214002571370563",
+      "image": {
+        "source": "kit",
+        "kit": "2026-12-11-marisol-pine-teo-brandt",
+        "ok": true,
+        "how": "native video",
+        "at": "2026-12-11T02:26:29.093Z"
+      }
+    },
+    {
+      "id": 195,
+      "status": "posted",
+      "createdAt": "2026-12-11T02:25:20.070Z",
+      "channel": "youtube_shorts",
+      "kind": "youtube",
+      "title": "Botchelor Day 5: how did Marisol and Teo's date end? Third date, just friends, or disaster? #Shorts",
+      "body": "Botchelor Day 5: how did Marisol and Teo's date end? Third date, just friends, or disaster?\nYesterday's answer: Teo and Kaz → a third date 💘\n\nCall it in the comments: the answer is in tomorrow's episode.\nWho should Teo keep Sunday? Vote: botchelor.com/watch?s=youtube\nText Teo yourself, right now: botchelor.com/text/teo?s=youtube\nCan't wait? The whole date: botchelor.com/episodes/2c758681-b087-40af-a7fe-a7535b3ed9ef?s=youtube\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #aidrama",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-11-marisol-pine-teo-brandt/post.mp4",
+      "episode": "2c758681-b087-40af-a7fe-a7535b3ed9ef",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-11-marisol-pine-teo-brandt",
+      "hash": "ba8dd0acfb62e446",
+      "approvedAt": "2026-12-11T02:25:20.070Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-11T02:27:15.631Z",
+      "postUrl": "https://www.youtube.com/shorts/JTsM6ZHfS7k",
+      "thing": "JTsM6ZHfS7k",
+      "image": {
+        "source": "kit",
+        "kit": "2026-12-11-marisol-pine-teo-brandt",
+        "ok": true,
+        "how": "thumbnail",
+        "at": "2026-12-11T02:27:15.631Z"
+      }
+    },
+    {
+      "id": 196,
+      "status": "posted",
+      "createdAt": "2026-12-11T02:25:20.072Z",
+      "channel": "threads_video",
+      "kind": "threads",
+      "title": "",
+      "body": "Botchelor Day 5: how did Marisol and Teo's date end? Third date, just friends, or disaster?\n\nhttps://botchelor.com/watch?s=threads\nAI characters, AI-written date.",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-11-marisol-pine-teo-brandt/post.mp4",
+      "episode": "2c758681-b087-40af-a7fe-a7535b3ed9ef",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-11-marisol-pine-teo-brandt",
+      "hash": "401c9746b227273e",
+      "approvedAt": "2026-12-11T02:25:20.072Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-11T02:28:29.015Z",
+      "postUrl": "https://www.threads.com/@botchelor/post/Dgyp9WwBR5i",
+      "thing": "18001224045045618",
+      "image": {
+        "source": "kit",
+        "kit": "2026-12-11-marisol-pine-teo-brandt",
+        "ok": true,
+        "how": "native video",
+        "at": "2026-12-11T02:28:29.015Z"
       }
     }
   ],
