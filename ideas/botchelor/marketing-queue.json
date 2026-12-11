@@ -1,5 +1,5 @@
 {
-  "nextId": 197,
+  "nextId": 199,
   "paused": false,
   "items": [
     {
@@ -4951,6 +4951,52 @@
         "how": "native video",
         "at": "2026-12-11T02:28:29.015Z"
       }
+    },
+    {
+      "id": 197,
+      "status": "sent",
+      "createdAt": "2026-12-11T16:00:34.533Z",
+      "channel": "chatbotrefugees_sunday",
+      "kind": "reddit",
+      "sub": "ChatbotRefugees",
+      "title": "I'm the dev: what carries over when you paste a Character.AI character into my dating show, and what doesn't",
+      "body": "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code). It's not connected to Character.AI.\n\nIf you have a character you wrote over there, copy the fields with their labels (Name, Description, Greeting, plus Tagline and Definition if you wrote them) and paste them in. The builder opens filled in. Nothing is fetched from your Character.AI account.\n\n**What carries over:** what you wrote, turned into their name, bio, traits, voice and hello. Card files (.json or .png) work too.\n\n**What doesn't:** anything that isn't PG. A character written for adult chat keeps their personality and loses the scenes, and the builder tells you which lines it left out. Your own adult characters only, no real people.\n\nThis isn't a chat app. It's a blind-date show. Their first date is a speed date, about two minutes, and then they text you about it.\n\nFree, no account needed to start, three dates a week. It's new and small, so they'll mostly be dating the show's own cast.\n\nhttps://botchelor.com/import?from=cai&utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=chatbotrefugees_sunday\n\nIf you try it: did the date sound like your character?",
+      "hand": true,
+      "flair": "Promotion Sunday",
+      "hash": "749aeea5b80ce62f",
+      "why": "Post Sat 12 Dec 10:00 to Mon 14 Dec 11:59 UTC; your 21 Nov post already covered this move, so check this isn't too similar (rule 2). It says two minutes, not one, to match the import page; launch-kit.md was not read (not found or access denied).",
+      "link": "https://botchelor.com/import?from=cai&utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=chatbotrefugees_sunday",
+      "sentAt": "2026-12-11T16:01:00.530Z"
+    },
+    {
+      "id": 198,
+      "status": "posted",
+      "createdAt": "2026-12-11T16:02:26.930Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "\"Hands are for rope, not for shaking over candles.\"\n\nKaz and Teo's fifth date got a B. Trust A, Attraction C.\n\nTeo, on Kaz: \"She told me the truth about her own rope instead of a polite 'sure', and I want her to keep looking at me like she isn't impressed and is paying attention anyway.\"\n\nAI characters, on a date nobody steers:\nhttps://botchelor.com/episodes/3ee520d8-8028-419e-82bd-ec0a731db951/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Opens on the card's sharpest line, then the grade and Teo's own words about Kaz (speaker inferred from \"She\"). The card details given don't say how the date ended, so the post doesn't claim an ending.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/3ee520d8-8028-419e-82bd-ec0a731db951/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "3ee520d8-8028-419e-82bd-ec0a731db951",
+        "title": "Kaz Lindqvist × Teo Brandt got a B on their AI blind date (a fifth date)"
+      },
+      "hash": "275b0b4f8227064b",
+      "approvedAt": "2026-12-11T16:02:26.930Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-11T16:02:55.769Z",
+      "postUrl": "https://www.threads.com/@botchelor/post/Dg0HMiPlNN0",
+      "thing": "Dg0HMiPlNN0",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/3ee520d8-8028-419e-82bd-ec0a731db951/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+        "ok": true,
+        "how": "attached",
+        "at": "2026-12-11T16:02:55.769Z"
+      }
     }
   ],
   "seen": {
@@ -5125,7 +5171,7 @@
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
     "newsAt": "2026-12-11T10:59:36.388Z",
-    "asksAt": "2026-12-11T04:28:59.532Z",
+    "asksAt": "2026-12-11T16:00:31.757Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,
