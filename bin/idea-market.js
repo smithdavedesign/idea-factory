@@ -498,6 +498,11 @@ async function postApproved(ctx, reddit, now = new Date()) {
       io.tell(item.approvedBy === 'auto'
         ? `✅ Posted for you · #${item.id} · ${item.helpOn ? `answer in ${where} to "${item.helpOn.title}"` : item.replyTo ? `reply in ${where} to u/${item.replyTo.author}` : where}\n${res.url || ''}\n———\n${item.title ? item.title + '\n\n' : ''}${item.body.slice(0, 1200)}`
         : `✅ Botchelor #${item.id} is up on ${where}: ${res.url || '(posted)'}`, { only: item.approvedOn });
+      // TikTok's inbox drafts carry no caption (the API takes none): send it alone, so one long-press copies all of it.
+      if (item.kind === 'tiktok-inbox') {
+        io.tell('📥 Today\'s TikTok draft is in your TikTok inbox. Tap the notification, paste the caption from the next message, turn on "AI-generated content", post.', { only: item.approvedOn });
+        io.tell(item.body, { only: item.approvedOn });
+      }
     } catch (e) {
       const wait = M.postRetryLater(e, { item, now });
       if (wait) {
