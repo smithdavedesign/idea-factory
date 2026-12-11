@@ -266,6 +266,11 @@ function sendHand(ctx, item, ch, { error = null } = {}) {
   const last = M.history(ctx.cfg, ctx.launchLog, ctx.queue)[ch.id]?.last;
   const block = M.handDraftBlock(item, { error: ch.handDraft ? error : null });
   io.tell([M.handMessage(item, ch, { lastPostedAt: last ? new Date(last).toISOString() : null }), block].filter(Boolean).join('\n'));
+  // The title and the text again, each alone, so one long-press copies it when the link doesn't fill the form in.
+  if (item.body) {
+    if (item.title) io.tell(item.title);
+    io.tell(item.body);
+  }
   emit({ component: 'market', event: `remind ${ch.id}`, status: 'ok', subject: { idea: ctx.cfg.slug, channel: ch.id }, message: `reminded David to post in r/${ch.sub} by hand (#${item.id}${item.body ? ', with a draft' : ''})` });
   return item;
 }

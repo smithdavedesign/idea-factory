@@ -497,3 +497,15 @@ test('a video kit with a weekly cooldown waits a week after its last kit; daily 
   M.addItem(q2, { channel: 'video', kind: 'video', title: '', body: '' }, at('2026-11-22T02:00:00Z')).status = 'skipped';
   assert.deepEqual(ids(M.dueChannels(c(7), { launchLog: { posts: [] }, queue: q2, now })), ['video']);
 });
+
+test('redditSubmitLink: the new-post page, filled in with the draft when there is one', () => {
+  assert.equal(M.redditSubmitLink('aichapp'), 'https://www.reddit.com/r/aichapp/submit');
+  const u = new URL(M.redditSubmitLink('aichapp', { title: 'I made a dating show', body: 'Hi all\n\nhttps://botchelor.com' }));
+  assert.equal(u.pathname, '/r/aichapp/submit');
+  assert.equal(u.searchParams.get('title'), 'I made a dating show');
+  assert.equal(u.searchParams.get('text'), 'Hi all\n\nhttps://botchelor.com');
+  const long = new URL(M.redditSubmitLink('aichapp', { title: 't', body: 'x'.repeat(3000) }));
+  assert.equal(long.searchParams.get('text'), null);
+  const msg = M.handMessage({ id: 5, sub: 'aichapp', title: 'T', body: 'B' }, { sub: 'aichapp' });
+  assert.match(msg, /Post here: https:\/\/www\.reddit\.com\/r\/aichapp\/submit\?/);
+});
