@@ -1,5 +1,5 @@
 {
-  "nextId": 199,
+  "nextId": 200,
   "paused": false,
   "items": [
     {
@@ -4997,6 +4997,36 @@
         "how": "attached",
         "at": "2026-12-11T16:02:55.769Z"
       }
+    },
+    {
+      "id": 199,
+      "status": "posted",
+      "createdAt": "2026-12-11T18:34:53.076Z",
+      "channel": "bluesky",
+      "kind": "bluesky",
+      "sub": null,
+      "title": "",
+      "body": "\"Honest's a better look on you than the chalk.\"\n\nTeo × Kaz, fourth date: B+, chemistry A-. Does Teo keep Kaz? Characters and date are AI.\n\nhttps://botchelor.com/episodes/d8b7562e-29ad-4865-bce7-69bdd63b82ad/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "why": "Same hook line and link as before, with the body cut to about 296 characters. The grade detail is trimmed and the card shows the rest.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/d8b7562e-29ad-4865-bce7-69bdd63b82ad/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "reportCard": {
+        "episodeId": "d8b7562e-29ad-4865-bce7-69bdd63b82ad",
+        "title": "Teo Brandt × Kaz Lindqvist got a B+ on their AI blind date (a fourth date)"
+      },
+      "hash": "2228f93a83e7634d",
+      "approvedAt": "2026-12-11T18:34:53.283Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-11T18:35:20.925Z",
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n4fzu6tt6a2z",
+      "thing": "at://did:plc:wrbm5blnt2i4p5fe7hhdyfzv/app.bsky.feed.post/3n4fzu6tt6a2z",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/d8b7562e-29ad-4865-bce7-69bdd63b82ad/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+        "ok": true,
+        "how": "link card",
+        "at": "2026-12-11T18:35:20.926Z"
+      }
     }
   ],
   "seen": {
@@ -5085,7 +5115,7 @@
     ]
   },
   "last": {
-    "watch": "2026-12-11T15:30:31.632Z",
+    "watch": "2026-12-11T18:35:17.869Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
