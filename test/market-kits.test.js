@@ -60,3 +60,9 @@ test('kitPost for x: no URL at all (X API charges $0.20 for a post with one), un
   assert.ok(body.startsWith('Who should Teo keep Sunday?'));
   assert.ok(body.length <= 280);
 });
+
+test('kitPost tiktok-inbox: the tracked links become one plain botchelor.com line', () => {
+  const cap = 'Day 4: how did it end?\nVote: botchelor.com/watch?s=tiktok\nText Teo: botchelor.com/text/teo?s=tiktok\nEvery character is AI.\n\n#botchelor';
+  const { body } = require('../lib/market').kitPost(cap, 'tiktok', 'tiktok-inbox');
+  assert.equal(body, 'Day 4: how did it end?\nVote, text the cast, or watch the whole date: botchelor.com\nEvery character is AI.\n\n#botchelor');
+});
