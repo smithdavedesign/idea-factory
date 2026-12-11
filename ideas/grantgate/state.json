@@ -6,7 +6,7 @@
     "source": "repohq"
   },
   "ownerApproved": true,
-  "updatedAt": "2026-12-11T14:50:06.070Z",
+  "updatedAt": "2026-12-11T15:51:34.214Z",
   "repo": "https://github.com/smithdavedesign/grantgate",
   "revenue": {
     "mrr": 0,
@@ -33,7 +33,7 @@
         "owner": "agent",
         "label": "Live on a free tier",
         "done": true,
-        "evidence": "https://grantgate.1426davejobs.workers.dev"
+        "evidence": "https://grantgate-ashen.vercel.app"
       },
       {
         "id": "legal",
@@ -94,7 +94,7 @@
     "total": 10,
     "buyer": "Owner or office manager of a 5-50 person Google Workspace business with no IT staff (small accounting practice, agency, clinic, bookkeeping shop) who is the de facto Workspace admin; secondary: the outsourced IT/MSP who looks after several such firms",
     "price": "$49/year",
-    "updatedAt": "2026-12-11T14:50:06.070Z"
+    "updatedAt": "2026-12-11T15:51:34.214Z"
   },
   "build": {
     "milestone": "GOLIVE",
