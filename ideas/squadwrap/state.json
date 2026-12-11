@@ -7,7 +7,7 @@
     "at": "2026-10-13T06:29:40.990Z",
     "notionAt": "2026-10-13T06:29:42.454Z"
   },
-  "updatedAt": "2026-12-11T22:57:13.947Z",
+  "updatedAt": "2026-12-11T23:27:52.619Z",
   "ownerApproved": true,
   "ownerDecision": {
     "decision": "build",
@@ -139,7 +139,7 @@
     "M4"
   ],
   "funnel": {
-    "at": "2026-12-11T22:57:13.947Z",
+    "at": "2026-12-11T23:27:52.619Z",
     "d7": {
       "visit": 0,
       "signup": 0,
@@ -147,7 +147,7 @@
       "checkout": 0
     },
     "prev7": {
-      "visit": 1,
+      "visit": 0,
       "signup": 0,
       "activate": 0,
       "checkout": 0
