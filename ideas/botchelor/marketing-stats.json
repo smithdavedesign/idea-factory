@@ -869,6 +869,11 @@
           "likes": 0,
           "comments": 0,
           "reposts": 0
+        },
+        "2026-12-12": {
+          "likes": 0,
+          "comments": 0,
+          "reposts": 0
         }
       }
     },
@@ -974,6 +979,11 @@
           "reposts": 0
         },
         "2026-12-11": {
+          "likes": 1,
+          "comments": 0,
+          "reposts": 0
+        },
+        "2026-12-12": {
           "likes": 1,
           "comments": 0,
           "reposts": 0
@@ -1085,6 +1095,11 @@
           "likes": 0,
           "comments": 0,
           "reposts": 0
+        },
+        "2026-12-12": {
+          "likes": 0,
+          "comments": 0,
+          "reposts": 0
         }
       }
     },
@@ -1190,6 +1205,11 @@
           "comments": 0
         },
         "2026-12-11": {
+          "views": 13,
+          "likes": 0,
+          "comments": 0
+        },
+        "2026-12-12": {
           "views": 13,
           "likes": 0,
           "comments": 0
@@ -1361,6 +1381,14 @@
           "shares": 0,
           "saved": 0,
           "reach": 1
+        },
+        "2026-12-12": {
+          "views": 1,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "reach": 1
         }
       }
     },
@@ -1469,6 +1497,11 @@
           "likes": 0,
           "comments": 0,
           "reposts": 0
+        },
+        "2026-12-12": {
+          "likes": 0,
+          "comments": 0,
+          "reposts": 0
         }
       }
     },
@@ -1574,6 +1607,11 @@
           "comments": 0
         },
         "2026-12-11": {
+          "views": 11,
+          "likes": 0,
+          "comments": 0
+        },
+        "2026-12-12": {
           "views": 11,
           "likes": 0,
           "comments": 0
@@ -1745,6 +1783,14 @@
           "shares": 0,
           "saved": 0,
           "reach": 41
+        },
+        "2026-12-12": {
+          "views": 43,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "reach": 41
         }
       }
     },
@@ -1853,6 +1899,11 @@
           "likes": 0,
           "comments": 0,
           "reposts": 0
+        },
+        "2026-12-12": {
+          "likes": 0,
+          "comments": 0,
+          "reposts": 0
         }
       }
     },
@@ -1958,6 +2009,11 @@
           "comments": 0
         },
         "2026-12-11": {
+          "views": 33,
+          "likes": 0,
+          "comments": 0
+        },
+        "2026-12-12": {
           "views": 33,
           "likes": 0,
           "comments": 0
@@ -2129,6 +2185,14 @@
           "shares": 0,
           "saved": 0,
           "reach": 5
+        },
+        "2026-12-12": {
+          "views": 5,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "reach": 5
         }
       }
     },
@@ -2234,6 +2298,11 @@
           "reposts": 0
         },
         "2026-12-11": {
+          "likes": 0,
+          "comments": 0,
+          "reposts": 0
+        },
+        "2026-12-12": {
           "likes": 0,
           "comments": 0,
           "reposts": 0
@@ -2345,6 +2414,11 @@
           "likes": 0,
           "comments": 0,
           "reposts": 0
+        },
+        "2026-12-12": {
+          "likes": 0,
+          "comments": 0,
+          "reposts": 0
         }
       }
     },
@@ -2450,6 +2524,11 @@
           "comments": 0
         },
         "2026-12-11": {
+          "views": 10,
+          "likes": 0,
+          "comments": 0
+        },
+        "2026-12-12": {
           "views": 10,
           "likes": 0,
           "comments": 0
@@ -2621,6 +2700,14 @@
           "shares": 0,
           "saved": 0,
           "reach": 0
+        },
+        "2026-12-12": {
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "reach": 0
         }
       }
     },
@@ -2729,6 +2816,11 @@
           "likes": 0,
           "comments": 0,
           "reposts": 0
+        },
+        "2026-12-12": {
+          "likes": 0,
+          "comments": 0,
+          "reposts": 0
         }
       }
     },
@@ -2834,6 +2926,11 @@
           "comments": 0
         },
         "2026-12-11": {
+          "views": 7,
+          "likes": 0,
+          "comments": 0
+        },
+        "2026-12-12": {
           "views": 7,
           "likes": 0,
           "comments": 0
@@ -3005,6 +3102,14 @@
           "shares": 0,
           "saved": 0,
           "reach": 0
+        },
+        "2026-12-12": {
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "reach": 0
         }
       }
     },
@@ -3113,6 +3218,11 @@
           "likes": 0,
           "comments": 0,
           "reposts": 0
+        },
+        "2026-12-12": {
+          "likes": 0,
+          "comments": 0,
+          "reposts": 0
         }
       }
     },
@@ -3211,6 +3321,11 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        "2026-12-12": {
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       }
     },
@@ -3306,6 +3421,11 @@
           "comments": 0
         },
         "2026-12-11": {
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        "2026-12-12": {
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -3414,6 +3534,11 @@
           "comments": 0
         },
         "2026-12-11": {
+          "views": 8,
+          "likes": 0,
+          "comments": 0
+        },
+        "2026-12-12": {
           "views": 8,
           "likes": 0,
           "comments": 0
@@ -3585,6 +3710,14 @@
           "shares": 0,
           "saved": 0,
           "reach": 7
+        },
+        "2026-12-12": {
+          "views": 8,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "reach": 7
         }
       }
     },
@@ -3680,6 +3813,11 @@
           "reposts": 0
         },
         "2026-12-11": {
+          "likes": 0,
+          "comments": 0,
+          "reposts": 0
+        },
+        "2026-12-12": {
           "likes": 0,
           "comments": 0,
           "reposts": 0
@@ -3781,6 +3919,11 @@
           "views": 2,
           "likes": 0,
           "comments": 0
+        },
+        "2026-12-12": {
+          "views": 2,
+          "likes": 0,
+          "comments": 0
         }
       }
     },
@@ -3879,6 +4022,11 @@
           "likes": 0,
           "comments": 0,
           "reposts": 0
+        },
+        "2026-12-12": {
+          "likes": 0,
+          "comments": 0,
+          "reposts": 0
         }
       }
     },
@@ -3964,6 +4112,11 @@
           "comments": 0
         },
         "2026-12-11": {
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        "2026-12-12": {
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -4060,6 +4213,11 @@
           "views": 10,
           "likes": 0,
           "comments": 1
+        },
+        "2026-12-12": {
+          "views": 10,
+          "likes": 0,
+          "comments": 1
         }
       }
     },
@@ -4153,6 +4311,11 @@
           "views": 4,
           "likes": 0,
           "comments": 0
+        },
+        "2026-12-12": {
+          "views": 4,
+          "likes": 0,
+          "comments": 0
         }
       }
     },
@@ -4233,6 +4396,11 @@
           "comments": 0
         },
         "2026-12-11": {
+          "views": 0,
+          "likes": 1,
+          "comments": 0
+        },
+        "2026-12-12": {
           "views": 0,
           "likes": 1,
           "comments": 0
@@ -4321,6 +4489,11 @@
           "comments": 0
         },
         "2026-12-11": {
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        "2026-12-12": {
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -4417,6 +4590,11 @@
           "views": 11,
           "likes": 0,
           "comments": 0
+        },
+        "2026-12-12": {
+          "views": 11,
+          "likes": 0,
+          "comments": 0
         }
       }
     },
@@ -4505,6 +4683,11 @@
           "likes": 0,
           "comments": 0,
           "reposts": 0
+        },
+        "2026-12-12": {
+          "likes": 0,
+          "comments": 0,
+          "reposts": 0
         }
       }
     },
@@ -4585,6 +4768,11 @@
           "comments": 0
         },
         "2026-12-11": {
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        "2026-12-12": {
           "views": 0,
           "likes": 0,
           "comments": 0
@@ -4676,6 +4864,11 @@
           "views": 12,
           "likes": 1,
           "comments": 0
+        },
+        "2026-12-12": {
+          "views": 12,
+          "likes": 1,
+          "comments": 0
         }
       }
     },
@@ -4756,6 +4949,11 @@
           "reposts": 0
         },
         "2026-12-11": {
+          "likes": 0,
+          "comments": 0,
+          "reposts": 0
+        },
+        "2026-12-12": {
           "likes": 0,
           "comments": 0,
           "reposts": 0
@@ -4842,6 +5040,11 @@
           "likes": 0,
           "comments": 0,
           "reposts": 0
+        },
+        "2026-12-12": {
+          "likes": 0,
+          "comments": 0,
+          "reposts": 0
         }
       }
     },
@@ -4925,6 +5128,11 @@
           "views": 30,
           "likes": 0,
           "comments": 0
+        },
+        "2026-12-12": {
+          "views": 30,
+          "likes": 0,
+          "comments": 0
         }
       }
     },
@@ -4993,6 +5201,11 @@
           "views": 3,
           "likes": 0,
           "comments": 0
+        },
+        "2026-12-12": {
+          "views": 3,
+          "likes": 0,
+          "comments": 0
         }
       }
     },
@@ -5056,6 +5269,11 @@
           "likes": 0,
           "comments": 0,
           "reposts": 0
+        },
+        "2026-12-12": {
+          "likes": 0,
+          "comments": 0,
+          "reposts": 0
         }
       }
     },
@@ -5109,6 +5327,11 @@
           "views": 1,
           "likes": 0,
           "comments": 0
+        },
+        "2026-12-12": {
+          "views": 1,
+          "likes": 0,
+          "comments": 0
         }
       }
     },
@@ -5147,6 +5370,11 @@
           "views": 3,
           "likes": 0,
           "comments": 0
+        },
+        "2026-12-12": {
+          "views": 3,
+          "likes": 0,
+          "comments": 0
         }
       }
     },
@@ -5175,6 +5403,11 @@
           "likes": 0,
           "comments": 0,
           "reposts": 0
+        },
+        "2026-12-12": {
+          "likes": 0,
+          "comments": 0,
+          "reposts": 0
         }
       }
     },
@@ -5198,6 +5431,11 @@
           "views": 13,
           "likes": 0,
           "comments": 0
+        },
+        "2026-12-12": {
+          "views": 14,
+          "likes": 0,
+          "comments": 0
         }
       }
     },
@@ -5213,6 +5451,11 @@
           "reposts": 0
         },
         "2026-12-11": {
+          "likes": 0,
+          "comments": 0,
+          "reposts": 0
+        },
+        "2026-12-12": {
           "likes": 0,
           "comments": 0,
           "reposts": 0
@@ -5234,6 +5477,11 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        "2026-12-12": {
+          "views": 0,
+          "likes": 0,
+          "comments": 0
         }
       }
     },
@@ -5244,6 +5492,11 @@
       "postedAt": "2026-12-10T21:19:12.835Z",
       "days": {
         "2026-12-11": {
+          "likes": 0,
+          "comments": 0,
+          "reposts": 0
+        },
+        "2026-12-12": {
           "likes": 0,
           "comments": 0,
           "reposts": 0
@@ -5260,6 +5513,11 @@
           "likes": 0,
           "comments": 0,
           "reposts": 0
+        },
+        "2026-12-12": {
+          "likes": 0,
+          "comments": 0,
+          "reposts": 0
         }
       }
     },
@@ -5273,9 +5531,53 @@
           "views": 0,
           "likes": 0,
           "comments": 0
+        },
+        "2026-12-12": {
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        }
+      }
+    },
+    "199": {
+      "channel": "bluesky",
+      "kind": "bluesky",
+      "url": "https://bsky.app/profile/botchelor.bsky.social/post/3n4fzu6tt6a2z",
+      "postedAt": "2026-12-11T18:35:20.925Z",
+      "days": {
+        "2026-12-12": {
+          "likes": 0,
+          "comments": 0,
+          "reposts": 0
+        }
+      }
+    },
+    "203": {
+      "channel": "bluesky_video",
+      "kind": "bluesky",
+      "url": "https://bsky.app/profile/botchelor.bsky.social/post/3n4gtg446w326",
+      "postedAt": "2026-12-12T02:12:45.673Z",
+      "days": {
+        "2026-12-12": {
+          "likes": 0,
+          "comments": 0,
+          "reposts": 0
+        }
+      }
+    },
+    "205": {
+      "channel": "youtube_shorts",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/shorts/hwNLINOAjUU",
+      "postedAt": "2026-12-12T02:13:49.573Z",
+      "days": {
+        "2026-12-12": {
+          "views": 1,
+          "likes": 0,
+          "comments": 0
         }
       }
     }
   },
-  "updatedAt": "2026-12-11T15:00:09.697Z"
+  "updatedAt": "2026-12-12T15:16:56.122Z"
 }
