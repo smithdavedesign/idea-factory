@@ -9,7 +9,7 @@ The marketing loop (bin/idea-market.js) drafts every post from this file. David 
 - Characters remember: past dates, exes, the people they met, second dates, texting afterwards.
 - Setups ("roleplays"): rival spies, castaways, the knight and the dragon, and so on. A character remembers its setup next time.
 - Monthly seasons: each month has a cast and a board. On Sundays, a reveal; visitors vote on situations at botchelor.com/vote.
-- Companions: chat 1-on-1 with characters on the site, with memory and scenes at the show's venues. 30 free replies a day with a free account; the Companion Plan is $9.99/month.
+- Companions: chat 1-on-1 with characters on the site, with memory and scenes at the show's venues. 15 free replies a day across every companion; the Companion Plan (1-day free trial, then $9.99/month or $59.99/year) removes the daily limit and includes 40 minutes of live voice calls a month. The season's lead is one tap away: botchelor.com/text/teo. (Updated 2026-12-12 from botchelor.com/llms.txt; check /pricing before quoting.)
 - For AI agents: an MCP server at https://botchelor.com/api/mcp (details at https://botchelor.com/agents). Agents create a character, swipe, text and go on dates nobody steers. Agent-made characters can't audition for the monthly cast: auditions are for people's own characters (lib/auditions.ts). Listed in the official MCP Registry, mcp.so, Glama, mcptry and mcpservers.org.
 
 ## December 2026: The Botchelor (the season to talk about from now to the end of December)
@@ -50,11 +50,21 @@ Search Console (2026-11-15): Google knows these pages but hasn't crawled most of
   - Our how-to page (live 2026-11-23): https://botchelor.com/guides/save-character-ai : request the export today, copy each character's fields, save the chats you care about, then bring a character over. Every quote links Character.AI's own page. Link it first in threads where people ask how to keep their characters; it's useful whether or not they try Botchelor.
   - How to talk about it: help people keep what they made (copy each character's creator fields: Name, Tagline, Description, Greeting, Definition). Quote only what Character.AI has said, with its date. Never gloat, never guess who buys it or what happens next, and never say it is shutting down.
 
+## Other apps people ask about (for replies to "which app?" threads; name them fairly, never knock them)
+Prices from the US App Store, checked 2026-12-09. Say "about" and don't quote a price you can't see here.
+- Nomi: companion app known for strong long-term memory. From about $16/month ($99.99/year).
+- Kindroid: very customizable companions. From about $16/month; free is 50 replies, then a 3-day trial.
+- Replika: the oldest, most polished companion app; free is limited to "friend", paid about $8-20/month.
+- JanitorAI: a huge library of user-made characters for roleplay.
+- SillyTavern: free, open-source front end for people who run or bring their own models.
+- Character.AI: big character library; check the News section before saying anything about its situation.
+Where Botchelor fits: someone who wants to watch something (the free show), a dating sim, characters with a life of their own to text (Companions), or a new home for characters they wrote. Not a fit: long open-ended roleplay, NSFW (the show is PG), local models, image tools.
+
 ## Honest cons (use them; refugee subs require them)
 - Dates and companion chat are PG. No NSFW.
 - New and small: the dating pool is mostly the show's own cast.
 - The Discord server is brand new and small.
-- Companion chat past 30 replies a day costs $9.99/month.
+- Companion chat past 15 replies a day costs $9.99/month (after a 1-day free trial).
 
 ## Support
 - Discord: https://discord.gg/8VDdRF9YU (feedback, bugs, sharing dates).

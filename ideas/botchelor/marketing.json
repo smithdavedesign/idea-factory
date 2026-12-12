@@ -598,5 +598,22 @@
       "rss": "https://blog.character.ai/rss/",
       "check": "the dated notes on botchelor.com/alternatives/character-ai (lib/alternative-apps.ts) and /guides/save-character-ai, the News section of MARKETING-FACTS.md, and PRODUCTHUNT.md/SHOWHN.md lines about Character.AI"
     }
-  ]
+  ],
+  "_askWatch_why": "David 2026-12-12 (project thread): weekly, find threads asking for the best/fun AI chat, companion or dating-sim app, and WhatsApp him each link with a disclosed reply draft to post by hand. The loop never posts these. CharacterAI_No_Filter is left out (rule 4: no advertising without mod approval). r/CharacterAI is left out too (skews young; Botchelor is 18+).",
+  "askWatch": {
+    "everyDays": 7,
+    "maxAgeHours": 336,
+    "maxComments": 60,
+    "perSub": 2,
+    "maxThreads": 6,
+    "subs": [
+      "AIChatbotApps",
+      "AICompanions",
+      "aipartners",
+      "CharacterAIrunaways",
+      "ChatbotRefugees",
+      "aichapp",
+      "JanitorAI_Refuges"
+    ]
+  }
 }

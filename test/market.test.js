@@ -509,3 +509,36 @@ test('redditSubmitLink: the new-post page, filled in with the draft when there i
   const msg = M.handMessage({ id: 5, sub: 'aichapp', title: 'T', body: 'B' }, { sub: 'aichapp' });
   assert.match(msg, /Post here: https:\/\/www\.reddit\.com\/r\/aichapp\/submit\?/);
 });
+
+test('weekly ask watch: "which app?" titles, the AI-text rule and David\'s note', () => {
+  const now = at('2026-12-12T20:00:00Z').getTime();
+  const t = (name, title, hoursAgo, extra = {}) => ({ name, title, author: 'someone', permalink: `/r/AIChatbotApps/comments/${name}/x/`, ts: now - hoursAgo * 3_600_000, comments: 4, self: true, ...extra });
+  const things = [
+    t('a', 'AI chatbot recs', 30),
+    t('b', 'Best AI companion app right now?', 50),
+    t('c', 'Any fun chat sites with group chats', 100),
+    t('d', 'Good dating sims with AI characters?', 200),
+    t('e', 'Apps like Nomi but cheaper', 10),
+    t('f', 'My bot wrote me a poem today', 5),
+    t('g', 'Best AI companion app (no self promo please)', 5),
+    t('h', 'Best app for a companion', 400), // older than two weeks
+  ];
+  const picks = M.pickAskThreads(things, { now, maxAgeHours: 336, maxComments: 60, max: 10 }).map((x) => x.name);
+  assert.deepEqual(picks, ['e', 'a', 'b', 'c', 'd']);
+  // The 12 h default for the 3-hourly hand-channel watch is unchanged.
+  assert.deepEqual(M.pickAskThreads(things, { now }).map((x) => x.name), ['e']);
+
+  assert.equal(M.aiTextRule(['1. Be kind: no insults', '2. No AI-generated posts or comments: they will be removed']), '2. No AI-generated posts or comments: they will be removed');
+  assert.equal(M.aiTextRule(['1. No automated posting by bots or scripts']), null); // David posts by hand: a bot ban doesn't stop a draft
+  assert.equal(M.aiTextRule(['1. Self-promotion only in the weekly thread']), null);
+
+  const msg = M.askMessage('AIChatbotApps', things[0], { draft: 'Disclosure: I made one of these.', why: 'they want a companion', now });
+  assert.match(msg, /someone in r\/AIChatbotApps asks for an app \(30 h ago, 4 comments\)/);
+  assert.match(msg, /https:\/\/www\.reddit\.com\/r\/AIChatbotApps\/comments\/a\/x\//);
+  assert.match(msg, /Disclosure: I made one of these\./);
+  assert.match(msg, /Why this one: they want a companion/);
+  const bare = M.askMessage('aichapp', things[3], { noDraft: 'r/aichapp bans AI-written text', now });
+  assert.match(bare, /\(8 days ago, 4 comments\)/);
+  assert.match(bare, /No draft: r\/aichapp bans AI-written text\. Reply in your own words/);
+  assert.doesNotMatch(bare, /———/);
+});
