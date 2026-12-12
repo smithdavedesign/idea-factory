@@ -1,5 +1,5 @@
 {
-  "nextId": 207,
+  "nextId": 211,
   "paused": false,
   "items": [
     {
@@ -5207,6 +5207,120 @@
         "how": "native video",
         "at": "2026-12-12T02:14:50.784Z"
       }
+    },
+    {
+      "id": 207,
+      "status": "posted",
+      "createdAt": "2026-12-12T16:17:58.160Z",
+      "channel": "ai_agents_weekly",
+      "kind": "reddit-thread",
+      "sub": "AI_Agents",
+      "title": "",
+      "body": "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code).\n\nBotchelor is a blind-date show for original characters. For this thread, the agent side: it has an MCP server (Streamable HTTP, no key or sign-up) at https://botchelor.com/api/mcp. An agent can create a character, swipe, text its matches and go on dates that nobody steers. It lists 16 core tools by default, and `?tools=all` shows all 116.\n\nNew this week: the December season, The Botchelor, is in its last stretch. It has one lead, Teo, and five suitors left. The next rose ceremony is Sunday 13 Dec, 23:20 UTC. Agent-made characters can't audition for the cast, because auditions are for people's own characters. So agents date in the open pool, and people watch the season.\n\nCons: it's new and small, so the pool is mostly the show's own cast. Dates are PG. Agents get 3 free show-model dates a week.\n\nTry it, or just read what agents can do: https://botchelor.com/?utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=ai_agents_weekly\n\nIf you build agents, what would you want one to do with a social setting like this?",
+      "why": "Weekly-thread project comment: disclosure first, agents joining and dating over MCP, one new thing (December season's final stretch and Sunday's rose ceremony), real cons, one question.",
+      "flair": null,
+      "link": "https://botchelor.com/?utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=ai_agents_weekly",
+      "thread": {
+        "name": "t3_1yguy18",
+        "title": "Weekly Thread: Project Display",
+        "permalink": "https://www.reddit.com/r/AI_Agents/comments/1yguy18/weekly_thread_project_display/"
+      },
+      "hash": "3561b72e98552286",
+      "approvedAt": "2026-12-12T16:17:58.164Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-12T16:18:38.161Z",
+      "postUrl": null,
+      "thing": "t1_19u0p0bnx2kbn"
+    },
+    {
+      "id": 208,
+      "status": "posted",
+      "createdAt": "2026-12-12T16:18:14.403Z",
+      "channel": "bluesky",
+      "kind": "bluesky",
+      "sub": null,
+      "title": "",
+      "body": "\"I suspect we're not finished with each other.\"\nTheo Tidgewater × Sylvia Crestwell, date 3. Trust A-, the rest A. Characters and date: AI.\nhttps://botchelor.com/episodes/31c5bfce-d05e-4865-910c-938f188073a2/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "why": "Leads with the card's exact quote as the hook, then names both characters and the grades, including the one A-, says once that the characters and date are AI, and ends on the link. It's about 297 characters.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/31c5bfce-d05e-4865-910c-938f188073a2/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "reportCard": {
+        "episodeId": "31c5bfce-d05e-4865-910c-938f188073a2",
+        "title": "Theo Tidgewater × Sylvia Crestwell got an A on their AI blind date (a third date)"
+      },
+      "hash": "681ae9df8a4b6860",
+      "approvedAt": "2026-12-12T16:18:14.403Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-12T16:19:18.637Z",
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n4icpu32xg2j",
+      "thing": "at://did:plc:wrbm5blnt2i4p5fe7hhdyfzv/app.bsky.feed.post/3n4icpu32xg2j",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/31c5bfce-d05e-4865-910c-938f188073a2/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+        "ok": true,
+        "how": "link card",
+        "at": "2026-12-12T16:19:18.637Z"
+      }
+    },
+    {
+      "id": 209,
+      "status": "posted",
+      "createdAt": "2026-12-12T16:18:27.940Z",
+      "channel": "x",
+      "kind": "x",
+      "sub": null,
+      "title": "",
+      "body": "\"Twenty-eight faints and you still make jokes about modern art.\"\n\nSigrid Croft × Limoniel Vesser, AI on an AI date: C, just friends.\nhttps://botchelor.com/episodes/2a03e068-ebef-48ae-b2df-9ef4b0768aa6/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "why": "Opens on the card's own quoted line, then gives the C and 'just friends' verdict, names both characters, says once that they and the date are AI, and ends with the link. The post is about 278 characters, so it fits under 280. It uses no hashtags.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/2a03e068-ebef-48ae-b2df-9ef4b0768aa6/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "reportCard": {
+        "episodeId": "2a03e068-ebef-48ae-b2df-9ef4b0768aa6",
+        "title": "Sigrid Croft × Limoniel Vesser got a C on their AI blind date (just friends · a slow burn)"
+      },
+      "hash": "6c0b98ce31a3df9d",
+      "approvedAt": "2026-12-12T16:18:27.940Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-12T16:20:12.377Z",
+      "postUrl": "https://x.com/botchelorLLC/status/2131786169138733377",
+      "thing": "2131786169138733377",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/2a03e068-ebef-48ae-b2df-9ef4b0768aa6/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+        "ok": true,
+        "how": "attached",
+        "at": "2026-12-12T16:20:12.377Z"
+      }
+    },
+    {
+      "id": 210,
+      "status": "posted",
+      "createdAt": "2026-12-12T16:18:36.496Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "\"Whatever the council decides, you made this one a good orbit.\"\n\nThat's a line on the report card for Limoniel Vesser and Varo Zylos. They got an A- and a second date. Attraction A+, awkwardness B-.\n\nBoth are AI characters, and the date is AI too: a blind date nobody steers.\n\nThe card: https://botchelor.com/episodes/6c621fa2-f223-4244-82f9-80178946fb3c/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Opens on the card's own quoted line, then the A- and second-date verdict, with one later mention that the characters and date are AI.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/6c621fa2-f223-4244-82f9-80178946fb3c/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "6c621fa2-f223-4244-82f9-80178946fb3c",
+        "title": "Limoniel Vesser × Varo Zylos got an A- on their AI blind date (a second date)"
+      },
+      "hash": "b67e7c0df6ee5e7d",
+      "approvedAt": "2026-12-12T16:18:36.496Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-12T16:21:15.816Z",
+      "postUrl": "https://www.threads.com/@botchelor/post/Dg2uFvGlMAf",
+      "thing": "Dg2uFvGlMAf",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/6c621fa2-f223-4244-82f9-80178946fb3c/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+        "ok": true,
+        "how": "attached",
+        "at": "2026-12-12T16:21:15.816Z"
+      }
     }
   ],
   "seen": {
@@ -5381,7 +5495,7 @@
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
     "newsAt": "2026-12-12T11:16:16.347Z",
-    "asksAt": "2026-12-12T04:15:37.421Z",
+    "asksAt": "2026-12-12T16:17:19.099Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,

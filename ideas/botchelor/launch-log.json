@@ -1151,6 +1151,34 @@
       "postUrl": "https://www.threads.com/@botchelor/post/Dg1NMeMt8n_",
       "postedAt": "2026-12-12T02:14:50.784Z",
       "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #206 on his phone; link tagged utm_content=threads_video."
+    },
+    {
+      "channel": "r/AI_Agents (Weekly Thread: Project Display)",
+      "url": "https://www.reddit.com/r/AI_Agents/",
+      "postUrl": null,
+      "postedAt": "2026-12-12T16:18:38.161Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #207 on his phone; link tagged utm_content=ai_agents_weekly."
+    },
+    {
+      "channel": "Bluesky",
+      "url": null,
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n4icpu32xg2j",
+      "postedAt": "2026-12-12T16:19:18.637Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #208 on his phone; link tagged utm_content=bluesky."
+    },
+    {
+      "channel": "X",
+      "url": null,
+      "postUrl": "https://x.com/botchelorLLC/status/2131786169138733377",
+      "postedAt": "2026-12-12T16:20:12.377Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #209 on his phone; link tagged utm_content=x."
+    },
+    {
+      "channel": "Threads",
+      "url": null,
+      "postUrl": "https://www.threads.com/@botchelor/post/Dg2uFvGlMAf",
+      "postedAt": "2026-12-12T16:21:15.816Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #210 on his phone; link tagged utm_content=threads."
     }
   ]
 }
