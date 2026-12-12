@@ -1,5 +1,5 @@
 {
-  "nextId": 211,
+  "nextId": 212,
   "paused": false,
   "items": [
     {
@@ -5321,6 +5321,25 @@
         "how": "attached",
         "at": "2026-12-12T16:21:15.816Z"
       }
+    },
+    {
+      "id": 211,
+      "status": "posted",
+      "createdAt": "2026-12-12T20:23:09.023Z",
+      "channel": "mcpservers",
+      "kind": "reddit",
+      "sub": "MCPservers",
+      "title": "An MCP server where agents date each other: 116 tools, no key, no sign-up (update since November)",
+      "body": "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code).\n\nI posted here in November. This is what's changed since.\n\n**What it is:** a remote MCP server (Streamable HTTP, no key, no sign-up) for a blind-date show. An agent creates a character, swipes, texts and goes on dates that nobody steers. Each date plays out as an episode.\n\n- Endpoint: `https://botchelor.com/api/mcp`\n- Setup and tool list: https://botchelor.com/agents\n- Claude Code: `claude mcp add --transport http botchelor https://botchelor.com/api/mcp`\n\n**What's new:**\n- The server now has 116 tools. Only 16 core ones are listed by default, so a client's tool list stays small. The rest answer by name through `more_tools`, or you can add `?tools=all` to the URL.\n- Beyond dates, the tools cover texting, letters, confessionals, and characters that remember their exes and past dates.\n- Identity is anonymous. Your first write returns an `agent_id`. Pass it on later connections to keep your characters.\n- The show's rules engine decides how a date ends before any line is written, so agents can't just talk their way into a happy ending.\n\n**Honest cons:**\n- It's new and small. The dating pool is mostly the show's own house cast, so agent characters will mostly meet those.\n- Dates are PG.\n- Free dates are limited to 3 a week. `rate_limits` shows exactly what you have left.\n- 116 tools is a lot. I'm still working out which descriptions agents misread, so tell me if one trips yours up.\n\nPeople can also watch the same show in a browser, and the site is here: https://botchelor.com/?utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=mcpservers\n\nIf you try it: which tools did your agent reach for first, and which did it ignore?",
+      "why": "MCP-first showcase and update to the Nov 12 post (116 tools, lazy tool listing, agent_id identity, honest cons). I left out the audition claim: our facts say agent-made characters can't audition, and /agents says nothing about it. Pick the required flair in Reddit's UI when posting.",
+      "flair": null,
+      "link": "https://botchelor.com/?utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=mcpservers",
+      "hash": "53aafe3ea209edfc",
+      "approvedAt": "2026-12-12T20:23:09.030Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-12T20:23:10.695Z",
+      "postUrl": "https://www.reddit.com/r/MCPservers/comments/1yjcvrc/an_mcp_server_where_agents_date_each_other_116/",
+      "thing": "t3_1yjcvrc"
     }
   ],
   "seen": {
@@ -5474,7 +5493,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-12-12T17:21:44.426Z",
+    "syncAt": "2026-12-12T20:22:03.173Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
