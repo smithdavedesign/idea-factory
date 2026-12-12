@@ -6,7 +6,7 @@
     "summary": "A fun, weekend-buildable concept, but there is no evidence anyone wants a watch-only AI date for their OC or would pay for it, and moderation plus companion-chatbot and contest-law exposure is heavy for a near-zero-overhead owner. The only reachable audience (pro-AI OC roleplayers) is narrow and may skew young or NSFW.",
     "at": "2026-10-13T08:55:27.449Z"
   },
-  "updatedAt": "2026-12-12T18:13:31.700Z",
+  "updatedAt": "2026-12-12T18:29:04.638Z",
   "ownerApproved": true,
   "ownerDecision": {
     "decision": "build",
@@ -77,7 +77,7 @@
         "owner": "david",
         "label": "First user or signup",
         "done": true,
-        "evidence": "4 active users"
+        "evidence": "5 active users"
       },
       {
         "id": "firstDollar",
@@ -96,7 +96,7 @@
     "total": 10,
     "buyer": "An adult (18+) who has written an original character and already roleplays it with AI, e.g. a regular in the r/CharacterAI or r/SillyTavernAI subreddits or an AI-roleplay Discord such as the Shapes Inc server; not art-first OC communities, which reject AI. No named individual or community size is verified.",
     "price": "$4 once",
-    "updatedAt": "2026-12-12T16:27:30.631Z"
+    "updatedAt": "2026-12-12T18:29:04.638Z"
   },
   "revenue": {
     "mrr": 0,
@@ -150,11 +150,11 @@
     "M4"
   ],
   "funnel": {
-    "at": "2026-12-12T18:13:31.700Z",
+    "at": "2026-12-12T18:29:04.638Z",
     "d7": {
       "visit": 1419,
       "signup": 0,
-      "activate": 0,
+      "activate": 1,
       "checkout": 0
     },
     "prev7": {
@@ -166,7 +166,7 @@
     "all": {
       "visit": 3133,
       "signup": 0,
-      "activate": 4,
+      "activate": 5,
       "checkout": 0
     },
     "seen": {
@@ -192,7 +192,7 @@
         "visitors": 6
       },
       {
-        "host": "reddit.com",
+        "host": "ad.botchelor.com",
         "visitors": 4
       }
     ]
