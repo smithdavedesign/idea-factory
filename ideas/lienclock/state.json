@@ -6,7 +6,7 @@
     "source": "repohq"
   },
   "ownerApproved": true,
-  "updatedAt": "2026-12-12T22:17:02.577Z",
+  "updatedAt": "2026-12-13T01:37:11.644Z",
   "repo": "https://github.com/smithdavedesign/lienclock",
   "revenue": {
     "mrr": 0,
@@ -39,8 +39,8 @@
         "id": "legal",
         "owner": "agent",
         "label": "Privacy policy and terms pages",
-        "done": true,
-        "evidence": "privacy ✓ · terms ✓"
+        "done": false,
+        "evidence": "not checked yet"
       },
       {
         "id": "launchReady",
@@ -90,11 +90,11 @@
       "label": "Live on a free tier",
       "owner": "agent"
     },
-    "done": 4,
+    "done": 3,
     "total": 10,
     "buyer": "Owner or office manager of a 2-25 person specialty subcontractor (drywall, electrical, concrete, roofing) or small materials supplier doing commercial work in 2+ of CA, TX, FL, WA, AZ, NV, with no billing suite such as Siteline",
     "price": "$29/month",
-    "updatedAt": "2026-12-12T22:17:02.577Z"
+    "updatedAt": "2026-12-13T01:37:11.644Z"
   },
   "build": {
     "milestone": "GOLIVE",
