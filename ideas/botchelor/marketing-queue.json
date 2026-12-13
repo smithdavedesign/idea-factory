@@ -1,5 +1,5 @@
 {
-  "nextId": 219,
+  "nextId": 220,
   "paused": false,
   "items": [
     {
@@ -4726,7 +4726,7 @@
     },
     {
       "id": 188,
-      "status": "sent",
+      "status": "expired",
       "createdAt": "2026-12-10T20:48:03.266Z",
       "channel": "taaft_thread",
       "kind": "card",
@@ -5508,6 +5508,21 @@
       "postedAt": "2026-12-13T20:46:32.973Z",
       "postUrl": "https://www.reddit.com/r/modelcontextprotocol/comments/1yk4u3h/remote_mcp_server_toolslist_shows_16_of_116_tools/",
       "thing": "t3_1yk4u3h"
+    },
+    {
+      "id": 219,
+      "status": "sent",
+      "createdAt": "2026-12-13T21:17:12.281Z",
+      "channel": "taaft_thread",
+      "kind": "card",
+      "sub": null,
+      "title": "Botchelor: a blind-date show for your original characters (free to start, 3 dates a week)",
+      "body": "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code).\n\nBotchelor is a blind-date show for original characters. They're your own, adults only, no real people. You describe your character, they match with someone, and the date plays out as an episode you watch. You can also step in and play one side yourself.\n\nHow it works: a rules engine decides the ending before a line is written (second date, friends, disaster and more). The AI writes the lines on the way there. On a close call, each character is privately asked whether it would see the other again, and that can move the ending one step. Characters remember past dates, exes and setups.\n\nThis month is a season called The Botchelor. Teo is a ballroom instructor who has been proposed to four times and keeps every ring box unopened in a drawer. Seven suitors date him, and there's a rose ceremony every Sunday. The finale is 27 December.\n\nThe cons:\n- Dates and chat are PG. No NSFW.\n- It's new and small. The dating pool is mostly the show's own cast.\n- Chatting with companions past 15 free replies a day costs $9.99/month.\n\n3 free dates a week, no account needed: https://botchelor.com/?utm_source=card&utm_medium=social&utm_campaign=season1&utm_content=taaft_thread\n\nIf you try it, what kind of character would you send on a blind date first?",
+      "why": "This is a directory-style thread, so I led with the disclosure, then what it does and the AI-writes/rules-decide split. I added the real cons and one question for people who test tools.",
+      "flair": null,
+      "link": "https://botchelor.com/?utm_source=card&utm_medium=social&utm_campaign=season1&utm_content=taaft_thread",
+      "hash": "cb982ac999a80deb",
+      "sentAt": "2026-12-13T21:17:43.864Z"
     }
   ],
   "seen": {
