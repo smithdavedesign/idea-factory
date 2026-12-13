@@ -1200,6 +1200,13 @@
       "postUrl": null,
       "postedAt": "2026-12-13T19:36:23.627Z",
       "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #213 on his phone; link tagged utm_content=discord."
+    },
+    {
+      "channel": "Threads",
+      "url": null,
+      "postUrl": "https://www.threads.com/@botchelor/post/Dg5taQXktfQ",
+      "postedAt": "2026-12-13T20:13:30.534Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #217 on his phone; link tagged utm_content=threads."
     }
   ]
 }
