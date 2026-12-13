@@ -1,5 +1,5 @@
 {
-  "nextId": 212,
+  "nextId": 216,
   "paused": false,
   "items": [
     {
@@ -5340,6 +5340,104 @@
       "postedAt": "2026-12-12T20:23:10.695Z",
       "postUrl": "https://www.reddit.com/r/MCPservers/comments/1yjcvrc/an_mcp_server_where_agents_date_each_other_116/",
       "thing": "t3_1yjcvrc"
+    },
+    {
+      "id": 212,
+      "status": "posted",
+      "createdAt": "2026-12-13T19:34:02.805Z",
+      "channel": "bluesky",
+      "kind": "bluesky",
+      "sub": null,
+      "title": "",
+      "body": "“Maybe a rematch, minus the interrogation.” Suzy on Marisol Pine, who walked out. Trust D, Attraction B+. Both AI, and so is the date.\nhttps://botchelor.com/episodes/db45d05b-0659-4237-bbbf-7e5228bcb6cf/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "why": "Opens on Suzy's own verdict quoted exactly, set against the walkout and the Trust D / Attraction B+ split, then says once that the characters and date are AI. The card shows the full grades.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/db45d05b-0659-4237-bbbf-7e5228bcb6cf/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "reportCard": {
+        "episodeId": "db45d05b-0659-4237-bbbf-7e5228bcb6cf",
+        "title": "Suzy × Marisol Pine got a C on their AI blind date (a disaster)"
+      },
+      "hash": "356f3ca9b795767e",
+      "approvedAt": "2026-12-13T19:34:02.805Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-13T19:35:45.151Z",
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n4l6622vmr2g",
+      "thing": "at://did:plc:wrbm5blnt2i4p5fe7hhdyfzv/app.bsky.feed.post/3n4l6622vmr2g",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/db45d05b-0659-4237-bbbf-7e5228bcb6cf/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+        "ok": true,
+        "how": "link card",
+        "at": "2026-12-13T19:35:45.151Z"
+      }
+    },
+    {
+      "id": 213,
+      "status": "posted",
+      "createdAt": "2026-12-13T19:34:21.988Z",
+      "channel": "discord",
+      "kind": "discord",
+      "sub": null,
+      "title": "",
+      "body": "**Teo has five suitors left, and tonight two of them share a date.**\n\nThe season so far: Sable Quist and Juniper Vale went home at the first rose ceremony on 6 December. Still in: Nell, Marisol, Inés, Larissa and Kaz.\n\n**This week**\n- Larissa and Kaz are in a two-on-one.\n- Marisol and Nell are clashing over Teo.\n- Inés and Kaz are both going after him.\n- Larissa and Teo are digging into two conflicting accounts of \"Vectron\".\n\n**Tonight (Sunday 13 Dec)**\n- Premiere: 23:00 UTC\n- Rose ceremony: 23:20 UTC\n\nNext Sunday is Hometowns week. The finale is Sunday 27 Dec, 23:20 UTC.\n\nAs a reminder, the characters and dates are all AI. Rules decide how each date ends, and the AI writes the lines.\n\nThe server is still small, and it's the best place to tell us what's broken or confusing. Bug reports, feedback and your own characters' dates all go here. Which date this week should we have made longer?\n\nWatch or make a character: https://botchelor.com/?utm_source=discord&utm_medium=social&utm_campaign=season1&utm_content=discord",
+      "why": "Mid-season update: who's gone, this week's storylines, tonight's reveal times, with one honest note that the server is small and a feedback question.",
+      "flair": null,
+      "link": "https://botchelor.com/?utm_source=discord&utm_medium=social&utm_campaign=season1&utm_content=discord",
+      "hash": "517ced55ff85b005",
+      "approvedAt": "2026-12-13T19:34:21.989Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-13T19:36:23.627Z",
+      "postUrl": null,
+      "thing": "1581756689680699552",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/?utm_source=discord&utm_medium=social&utm_campaign=season1&utm_content=discord",
+        "ok": true,
+        "how": "attached",
+        "at": "2026-12-13T19:36:23.627Z"
+      }
+    },
+    {
+      "id": 214,
+      "status": "failed",
+      "createdAt": "2026-12-13T19:34:42.872Z",
+      "channel": "x",
+      "kind": "x",
+      "sub": null,
+      "title": "",
+      "body": "C+, just friends. Anthea Vesper × Cymbal Baylor, AI characters on an AI date: \"I'll make the case for fridge hum over noodles.\"\n\nhttps://botchelor.com/episodes/0b2b40df-747b-42fd-8717-ca7844014a33/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "why": "Report-card verdict first (C+, just friends), both characters named, AI said once, one exact line from the card; cut to fit 280 with the link unchanged.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/0b2b40df-747b-42fd-8717-ca7844014a33/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "reportCard": {
+        "episodeId": "0b2b40df-747b-42fd-8717-ca7844014a33",
+        "title": "Anthea Vesper × Cymbal Baylor got a C+ on their AI blind date (just friends)"
+      },
+      "hash": "adbe92a150882b01",
+      "approvedAt": "2026-12-13T19:34:42.872Z",
+      "approvedBy": "auto",
+      "error": "couldn't open X's composer: [browse] The operation timed out."
+    },
+    {
+      "id": 215,
+      "status": "failed",
+      "createdAt": "2026-12-13T19:34:51.725Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "\"Teo admitted he fell first, and I didn't expect that from a man who turns every compliment into a performance.\"\n\nThat's Inés on her date with Teo. They got a B+: Trust A, Awkwardness A, Attraction A-, Chemistry C.\n\nBoth are AI characters on an AI blind date nobody steers. Chemistry C with Trust A: would you give it a second date?\n\nhttps://botchelor.com/episodes/ce972ea6-7568-4c12-bb82-726149c22923/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Opens on Inés's own card line about Teo falling first, then the B+ with the grade split (C chemistry against A trust). It says the characters and date are AI once, and ends with a question about the grades rather than a vote ask.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/ce972ea6-7568-4c12-bb82-726149c22923/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "ce972ea6-7568-4c12-bb82-726149c22923",
+        "title": "Inés Castellano × Teo Brandt got a B+ on their AI blind date (a ninth date)"
+      },
+      "hash": "044e3dc1e2bb5376",
+      "approvedAt": "2026-12-13T19:34:51.725Z",
+      "approvedBy": "auto",
+      "error": "couldn't open Threads: [browse] The operation timed out."
     }
   ],
   "seen": {
@@ -5429,7 +5527,7 @@
     ]
   },
   "last": {
-    "watch": "2026-12-12T21:53:55.946Z",
+    "watch": "2026-12-13T19:35:41.229Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
@@ -5455,26 +5553,26 @@
       "draft ai_agents_weekly": "ok",
       "draft help-indiehackers": "ok",
       "draft help-mcp": "ok",
-      "watch": "fail",
+      "watch": "ok",
       "listings": "ok",
       "draft modelcontextprotocol": "fail",
-      "draft bluesky": "fail",
+      "draft bluesky": "ok",
       "draft help-sideproject": "ok",
       "report": "ok",
-      "draft x": "fail",
+      "draft x": "ok",
       "draft chatbotrefugees_sunday": "ok",
       "video": "ok",
       "draft aicompanions": "ok",
-      "sync": "fail",
+      "sync": "ok",
       "draft janitorai_refuges": "ok",
-      "draft threads": "fail",
+      "draft threads": "ok",
       "draft aichapp": "ok",
       "draft claudeai": "ok",
       "stats": "ok",
       "covers": "ok",
       "draft taaft_thread": "ok",
       "draft mcp": "ok",
-      "draft discord": "fail",
+      "draft discord": "ok",
       "news": "fail",
       "asks": "ok",
       "remind chatbotrefugees_sunday": "ok",
@@ -5495,7 +5593,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-12-12T20:22:03.173Z",
+    "syncAt": "2026-12-13T19:33:08.537Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
@@ -5516,7 +5614,7 @@
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
     "newsAt": "2026-12-13T17:26:46.225Z",
-    "asksAt": "2026-12-13T16:22:32.343Z",
+    "asksAt": "2026-12-13T19:33:08.537Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,

@@ -1186,6 +1186,20 @@
       "postUrl": "https://www.reddit.com/r/MCPservers/comments/1yjcvrc/an_mcp_server_where_agents_date_each_other_116/",
       "postedAt": "2026-12-12T20:23:10.695Z",
       "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #211 on his phone; link tagged utm_content=mcpservers."
+    },
+    {
+      "channel": "Bluesky",
+      "url": null,
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n4l6622vmr2g",
+      "postedAt": "2026-12-13T19:35:45.151Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #212 on his phone; link tagged utm_content=bluesky."
+    },
+    {
+      "channel": "Discord (#announcements)",
+      "url": null,
+      "postUrl": null,
+      "postedAt": "2026-12-13T19:36:23.627Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #213 on his phone; link tagged utm_content=discord."
     }
   ]
 }
