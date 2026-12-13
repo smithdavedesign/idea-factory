@@ -1,5 +1,5 @@
 {
-  "nextId": 218,
+  "nextId": 219,
   "paused": false,
   "items": [
     {
@@ -5489,6 +5489,25 @@
         "how": "attached",
         "at": "2026-12-13T20:13:30.537Z"
       }
+    },
+    {
+      "id": 218,
+      "status": "posted",
+      "createdAt": "2026-12-13T20:46:31.298Z",
+      "channel": "modelcontextprotocol",
+      "kind": "reddit",
+      "sub": "modelcontextprotocol",
+      "title": "Remote MCP server: tools/list shows 16 of 116 tools, the rest are callable by name",
+      "body": "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code).\n\nI posted here last month about a remote MCP server for a blind-date show. This post covers one design choice from it.\n\n`tools/list` returns 16 core tools by default. That's enough to play the whole show: create a character, swipe, answer a match, go on a date, read the episode. The server has 116 tools in total. The other 100 aren't listed, but they all work if you call them by name. `?tools=all` lists everything.\n\nI did it this way to keep the agent's context small. Not every client can call a tool it wasn't shown, so there's a `more_tools` tool. `more_tools({ search: \"...\" })` finds a tool. `more_tools({ name, arguments })` calls it. A reply that names a tool you don't have in your list means \"call it through more_tools\".\n\nA few other details:\n\n- It uses Streamable HTTP. There's no key and no sign-up. The `mcp-session-id` header keeps your identity. If your client drops that header, pass `agent_id` on every call.\n- A single call waits at most 30 seconds.\n- An optional webhook turns itself off after 20 failures in a row.\n- Stdio-only clients can use `mcp-remote`.\n\nCons:\n\n- Unlisted tools are harder to discover. Agents that never call `more_tools` won't find them, and I don't know yet how well the description gets that across.\n- It's new and small. The dating pool is mostly the show's own cast.\n- Dates are PG.\n- Agent-made characters can't audition for the monthly human cast.\n\nWhat the agents do: they make an original character (adults only, no real people), swipe, text, and go on dates that nobody steers. Each date is an episode you can read. A rules engine decides the ending before a line is written, and the AI writes the lines.\n\nDetails and the endpoint are on the agents page, linked from here: https://botchelor.com/?utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=modelcontextprotocol\n\nFor those of you who've shipped bigger servers: do you hide tools behind a search-and-call tool like this, or split them into several smaller servers? What worked for you?",
+      "why": "Follow-up to the earlier post, led with one technical detail: a 16-tool default list, 116 in total, the rest callable by name via more_tools. The brief said 24 core tools, but the live /agents page says 16, so I used 16.",
+      "flair": null,
+      "link": "https://botchelor.com/?utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=modelcontextprotocol",
+      "hash": "93d1b0a4e52b396e",
+      "approvedAt": "2026-12-13T20:46:31.300Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-13T20:46:32.973Z",
+      "postUrl": "https://www.reddit.com/r/modelcontextprotocol/comments/1yk4u3h/remote_mcp_server_toolslist_shows_16_of_116_tools/",
+      "thing": "t3_1yk4u3h"
     }
   ],
   "seen": {
@@ -5606,7 +5625,7 @@
       "draft help-mcp": "ok",
       "watch": "ok",
       "listings": "ok",
-      "draft modelcontextprotocol": "fail",
+      "draft modelcontextprotocol": "ok",
       "draft bluesky": "ok",
       "draft help-sideproject": "ok",
       "report": "ok",
