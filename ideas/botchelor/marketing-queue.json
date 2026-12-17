@@ -1,5 +1,5 @@
 {
-  "nextId": 230,
+  "nextId": 232,
   "paused": false,
   "items": [
     {
@@ -5746,6 +5746,45 @@
       "link": "https://botchelor.com/?utm_source=card&utm_medium=social&utm_campaign=season1&utm_content=taaft_thread",
       "hash": "573653ec317430e7",
       "sentAt": "2026-12-17T22:54:29.831Z"
+    },
+    {
+      "id": 230,
+      "status": "posted",
+      "createdAt": "2026-12-17T23:33:27.403Z",
+      "channel": "aicompanions",
+      "kind": "reddit",
+      "sub": "AICompanions",
+      "title": "I'm the dev: update on 1-on-1 chat with characters who remember (15 free replies a day, PG only)",
+      "body": "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code).\n\nI posted here last month about the chat side of Botchelor. Here is what's new, and what hasn't changed.\n\n**What it is:** you text characters one-on-one. They remember what you told them, and they can meet you at places. One example is a basement jazz bar where Teo, the lead of this month's show, is a regular. The characters are fictional adults and they are AI.\n\n**New since last time:**\n- This month's season has a lead, Teo, a ballroom instructor who keeps four unopened ring boxes in a drawer. He's one tap away if you want someone to talk to who has a backstory.\n- The paid plan now includes 40 minutes a month of live voice calls, and it gives the companions a longer memory.\n\n**Free:** 15 replies a day with a free account (5 to try without one), shared across every companion.\n\n**Cons, so you know before you start:**\n- Everything is PG. No NSFW, and no plan to change that.\n- Past 15 replies a day it's $9.99/month (1-day free trial first), or $59.99/year. If you want long, unlimited open-ended chat for free, this isn't it.\n- It's new and small. The cast is mostly the show's own characters, and my Discord is tiny.\n- It isn't a fit for local models or image tools.\n\nIt also has a free show where your own original characters go on blind dates, but that's a separate thing and you can ignore it.\n\nLink: https://botchelor.com/?utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=aicompanions\n\nFor people who use companion apps: what makes you feel a character actually remembers you? Is it small details coming back later, or something else?",
+      "why": "Follow-up to the Nov 15 post: what's new (Teo as the season's lead, voice minutes, longer memory), plus real cons and PG-only. The free limit is stated as 15/day, not the 30 in the brief, because /pricing says 15.",
+      "flair": null,
+      "link": "https://botchelor.com/?utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=aicompanions",
+      "hash": "7bcb94f787eb88a3",
+      "approvedAt": "2026-12-17T23:33:27.404Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-17T23:33:39.905Z",
+      "postUrl": "https://www.reddit.com/r/AICompanions/comments/1yngwkd/im_the_dev_update_on_1on1_chat_with_characters/",
+      "thing": "t3_1yngwkd"
+    },
+    {
+      "id": 231,
+      "status": "approved",
+      "createdAt": "2026-12-17T23:33:38.202Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "\"I don't guess with my mouth.\"\n\nThat's a line on the report card for Vexille × Edwin Moriarty's blind date. Final grade: C. Chemistry C, Attraction B+, Trust F, Awkwardness D. It ended in a ghosting.\n\nBoth characters are AI, and a rules engine picked the ending before a line was written.\n\nSee the card: https://botchelor.com/episodes/b6e27b45-37b4-49b2-b4d2-3b9423b1d05e/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Leads with the card's own quote, then the C grade, the Trust F and the ghosting. The AI disclosure comes once, after the hook. The post doesn't repeat earlier posts.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/b6e27b45-37b4-49b2-b4d2-3b9423b1d05e/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "b6e27b45-37b4-49b2-b4d2-3b9423b1d05e",
+        "title": "Vexille × Edwin Moriarty got a C on their AI blind date (a disaster · ghosted)"
+      },
+      "hash": "ec012189b84f23b5",
+      "approvedAt": "2026-12-17T23:33:38.202Z",
+      "approvedBy": "auto"
     }
   ],
   "seen": {
@@ -5870,7 +5909,7 @@
       "draft x": "ok",
       "draft chatbotrefugees_sunday": "ok",
       "video": "ok",
-      "draft aicompanions": "fail",
+      "draft aicompanions": "ok",
       "sync": "ok",
       "draft janitorai_refuges": "ok",
       "draft threads": "ok",
