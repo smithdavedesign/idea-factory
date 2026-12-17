@@ -1214,6 +1214,20 @@
       "postUrl": "https://www.reddit.com/r/modelcontextprotocol/comments/1yk4u3h/remote_mcp_server_toolslist_shows_16_of_116_tools/",
       "postedAt": "2026-12-13T20:46:32.973Z",
       "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #218 on his phone; link tagged utm_content=modelcontextprotocol."
+    },
+    {
+      "channel": "Bluesky",
+      "url": null,
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n4vl5rijrz2d",
+      "postedAt": "2026-12-17T22:54:52.268Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #226 on his phone; link tagged utm_content=bluesky."
+    },
+    {
+      "channel": "X",
+      "url": null,
+      "postUrl": "https://x.com/botchelorLLC/status/2133698130399117432",
+      "postedAt": "2026-12-17T22:57:43.144Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #227 on his phone; link tagged utm_content=x."
     }
   ]
 }

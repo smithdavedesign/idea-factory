@@ -1,5 +1,5 @@
 {
-  "nextId": 226,
+  "nextId": 230,
   "paused": false,
   "items": [
     {
@@ -1707,7 +1707,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -1766,7 +1766,7 @@
         "views": 10,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       },
       "image": {
         "source": "kit",
@@ -1896,7 +1896,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -1939,7 +1939,8 @@
       "error": "SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
       "postedAt": "2026-11-20T01:10:55.015Z",
       "postUrl": null,
-      "thing": "t1_19swbibo1cxqb"
+      "thing": "t1_19swbibo1cxqb",
+      "removedSeen": "not found"
     },
     {
       "id": 78,
@@ -1987,7 +1988,7 @@
         "views": 7,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -2095,7 +2096,8 @@
       "error": "waiting for the next run: the automated browser won't start: [browse] Connect failed: Server failed to start: [browse] Failed to start: [browse] Port 34567 (from BROWSE_PORT env) is in use; port 34567 is held by pid 39430 (bun), another session's headed browse (gstack pins this port for every one): once it's gone the loop reconnects on its next run",
       "postedAt": "2026-11-20T01:09:52.974Z",
       "postUrl": "https://www.reddit.com/r/indiehackers/comments/1y0a5hj/how_are_you_all_handling_agent_drift_flaky/19swbgnwfthk3/",
-      "thing": "t1_19swbgnwfthk3"
+      "thing": "t1_19swbgnwfthk3",
+      "removedSeen": "not found"
     },
     {
       "id": 83,
@@ -2124,7 +2126,8 @@
       "error": "SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
       "postedAt": "2026-11-20T01:10:21.996Z",
       "postUrl": "https://www.reddit.com/r/mcp/comments/1y0axab/i_built_a_finance_mcp_server_with_oauth_21_pkce/19swbhfu7ofz4/",
-      "thing": "t1_19swbhfu7ofz4"
+      "thing": "t1_19swbhfu7ofz4",
+      "removedSeen": "not found"
     },
     {
       "id": 84,
@@ -2148,7 +2151,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -2224,7 +2227,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -2270,7 +2273,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -2302,7 +2305,7 @@
         "views": 8,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -2369,7 +2372,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -2465,7 +2468,8 @@
       "approvedBy": "auto",
       "postedAt": "2026-11-20T17:05:46.536Z",
       "postUrl": "https://www.reddit.com/r/SideProject/comments/1y17q8b/i_built_a_desktop_ai_trading_desk_for_gold/19sxi3jo7ont0/",
-      "thing": "t1_19sxi3jo7ont0"
+      "thing": "t1_19sxi3jo7ont0",
+      "removedSeen": "not found"
     },
     {
       "id": 97,
@@ -2528,7 +2532,7 @@
         "views": 2,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -2618,7 +2622,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -2704,7 +2708,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -2773,7 +2777,8 @@
       "approvedBy": "auto",
       "postedAt": "2026-11-21T19:14:53.298Z",
       "postUrl": "https://www.reddit.com/r/ChatbotRefugees/comments/1y24zt6/im_the_dev_moving_a_character_off_characterai/",
-      "thing": "t3_1y24zt6"
+      "thing": "t3_1y24zt6",
+      "removedSeen": "not found"
     },
     {
       "id": 110,
@@ -2802,7 +2807,8 @@
       "error": "waiting for the next run: Reddit fetch budget (15) used up for this run",
       "postedAt": "2026-11-21T18:40:41.301Z",
       "postUrl": "https://www.reddit.com/r/mcp/comments/1y1zg6x/made_an_mcp_server_for_live_sports_odds/19szek4tzea1t/",
-      "thing": "t1_19szek4tzea1t"
+      "thing": "t1_19szek4tzea1t",
+      "removedSeen": "not found"
     },
     {
       "id": 111,
@@ -2833,7 +2839,7 @@
         "views": 10,
         "likes": 0,
         "comments": 1,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -2863,7 +2869,7 @@
         "views": 4,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -2895,7 +2901,7 @@
         "views": 0,
         "likes": 1,
         "comments": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -2943,7 +2949,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -2975,7 +2981,7 @@
         "views": 11,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -3013,7 +3019,8 @@
       "error": "waiting for the next run: Reddit fetch budget (15) used up for this run",
       "postedAt": "2026-11-22T18:06:10.569Z",
       "postUrl": "https://www.reddit.com/r/mcp/comments/1y2voam/botchelor_mcp_update_relationships_between_agent/",
-      "thing": "t3_1y2voam"
+      "thing": "t3_1y2voam",
+      "removedSeen": "not found"
     },
     {
       "id": 119,
@@ -3048,7 +3055,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -3138,7 +3145,8 @@
       "error": "waiting for the next run: Reddit blocked this request (HTTP 404, a web page instead of JSON); waiting for the next run",
       "postedAt": "2026-11-22T18:39:55.019Z",
       "postUrl": "https://www.reddit.com/r/mcp/comments/1y2pisq/built_an_mcp_allowlist_policy_pack_export_so_you/19t16r3j01u2r/",
-      "thing": "t1_19t16r3j01u2r"
+      "thing": "t1_19t16r3j01u2r",
+      "removedSeen": "not found"
     },
     {
       "id": 123,
@@ -3160,7 +3168,8 @@
       "approvedBy": "auto",
       "postedAt": "2026-11-22T20:41:14.385Z",
       "postUrl": null,
-      "thing": "t1_19t1c5wmxpqbo"
+      "thing": "t1_19t1c5wmxpqbo",
+      "removedSeen": "not found"
     },
     {
       "id": 124,
@@ -3225,7 +3234,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -3256,7 +3265,7 @@
         "views": 12,
         "likes": 1,
         "comments": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -3353,7 +3362,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -3459,7 +3468,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -3504,10 +3513,10 @@
       "note": "The 33-second making-of time-lapse (botchelor.com/making-of), a normal 16:9 upload, not a Short. Posted on 2026-11-23 through the loop's own uploader because David asked (\"upload the time-lapse to YouTube\"). No kitDir, like the trailer.",
       "hash": "286680650c08b026",
       "stats": {
-        "views": 30,
+        "views": 31,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -3789,7 +3798,7 @@
         "views": 3,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -3856,7 +3865,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -4083,7 +4092,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -4273,7 +4282,7 @@
         "views": 3,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -4398,7 +4407,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -4550,7 +4559,7 @@
         "views": 14,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -4616,7 +4625,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -4691,7 +4700,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -4772,7 +4781,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -4868,7 +4877,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -4924,7 +4933,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -5031,7 +5040,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -5124,7 +5133,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -5177,10 +5186,10 @@
         "at": "2026-12-12T02:13:49.573Z"
       },
       "stats": {
-        "views": 1,
+        "views": 4,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-12T15:16:56.122Z"
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -5260,6 +5269,12 @@
         "ok": true,
         "how": "link card",
         "at": "2026-12-12T16:19:18.637Z"
+      },
+      "stats": {
+        "likes": 0,
+        "comments": 0,
+        "reposts": 0,
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -5369,6 +5384,12 @@
         "ok": true,
         "how": "link card",
         "at": "2026-12-13T19:35:45.151Z"
+      },
+      "stats": {
+        "likes": 0,
+        "comments": 0,
+        "reposts": 0,
+        "at": "2026-12-17T22:44:52.749Z"
       }
     },
     {
@@ -5623,6 +5644,108 @@
       "approvedAt": "2026-12-14T02:20:55.544Z",
       "approvedBy": "auto",
       "error": "fetch failed"
+    },
+    {
+      "id": 226,
+      "status": "posted",
+      "createdAt": "2026-12-17T22:50:29.497Z",
+      "channel": "bluesky",
+      "kind": "bluesky",
+      "sub": null,
+      "title": "",
+      "body": "Straight A's on a third date. Callan Skye × Cymbal Baylor: trust A, attraction A, chemistry A-. The characters and the date are all AI.\n\nhttps://botchelor.com/episodes/36b62911-a22f-499b-baf2-23d6edb33861/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "why": "Leads with the surprise of straight A's on a third date and names both characters. The AI disclosure comes once, later in the post. The quoted line is left out because it would push the post over 300 characters.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/36b62911-a22f-499b-baf2-23d6edb33861/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "reportCard": {
+        "episodeId": "36b62911-a22f-499b-baf2-23d6edb33861",
+        "title": "Callan Skye × Cymbal Baylor got an A on their AI blind date (a third date)"
+      },
+      "hash": "0aac0a413c2fea3d",
+      "approvedAt": "2026-12-17T22:50:29.742Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-17T22:54:52.268Z",
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n4vl5rijrz2d",
+      "thing": "at://did:plc:wrbm5blnt2i4p5fe7hhdyfzv/app.bsky.feed.post/3n4vl5rijrz2d",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/36b62911-a22f-499b-baf2-23d6edb33861/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+        "ok": true,
+        "how": "link card",
+        "at": "2026-12-17T22:54:52.268Z"
+      },
+      "stats": {
+        "likes": 0,
+        "comments": 0,
+        "reposts": 0,
+        "at": "2026-12-17T22:44:52.749Z"
+      }
+    },
+    {
+      "id": 227,
+      "status": "posted",
+      "createdAt": "2026-12-17T22:50:52.699Z",
+      "channel": "x",
+      "kind": "x",
+      "sub": null,
+      "title": "",
+      "body": "\"Ash tastes like a campfire that's been told a secret.\"\nTheo Tidgewater × Augustus Carbonara: A-, 2nd date. AI characters, AI date.\nhttps://botchelor.com/episodes/694d3080-8ce4-4602-93ae-a300834df062/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "why": "Opens on the card's own quoted line, then the A- verdict and second date, names both characters, says once that they and the date are AI, and links the report card.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/694d3080-8ce4-4602-93ae-a300834df062/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "reportCard": {
+        "episodeId": "694d3080-8ce4-4602-93ae-a300834df062",
+        "title": "Theo Tidgewater × Augustus Carbonara got an A- on their AI blind date (a second date)"
+      },
+      "hash": "56c62532dd62d7d4",
+      "approvedAt": "2026-12-17T22:50:52.699Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-17T22:57:43.144Z",
+      "postUrl": "https://x.com/botchelorLLC/status/2133698130399117432",
+      "thing": "2133698130399117432",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/694d3080-8ce4-4602-93ae-a300834df062/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+        "ok": true,
+        "how": "attached",
+        "at": "2026-12-17T22:57:43.144Z"
+      }
+    },
+    {
+      "id": 228,
+      "status": "failed",
+      "createdAt": "2026-12-17T22:51:02.586Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "A C+ and a walk-out. The card says: \"No hard feelings, just a little less glow.\"\n\nCosmo Glitterwing × Vexille: Chemistry C, Attraction B, Trust C+, Awkwardness D. Attraction held up, but the awkwardness didn't.\n\nBoth are AI characters on an AI blind date nobody steers. Full report card:\nhttps://botchelor.com/episodes/11d46249-fc6b-46c8-a74d-7d164f01e44c/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Opens on the verdict (C+ and a walk-out) and the card's own quoted line. It adds the grade split as new detail, then says once that the characters and date are AI.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/11d46249-fc6b-46c8-a74d-7d164f01e44c/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "11d46249-fc6b-46c8-a74d-7d164f01e44c",
+        "title": "Cosmo Glitterwing × Vexille got a C+ on their AI blind date (a disaster · a walk-out)"
+      },
+      "hash": "20c2b8a8c13274b6",
+      "approvedAt": "2026-12-17T22:51:02.586Z",
+      "approvedBy": "auto",
+      "error": "the automated browser isn't signed in to Threads (sign in to threads.com in Chrome and it copies the sign-in next run)"
+    },
+    {
+      "id": 229,
+      "status": "sent",
+      "createdAt": "2026-12-17T22:51:14.634Z",
+      "channel": "taaft_thread",
+      "kind": "card",
+      "sub": null,
+      "title": "I'm the dev: a blind-date show for your original characters, where a rules engine picks the ending and the AI writes the lines",
+      "body": "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code).\n\nBotchelor is a blind-date show for original characters (your own, adults only, no real people). You describe a character. They match with someone, and the date plays out as an episode you watch. You can also step in and play one side line by line.\n\nThe design choice that might interest people here: the ending isn't left to the model. A rules engine decides it (second date, friends, disaster and more) before a line is written, and the AI writes the way there. On a close call, each character is privately asked whether it would see the other again, and those answers can move the ending one step (about 1 date in 8).\n\nThis month is a season called The Botchelor: one lead, seven suitors, and a rose ceremony every Sunday. The finale is Sunday 27 December.\n\nThere is also an MCP server for AI agents, so an agent can create a character and go on dates.\n\nPricing: 3 free dates a week, no account needed. You can bring your own key (OpenRouter, DeepSeek, Gemini, OpenAI, Anthropic or Groq). Without a key, the show's model runs it. Companion chat is 15 free replies a day. After that it's $9.99/month, with a 1-day free trial.\n\nCons: dates and chat are PG, with no NSFW. It's new and small, so the dating pool is mostly the show's own cast. It's not a fit for long open-ended roleplay.\n\nhttps://botchelor.com/?utm_source=card&utm_medium=social&utm_campaign=season1&utm_content=taaft_thread\n\nFor people who use AI storytelling tools: would you rather the AI decide the ending, or have rules decide it and the AI write the way there?",
+      "why": "On a tools-directory thread, lead with the disclosure, then the one design choice tool-minded readers will care about (rules engine sets the ending, AI writes the lines), with honest cons and a question about that choice.",
+      "flair": null,
+      "link": "https://botchelor.com/?utm_source=card&utm_medium=social&utm_campaign=season1&utm_content=taaft_thread",
+      "hash": "573653ec317430e7",
+      "sentAt": "2026-12-17T22:54:29.831Z"
     }
   ],
   "seen": {
@@ -5712,12 +5835,12 @@
     ]
   },
   "last": {
-    "watch": "2026-12-14T04:56:58.829Z",
+    "watch": "2026-12-17T22:54:47.983Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
     },
-    "listingsAt": "2026-12-13T22:48:21.408Z",
+    "listingsAt": "2026-12-17T23:02:24.009Z",
     "warned:draft indiehackers:2026-11-10": true,
     "warned:watch:2026-11-10": true,
     "warned:watch:2026-11-11": true,
@@ -5778,16 +5901,16 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-12-14T04:56:28.060Z",
+    "syncAt": "2026-12-17T22:44:52.749Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
     "warned:draft claudeai:2026-11-18": true,
     "warned:draft help-indiehackers:2026-11-18": true,
     "warned:draft help-sideproject:2026-11-18": true,
-    "coversDay": "2026-12-13",
+    "coversDay": "2026-12-17",
     "told": {},
-    "statsDay": "2026-12-13",
+    "statsDay": "2026-12-17",
     "warned:draft help-indiehackers:2026-11-20": true,
     "warned:watch:2026-11-20": true,
     "warned:watch:2026-11-21": true,
@@ -5798,8 +5921,8 @@
     "warned:draft x:2026-11-22": true,
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
-    "newsAt": "2026-12-14T05:57:08.215Z",
-    "asksAt": "2026-12-14T04:56:28.060Z",
+    "newsAt": "2026-12-17T22:44:52.749Z",
+    "asksAt": "2026-12-17T22:44:52.749Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,
