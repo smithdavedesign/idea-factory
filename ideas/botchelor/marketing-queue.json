@@ -4954,7 +4954,7 @@
     },
     {
       "id": 197,
-      "status": "sent",
+      "status": "expired",
       "createdAt": "2026-12-11T16:00:34.533Z",
       "channel": "chatbotrefugees_sunday",
       "kind": "reddit",
@@ -5066,7 +5066,7 @@
     },
     {
       "id": 201,
-      "status": "sent",
+      "status": "expired",
       "createdAt": "2026-12-12T02:10:10.081Z",
       "channel": "video",
       "kind": "video",
@@ -5511,7 +5511,7 @@
     },
     {
       "id": 219,
-      "status": "sent",
+      "status": "expired",
       "createdAt": "2026-12-13T21:17:12.281Z",
       "channel": "taaft_thread",
       "kind": "card",
@@ -5526,7 +5526,7 @@
     },
     {
       "id": 220,
-      "status": "sent",
+      "status": "expired",
       "createdAt": "2026-12-14T02:19:50.359Z",
       "channel": "video",
       "kind": "video",
@@ -5747,7 +5747,7 @@
       "draft x": "ok",
       "draft chatbotrefugees_sunday": "ok",
       "video": "ok",
-      "draft aicompanions": "ok",
+      "draft aicompanions": "fail",
       "sync": "ok",
       "draft janitorai_refuges": "ok",
       "draft threads": "ok",
@@ -5818,7 +5818,8 @@
     "warned:draft bluesky:2026-12-13": true,
     "warned:draft x:2026-12-13": true,
     "warned:draft threads:2026-12-13": true,
-    "warned:draft discord:2026-12-13": true
+    "warned:draft discord:2026-12-13": true,
+    "warned:draft aicompanions:2026-12-17": true
   },
   "newsHold": {
     "name": "Character.AI",
