@@ -5768,7 +5768,7 @@
     },
     {
       "id": 231,
-      "status": "approved",
+      "status": "failed",
       "createdAt": "2026-12-17T23:33:38.202Z",
       "channel": "threads",
       "kind": "threads",
@@ -5784,7 +5784,8 @@
       },
       "hash": "ec012189b84f23b5",
       "approvedAt": "2026-12-17T23:33:38.202Z",
-      "approvedBy": "auto"
+      "approvedBy": "auto",
+      "error": "the automated browser isn't signed in to Threads (sign in to threads.com in Chrome and it copies the sign-in next run)"
     }
   ],
   "seen": {
