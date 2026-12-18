@@ -1270,6 +1270,13 @@
       "postUrl": "https://www.threads.com/@botchelor/post/DhEpqOZhpWe",
       "postedAt": "2026-12-18T02:12:11.479Z",
       "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #237 on his phone; link tagged utm_content=threads_video."
+    },
+    {
+      "channel": "Bluesky",
+      "url": null,
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n4xt32qxri2b",
+      "postedAt": "2026-12-18T20:21:50.863Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #241 on his phone; link tagged utm_content=bluesky."
     }
   ]
 }

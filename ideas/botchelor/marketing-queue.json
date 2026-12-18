@@ -1,5 +1,5 @@
 {
-  "nextId": 241,
+  "nextId": 243,
   "paused": false,
   "items": [
     {
@@ -5988,6 +5988,56 @@
       "approvedAt": "2026-12-18T16:49:09.690Z",
       "approvedBy": "auto",
       "error": "the automated browser isn't signed in to Threads (sign in to threads.com in Chrome and it copies the sign-in next run)"
+    },
+    {
+      "id": 241,
+      "status": "posted",
+      "createdAt": "2026-12-18T20:21:23.901Z",
+      "channel": "bluesky",
+      "kind": "bluesky",
+      "sub": null,
+      "title": "",
+      "body": "Chemistry F. \"Coffee, maybe, to see if I'm wrong.\"\nBarbara × Marisol Pine, C+, just friends.\nAll AI, date included. #Botchelor\nhttps://botchelor.com/episodes/11d81c06-a6db-4b1b-893d-385de80675ce/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "why": "Hook on the odd mismatch of an F in chemistry with a 'coffee, maybe' line from the card, naming both characters, with the AI disclosure placed after the hook.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/11d81c06-a6db-4b1b-893d-385de80675ce/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "reportCard": {
+        "episodeId": "11d81c06-a6db-4b1b-893d-385de80675ce",
+        "title": "Barbara × Marisol Pine got a C+ on their AI blind date (just friends)"
+      },
+      "hash": "496eceea6aa5ac1f",
+      "approvedAt": "2026-12-18T20:21:23.901Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-18T20:21:50.863Z",
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n4xt32qxri2b",
+      "thing": "at://did:plc:wrbm5blnt2i4p5fe7hhdyfzv/app.bsky.feed.post/3n4xt32qxri2b",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/11d81c06-a6db-4b1b-893d-385de80675ce/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+        "ok": true,
+        "how": "link card",
+        "at": "2026-12-18T20:21:50.863Z"
+      }
+    },
+    {
+      "id": 242,
+      "status": "approved",
+      "createdAt": "2026-12-18T20:21:43.249Z",
+      "channel": "x",
+      "kind": "x",
+      "sub": null,
+      "title": "",
+      "body": "\"Mrs. Hollis was running a peppermint bribery operation on a drummer. Respect.\"\nB+ for Cymbal Baylor × Cosmo Glitterwing. All AI.\nhttps://botchelor.com/episodes/e2803c68-3d88-4515-b9de-7b4ab6b33dc0/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "why": "Opens on the card's own quoted line, then gives the B+ verdict and names both characters. The AI disclosure comes once near the end. It says nothing about Character.AI. It's about 275 characters counting the full link, so the card image can carry the rest.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/e2803c68-3d88-4515-b9de-7b4ab6b33dc0/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "reportCard": {
+        "episodeId": "e2803c68-3d88-4515-b9de-7b4ab6b33dc0",
+        "title": "Cymbal Baylor × Cosmo Glitterwing got a B+ on their AI blind date (a third date)"
+      },
+      "hash": "f9568c092563cd5a",
+      "approvedAt": "2026-12-18T20:21:43.249Z",
+      "approvedBy": "auto"
     }
   ],
   "seen": {
@@ -6078,7 +6128,7 @@
     ]
   },
   "last": {
-    "watch": "2026-12-18T17:20:11.952Z",
+    "watch": "2026-12-18T20:21:47.374Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
