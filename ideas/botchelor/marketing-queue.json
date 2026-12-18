@@ -6021,7 +6021,7 @@
     },
     {
       "id": 242,
-      "status": "approved",
+      "status": "posted",
       "createdAt": "2026-12-18T20:21:43.249Z",
       "channel": "x",
       "kind": "x",
@@ -6037,7 +6037,17 @@
       },
       "hash": "f9568c092563cd5a",
       "approvedAt": "2026-12-18T20:21:43.249Z",
-      "approvedBy": "auto"
+      "approvedBy": "auto",
+      "postedAt": "2026-12-18T20:23:33.079Z",
+      "postUrl": "https://x.com/botchelorLLC/status/2134021731438456918",
+      "thing": "2134021731438456918",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/e2803c68-3d88-4515-b9de-7b4ab6b33dc0/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+        "ok": true,
+        "how": "attached",
+        "at": "2026-12-18T20:23:33.079Z"
+      }
     }
   ],
   "seen": {
@@ -6194,7 +6204,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-12-18T17:20:07.402Z",
+    "syncAt": "2026-12-18T20:21:06.929Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,

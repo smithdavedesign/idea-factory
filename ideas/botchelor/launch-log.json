@@ -1277,6 +1277,13 @@
       "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n4xt32qxri2b",
       "postedAt": "2026-12-18T20:21:50.863Z",
       "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #241 on his phone; link tagged utm_content=bluesky."
+    },
+    {
+      "channel": "X",
+      "url": null,
+      "postUrl": "https://x.com/botchelorLLC/status/2134021731438456918",
+      "postedAt": "2026-12-18T20:23:33.079Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #242 on his phone; link tagged utm_content=x."
     }
   ]
 }
