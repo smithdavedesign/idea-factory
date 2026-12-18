@@ -1,5 +1,5 @@
 {
-  "nextId": 232,
+  "nextId": 238,
   "paused": false,
   "items": [
     {
@@ -5786,6 +5786,138 @@
       "approvedAt": "2026-12-17T23:33:38.202Z",
       "approvedBy": "auto",
       "error": "the automated browser isn't signed in to Threads (sign in to threads.com in Chrome and it copies the sign-in next run)"
+    },
+    {
+      "id": 232,
+      "status": "sent",
+      "createdAt": "2026-12-18T02:06:41.493Z",
+      "channel": "video",
+      "kind": "video",
+      "title": "",
+      "body": "Botchelor Day 7: how did Marisol and Teo's date end? Eighth date, just friends, or disaster?\nLast episode's answer: Kaz and Teo → a fifth date 💘\n\"The quiet is the part I never put in print. Your turn.\" 😳\n\nCall it in the comments: the answer is in tomorrow's episode.\nNot everything made the cut 👀\nWho should Teo keep Sunday? Vote: botchelor.com/watch?s=tiktok\nText Teo yourself, right now: botchelor.com/text/teo?s=tiktok\nCan't wait? The whole date: botchelor.com/episodes/b34e9e6c-0a7c-4ef4-84e8-6283242a8afb?s=tiktok\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #aidrama",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-18-marisol-pine-teo-brandt/post.mp4",
+      "episode": "b34e9e6c-0a7c-4ef4-84e8-6283242a8afb",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-18-marisol-pine-teo-brandt",
+      "hash": "763628610824a738",
+      "sentAt": "2026-12-18T02:07:25.586Z"
+    },
+    {
+      "id": 233,
+      "status": "posted",
+      "createdAt": "2026-12-18T02:07:25.593Z",
+      "channel": "tiktok_inbox",
+      "kind": "tiktok-inbox",
+      "title": "",
+      "body": "Botchelor Day 7: how did Marisol and Teo's date end? Eighth date, just friends, or disaster?\nLast episode's answer: Kaz and Teo → a fifth date 💘\n\"The quiet is the part I never put in print. Your turn.\" 😳\n\nCall it in the comments: the answer is in tomorrow's episode.\nNot everything made the cut 👀\nVote, text the cast, or watch the whole date: botchelor.com\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #aidrama",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-18-marisol-pine-teo-brandt/post.mp4",
+      "episode": "b34e9e6c-0a7c-4ef4-84e8-6283242a8afb",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-18-marisol-pine-teo-brandt",
+      "hash": "ce4a9a7b548f9620",
+      "approvedAt": "2026-12-18T02:07:25.594Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-18T02:07:49.924Z",
+      "postUrl": null,
+      "thing": "v_inbox_file~v2.7720459293052487710"
+    },
+    {
+      "id": 234,
+      "status": "posted",
+      "createdAt": "2026-12-18T02:07:25.597Z",
+      "channel": "bluesky_video",
+      "kind": "bluesky",
+      "title": "",
+      "body": "Botchelor Day 7: how did Marisol and Teo's date end? Eighth date, just friends, or disaster?\n\nhttps://botchelor.com/watch?s=bluesky\nAI characters, AI-written date.",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-18-marisol-pine-teo-brandt/post.mp4",
+      "episode": "b34e9e6c-0a7c-4ef4-84e8-6283242a8afb",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-18-marisol-pine-teo-brandt",
+      "hash": "452d47973cdaa308",
+      "approvedAt": "2026-12-18T02:07:25.597Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-18T02:09:42.987Z",
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n4vw26h3gg2u",
+      "thing": "at://did:plc:wrbm5blnt2i4p5fe7hhdyfzv/app.bsky.feed.post/3n4vw26h3gg2u",
+      "image": {
+        "source": "kit",
+        "kit": "2026-12-18-marisol-pine-teo-brandt",
+        "ok": true,
+        "how": "native video",
+        "at": "2026-12-18T02:09:42.987Z"
+      }
+    },
+    {
+      "id": 235,
+      "status": "posted",
+      "createdAt": "2026-12-18T02:07:25.600Z",
+      "channel": "x_video",
+      "kind": "x",
+      "title": "",
+      "body": "Botchelor Day 7: how did Marisol and Teo's date end? Eighth date, just friends, or disaster?\n\nAI characters, AI-written date. The whole date: link in bio.",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-18-marisol-pine-teo-brandt/post.mp4",
+      "episode": "b34e9e6c-0a7c-4ef4-84e8-6283242a8afb",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-18-marisol-pine-teo-brandt",
+      "hash": "9ed1d0bf4cc5400e",
+      "approvedAt": "2026-12-18T02:07:25.600Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-18T02:10:23.517Z",
+      "postUrl": "https://x.com/botchelorLLC/status/2133746667841282384",
+      "thing": "2133746667841282384",
+      "image": {
+        "source": "kit",
+        "kit": "2026-12-18-marisol-pine-teo-brandt",
+        "ok": true,
+        "how": "native video",
+        "at": "2026-12-18T02:10:23.517Z"
+      }
+    },
+    {
+      "id": 236,
+      "status": "posted",
+      "createdAt": "2026-12-18T02:07:25.603Z",
+      "channel": "youtube_shorts",
+      "kind": "youtube",
+      "title": "Botchelor Day 7: how did Marisol and Teo's date end? Eighth date, just friends, or disaster? #Shorts",
+      "body": "Botchelor Day 7: how did Marisol and Teo's date end? Eighth date, just friends, or disaster?\nLast episode's answer: Kaz and Teo → a fifth date 💘\n\"The quiet is the part I never put in print. Your turn.\" 😳\n\nCall it in the comments: the answer is in tomorrow's episode.\nNot everything made the cut 👀\nWho should Teo keep Sunday? Vote: botchelor.com/watch?s=youtube\nText Teo yourself, right now: botchelor.com/text/teo?s=youtube\nCan't wait? The whole date: botchelor.com/episodes/b34e9e6c-0a7c-4ef4-84e8-6283242a8afb?s=youtube\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #aidrama",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-18-marisol-pine-teo-brandt/post.mp4",
+      "episode": "b34e9e6c-0a7c-4ef4-84e8-6283242a8afb",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-18-marisol-pine-teo-brandt",
+      "hash": "ee578db972715807",
+      "approvedAt": "2026-12-18T02:07:25.603Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-18T02:11:01.180Z",
+      "postUrl": "https://www.youtube.com/shorts/UTfvbane0IE",
+      "thing": "UTfvbane0IE",
+      "image": {
+        "source": "kit",
+        "kit": "2026-12-18-marisol-pine-teo-brandt",
+        "ok": true,
+        "how": "thumbnail",
+        "at": "2026-12-18T02:11:01.180Z"
+      }
+    },
+    {
+      "id": 237,
+      "status": "posted",
+      "createdAt": "2026-12-18T02:07:25.605Z",
+      "channel": "threads_video",
+      "kind": "threads",
+      "title": "",
+      "body": "Botchelor Day 7: how did Marisol and Teo's date end? Eighth date, just friends, or disaster?\n\nhttps://botchelor.com/watch?s=threads\nAI characters, AI-written date.",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-18-marisol-pine-teo-brandt/post.mp4",
+      "episode": "b34e9e6c-0a7c-4ef4-84e8-6283242a8afb",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-18-marisol-pine-teo-brandt",
+      "hash": "da2bf64a34a50bdf",
+      "approvedAt": "2026-12-18T02:07:25.605Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-18T02:12:11.479Z",
+      "postUrl": "https://www.threads.com/@botchelor/post/DhEpqOZhpWe",
+      "thing": "18396462784226322",
+      "image": {
+        "source": "kit",
+        "kit": "2026-12-18-marisol-pine-teo-brandt",
+        "ok": true,
+        "how": "native video",
+        "at": "2026-12-18T02:12:11.479Z"
+      }
     }
   ],
   "seen": {
@@ -5875,7 +6007,7 @@
     ]
   },
   "last": {
-    "watch": "2026-12-17T22:54:47.983Z",
+    "watch": "2026-12-18T02:07:29.612Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
@@ -5941,7 +6073,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-12-17T22:44:52.749Z",
+    "syncAt": "2026-12-18T02:06:08.143Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
@@ -5962,7 +6094,7 @@
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
     "newsAt": "2026-12-17T22:44:52.749Z",
-    "asksAt": "2026-12-17T22:44:52.749Z",
+    "asksAt": "2026-12-18T02:06:08.143Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,
