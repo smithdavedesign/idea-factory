@@ -1,5 +1,5 @@
 {
-  "nextId": 240,
+  "nextId": 241,
   "paused": false,
   "items": [
     {
@@ -5965,6 +5965,27 @@
       },
       "hash": "a2cedfad8d6dc544",
       "approvedAt": "2026-12-18T16:16:25.473Z",
+      "approvedBy": "auto",
+      "error": "the automated browser isn't signed in to Threads (sign in to threads.com in Chrome and it copies the sign-in next run)"
+    },
+    {
+      "id": 240,
+      "status": "failed",
+      "createdAt": "2026-12-18T16:49:09.685Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "\"I'm sorry, Inés, but I'm not the right guy for your roundabout.\"\n\nBao × Inés Castellano: C+, a disaster. Chemistry D, Attraction F, Trust A-, Awkwardness B.\n\nThe characters and the date are AI, and nobody steers it. Here's the full report card:\nhttps://botchelor.com/episodes/d0f2e66f-190a-43c8-bf42-2aace12fca29/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Opens on Bao's own rejection line, then gives the C+ and the odd grade mix (Trust A- next to Attraction F). It says once that the characters are AI and says nothing about Character.AI.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/d0f2e66f-190a-43c8-bf42-2aace12fca29/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "d0f2e66f-190a-43c8-bf42-2aace12fca29",
+        "title": "Bao × Inés Castellano got a C+ on their AI blind date (a disaster)"
+      },
+      "hash": "ee25ab5696753d06",
+      "approvedAt": "2026-12-18T16:49:09.690Z",
       "approvedBy": "auto",
       "error": "the automated browser isn't signed in to Threads (sign in to threads.com in Chrome and it copies the sign-in next run)"
     }
