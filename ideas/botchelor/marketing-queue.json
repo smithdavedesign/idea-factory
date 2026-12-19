@@ -6083,7 +6083,7 @@
     },
     {
       "id": 245,
-      "status": "approved",
+      "status": "posted",
       "createdAt": "2026-12-19T02:26:32.535Z",
       "channel": "bluesky_video",
       "kind": "bluesky",
@@ -6094,11 +6094,21 @@
       "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-19-teo-brandt-kaz-lindqvist",
       "hash": "1c6a5b86c236b1f1",
       "approvedAt": "2026-12-19T02:26:32.535Z",
-      "approvedBy": "auto"
+      "approvedBy": "auto",
+      "postedAt": "2026-12-19T02:28:56.679Z",
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n4yhli7a2426",
+      "thing": "at://did:plc:wrbm5blnt2i4p5fe7hhdyfzv/app.bsky.feed.post/3n4yhli7a2426",
+      "image": {
+        "source": "kit",
+        "kit": "2026-12-19-teo-brandt-kaz-lindqvist",
+        "ok": true,
+        "how": "native video",
+        "at": "2026-12-19T02:28:56.679Z"
+      }
     },
     {
       "id": 246,
-      "status": "approved",
+      "status": "posted",
       "createdAt": "2026-12-19T02:26:32.537Z",
       "channel": "x_video",
       "kind": "x",
@@ -6109,11 +6119,21 @@
       "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-19-teo-brandt-kaz-lindqvist",
       "hash": "4f25d0116474eedd",
       "approvedAt": "2026-12-19T02:26:32.537Z",
-      "approvedBy": "auto"
+      "approvedBy": "auto",
+      "postedAt": "2026-12-19T02:29:48.595Z",
+      "postUrl": "https://x.com/botchelorLLC/status/2134113942335316382",
+      "thing": "2134113942335316382",
+      "image": {
+        "source": "kit",
+        "kit": "2026-12-19-teo-brandt-kaz-lindqvist",
+        "ok": true,
+        "how": "native video",
+        "at": "2026-12-19T02:29:48.595Z"
+      }
     },
     {
       "id": 247,
-      "status": "approved",
+      "status": "posted",
       "createdAt": "2026-12-19T02:26:32.539Z",
       "channel": "youtube_shorts",
       "kind": "youtube",
@@ -6124,11 +6144,21 @@
       "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-19-teo-brandt-kaz-lindqvist",
       "hash": "fc3ffdd5fafa8663",
       "approvedAt": "2026-12-19T02:26:32.539Z",
-      "approvedBy": "auto"
+      "approvedBy": "auto",
+      "postedAt": "2026-12-19T02:30:45.502Z",
+      "postUrl": "https://www.youtube.com/shorts/WUufiHcVL10",
+      "thing": "WUufiHcVL10",
+      "image": {
+        "source": "kit",
+        "kit": "2026-12-19-teo-brandt-kaz-lindqvist",
+        "ok": true,
+        "how": "thumbnail",
+        "at": "2026-12-19T02:30:45.502Z"
+      }
     },
     {
       "id": 248,
-      "status": "approved",
+      "status": "posted",
       "createdAt": "2026-12-19T02:26:32.542Z",
       "channel": "threads_video",
       "kind": "threads",
@@ -6139,7 +6169,17 @@
       "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-19-teo-brandt-kaz-lindqvist",
       "hash": "80c26c0d5b1f2064",
       "approvedAt": "2026-12-19T02:26:32.542Z",
-      "approvedBy": "auto"
+      "approvedBy": "auto",
+      "postedAt": "2026-12-19T02:32:08.842Z",
+      "postUrl": "https://www.threads.com/@botchelor/post/DhHQvRDR_sn",
+      "thing": "17955521670348816",
+      "image": {
+        "source": "kit",
+        "kit": "2026-12-19-teo-brandt-kaz-lindqvist",
+        "ok": true,
+        "how": "native video",
+        "at": "2026-12-19T02:32:08.842Z"
+      }
     }
   ],
   "seen": {
@@ -6296,7 +6336,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-12-18T23:25:15.962Z",
+    "syncAt": "2026-12-19T02:25:32.878Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
