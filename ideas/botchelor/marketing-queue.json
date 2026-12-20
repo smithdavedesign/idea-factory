@@ -6284,7 +6284,8 @@
       ]
     },
     "asks": [
-      "t3_1ya0r2i"
+      "t3_1ya0r2i",
+      "t3_1yoohc7"
     ]
   },
   "last": {
@@ -6333,7 +6334,7 @@
       "covers": "ok",
       "draft taaft_thread": "ok",
       "draft mcp": "fail",
-      "draft discord": "ok",
+      "draft discord": "fail",
       "news": "ok",
       "asks": "ok",
       "remind chatbotrefugees_sunday": "ok",
@@ -6383,7 +6384,7 @@
     "warned:asks:2026-11-30": true,
     "warned:watch:2026-12-09": true,
     "warned:news:2026-12-12": true,
-    "askWatchAt": "2026-12-12T23:24:56.620Z",
+    "askWatchAt": "2026-12-20T17:00:48.878Z",
     "warned:ask-watch:2026-12-12": true,
     "warned:sync:2026-12-12": true,
     "warned:watch:2026-12-12": true,
@@ -6401,7 +6402,9 @@
     "warned:draft mcp:2026-12-20": true,
     "warned:draft bluesky:2026-12-20": true,
     "warned:draft x:2026-12-20": true,
-    "warned:draft threads:2026-12-20": true
+    "warned:draft threads:2026-12-20": true,
+    "warned:draft discord:2026-12-20": true,
+    "warned:ask-watch:2026-12-20": true
   },
   "newsHold": {
     "name": "Character.AI",
