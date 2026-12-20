@@ -9,6 +9,7 @@ The idea half of David's system: research → gstack review → $0 demand test �
   - **$0** (`policy.json`);
   - Claude only on the **Pro subscription** through `lib/claude.js`, never API credit;
   - the pipeline merges its own PRs once tests and every check are green, and reverts what breaks (`policy.autonomy`, `lib/autonomy.js`; David's call on 2026-10-12). He reviews what was done in the morning email. Interactive sessions merge their own PRs too, once CI is green (2026-10-13, "full send");
+  - on a live product, PRs touching schema, sign-in, secrets or provisioning wait for him (`policy.autonomy.highStakesPatterns`, review by stakes, 2026-12-20); every pipeline PR is labelled `agent-written`;
   - his decision on RepoHQ's Ideas page always wins (no Notion since 2026-10-12);
   - no work or financial data (the `bin/context` wrapper enforces public + personal).
 - Tests: `npm test` (decision rules, landing-page escaping, Claude guards). Run them before committing.

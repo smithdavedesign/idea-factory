@@ -124,7 +124,17 @@
       "webhooks?/stripe",
       "(^|/)price[s]?\\.(ts|tsx|js|json)$"
     ],
-    "_ownerOnly": "Files a feature PR (the weekly plan's) may not merge itself with: payment code. Matched case-insensitively against each changed path; such a PR waits for David, as does a plan item marked payments. Go-lives and milestone builds aren't affected (a go-live adds the payment link by design)."
+    "_ownerOnly": "Files a feature PR (the weekly plan's) may not merge itself with: payment code. Matched case-insensitively against each changed path; such a PR waits for David, as does a plan item marked payments. Go-lives and milestone builds aren't affected (a go-live adds the payment link by design).",
+    "highStakesPatterns": [
+      "(^|/)(migrations?|drizzle)/",
+      "(^|/)(db-)?schema\\.(ts|js|sql|prisma)$",
+      "\\.sql$",
+      "(^|/)(auth|middleware)(/|\\.|-|_)",
+      "(^|/)\\.provision$",
+      "(^|/)\\.env",
+      "(^|/)(secrets?|credentials?)(/|\\.|-|_)"
+    ],
+    "_highStakes": "Review by stakes (David, 2026-12-20, from the AI factory upgrade spec): on a product already live (state.stage \"live\"), any pipeline PR touching these paths (database schema and migrations, sign-in and middleware, .provision, env files, secrets) waits for David, who reviews the plan (docs/plans/, written by the build) and the screenshots rather than every line. Products not yet live, and copy, pages and experiments on live ones, keep merging themselves: a rough first version that answers a product question is fine (\"slop is a tool\"). Matched case-insensitively against each changed path, like ownerOnlyPatterns."
   },
   "signalUrl": "https://idea-factory.1426davejobs.workers.dev/api/ideas/signal",
   "_signalUrl": "The public demand-signal endpoint: landing pages and every product beacon POST here. Since 2026-10-31 the idea-factory Worker (worker/ideas.mjs) on Cloudflare, writing to RepoHQ's idea_signals; RepoHQ's own /api/ideas/signal does the same but RepoHQ now runs on the Mac behind Tailscale, which the public can't reach. Changing it re-renders the live landing pages on the next tick (lib/pipeline.js pageStale); products carry it in their code.",
