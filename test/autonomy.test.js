@@ -114,3 +114,16 @@ test('a Vercel check failed only by the blocked account is ignored: the PR merge
   const otherBlocked = { __typename: 'StatusContext', context: 'netlify', state: 'FAILURE', description: 'Account is blocked.' };
   assert.equal(A.vercelAccountBlocked(otherBlocked), false);
 });
+
+test('review by stakes: on a live product, schema, sign-in, secrets and provisioning changes wait for David', () => {
+  const P = require('../policy.json').autonomy;
+  const risky = (files, live = true) => A.mergeDecision({ pr: open({ files: files.map((path) => ({ path })) }), build: { testsPassing: true }, protectedPaths: P.protectedPaths, highStakesPatterns: P.highStakesPatterns, live, now: NOW });
+  for (const f of ['lib/db-schema.ts', 'drizzle/0007_add_users.sql', 'migrations/002.sql', 'app/auth/callback.ts', 'middleware.ts', '.provision', '.env.example', 'lib/secrets.ts']) {
+    const d = risky(['app/page.tsx', f]);
+    assert.equal(d.action, 'leave', f);
+    assert.match(d.reason, /live product/);
+  }
+  assert.equal(risky(['app/page.tsx', 'components/Hero.tsx', 'README.md']).action, 'merge', 'copy and pages keep merging themselves');
+  assert.equal(risky(['lib/db-schema.ts'], false).action, 'merge', 'a product that is not live yet merges its schema itself');
+  assert.equal(A.mergeDecision({ pr: open({ files: [{ path: 'lib/db-schema.ts' }] }), build: { testsPassing: true }, live: true, now: NOW }).action, 'merge', 'no patterns, no hold');
+});

@@ -709,7 +709,7 @@ async function tick({ forceDaily = false, forceGrowth = false } = {}) {
         if (!job || A.checkState(c) !== 'fail' || !(secs >= 0 && secs < 30)) continue;
         try { c.blocked = A.ACCOUNT_BLOCK.test(gh(['api', `repos/${job[1]}/check-runs/${job[2]}/annotations`, '--jq', '[.[].message] | join(" ")'])); } catch { /* unknown: counts as failed */ }
       }
-      const decide = (smoke) => A.mergeDecision({ pr, build: b, protectedPaths: auto.protectedPaths || [], ownerOnlyPatterns: auto.ownerOnlyPatterns || [], smoke, now });
+      const decide = (smoke) => A.mergeDecision({ pr, build: b, protectedPaths: auto.protectedPaths || [], ownerOnlyPatterns: auto.ownerOnlyPatterns || [], highStakesPatterns: auto.highStakesPatterns || [], live: s.stage === 'live', smoke, now });
       let d = decide(b.smoke || null);
       // A green feature PR's preview is smoke-tested against production first (RepoHQ's factory:smoke), once per commit.
       if (d.action === 'smoke') {

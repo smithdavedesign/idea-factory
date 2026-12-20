@@ -96,3 +96,15 @@ test('builds get infrastructure only through the credential broker', () => {
   assert.match(p, /provision request "<what> for grantgate: <why>"/);
   assert.match(p, /"## Infrastructure"/);
 });
+
+test('every build prompt asks the agent to own the code and check its work before it stops', () => {
+  const g = B.growthPrompt('x', { exp: { kind: 'copy', hypothesis: 'h', metric: 'visitors', baseline: 1, target: 2, windowDays: 7 }, task: 't' });
+  for (const text of [B.prompt('x', 'M1'), B.goLivePrompt('x'), g]) {
+    assert.match(text, /You own this codebase/);
+    assert.match(text, /GUARDRAILS\.md/);
+    assert.match(text, /Before your final message, check the work against what was asked/);
+  }
+  assert.match(B.goLivePrompt('x'), /generic AI look/, 'go-live pages get the anti-slop UI rules');
+  assert.match(g, /generic AI look/);
+  assert.match(g, /docs\/plans\//, 'a risky growth change writes a plan first');
+});

@@ -39,6 +39,7 @@
 // Screenshot proof (David's rule, 2026-10-11): every build captures the product working in a real
 // browser (Playwright, desktop and phone) and puts the screenshots at the top of README.md. One
 // reminder round if they're missing; the PR shows them, or says they're missing.
+const { OWNERSHIP, FINISH_CHECK, ANTISLOP_UI, PLAN_FOR_RISKY } = require('../lib/craft');
 const fs = require('fs');
 const path = require('path');
 const { execFileSync, spawnSync } = require('child_process');
@@ -179,7 +180,8 @@ REVENUE.md, if present, says who pays and what must exist before charging (check
 ${SCREENSHOT_STEPS}` : '';
   const selfReview = gstackFile ? `
 ${proof ? 6 : 5}. Self-review your diff (\`git status\`, \`git diff\`) against gstack's pre-landing checklist in the same file ("Review Categories", "Fix-First Heuristic"). Fix every CRITICAL finding and rerun the tests, then list what's left in BUILD.md as "## Review".` : '';
-  return `You are in the repo for the idea "${slug}". Read PRD.md, ROADMAP.md, REVIEW.md and BUILD.md (if present) first.${note ? `
+  return `You are in the repo for the idea "${slug}". Read PRD.md, ROADMAP.md, REVIEW.md and BUILD.md (if present) first.
+${OWNERSHIP}${note ? `
 The owner approved this build with a note; follow it where it fits ${milestone}'s scope and the $0 rule:
 ---
 ${note}
@@ -201,6 +203,7 @@ Build against the env vars (DATABASE_URL, GOOGLE_API_KEY, …); tests never need
   ${PROVISION} vercel project ${slug}     → the Vercel project, which gets every stored value as env
   ${PROVISION} gcp key ${slug} <api>      → GOOGLE_API_KEY restricted to that API
 Anything else (another service, auth, payments): \`${PROVISION} request "<what> for ${slug}: <why>"\`, then build behind an env var and say so in BUILD.md. List what you provisioned in BUILD.md under "## Infrastructure".`}
+${FINISH_CHECK}
 Your final message: one line — tests passing or not, and the number of tests.`;
 }
 
@@ -216,7 +219,9 @@ function goLivePrompt(slug, { price = '', signalUrl = '', gstackFile = null, pro
   const note = String(ownerNote || '').trim().slice(0, 1000);
   const deploy = `npm ci && npm run cf:build, then provision cloudflare deploy ${slug} <checkout>, and provision cloudflare secret ${slug} <KEY> for each value LAUNCH-READY.md lists`;
   const provisionLines = [`request "Cloudflare Workers deploy for ${slug}: ${deploy}"`, ...(price ? [`request "Stripe payment link for ${slug}: ${price}, per REVENUE.md"`] : [])];
-  return `You are in the repo for "${slug}", a built product. Make it ready for a public launch without changing what it does. Read README.md, PRD.md, BUILD.md and REVENUE.md (if present) first.${note ? `
+  return `You are in the repo for "${slug}", a built product. Make it ready for a public launch without changing what it does. Read README.md, PRD.md, BUILD.md and REVENUE.md (if present) first.
+${OWNERSHIP}
+${ANTISLOP_UI}${note ? `
 The owner asked for this with a note; follow it where it fits:
 ---
 ${note}
@@ -242,6 +247,7 @@ ${SCREENSHOT_STEPS}
 8. Write LAUNCH-READY.md: what you did, how to check it, the env values the Worker reads, and what's left for David (the Stripe payment link, which \`provision stripe ${slug} … --host cloudflare\` puts on the Worker as STRIPE_PAYMENT_LINK; a custom domain if he wants one).${gstackFile ? `
 9. Self-review your diff (\`git status\`, \`git diff\`) against gstack's pre-landing checklist in ${gstackFile} ("Review Categories", "Fix-First Heuristic"), and fix every CRITICAL finding.` : ''}
 Install scripts are disabled (npm_config_ignore_scripts); choose packages that work without them, and prefer none.
+${FINISH_CHECK}
 Your final message: one line — tests passing or not, and what's left for David.`;
 }
 
@@ -254,6 +260,9 @@ function growthPrompt(slug, { exp, task, briefFile = null, signalUrl = '', provi
   const { valueText } = require('../lib/growth');
   const what = exp.kind === 'feature' ? 'Build one feature from the weekly plan, to move one number in its funnel, and nothing beyond it.' : 'Make one change, to test one idea about its funnel, and nothing else.';
   return `You are in the repo for "${slug}", a live product. ${what} Read README.md, PRD.md, REVENUE.md, BUILD.md and GROWTH.md (if present) first${briefFile ? `, then the brief in ${briefFile}: the mission, the product's funnel numbers, what earlier experiments taught, the playbook's rules and gstack's review checklist` : ''}.
+${OWNERSHIP}${ui ? `
+${ANTISLOP_UI}` : ''}
+${PLAN_FOR_RISKY}
 The mission: ${task}
 The experiment: ${exp.hypothesis} Metric: ${valueText(exp.metric, exp.baseline)} now; the target is ${valueText(exp.metric, exp.target)} within ${exp.windowDays} days of the merge.
 1. Make the change, and keep to the mission: no refactors, no features beyond it, no new dependencies unless the mission needs one. Never change a price or hard-code a payment link or key.
@@ -266,6 +275,7 @@ ${SCREENSHOT_STEPS}` : ''}${briefFile ? `
 ${ui ? 7 : 6}. Self-review your diff (\`git status\`, \`git diff\`) against gstack's pre-landing checklist in the brief ("Review Categories", "Fix-First Heuristic"), and fix every CRITICAL finding.` : ''}
 Provisioning: you can't create services or keys in a growth build. If the change needs something only David can set up, ${provision === 'file' ? 'write one line to `.provision` at the repo root:' : 'run'} ${provision === 'file' ? '' : `${PROVISION} `}request "<what> for ${slug}: <why>"${provision === 'file' ? '' : ' (nothing else from the broker)'}, build behind an env var, and say so in GROWTH.md.
 Install scripts are disabled (npm_config_ignore_scripts); choose packages that work without them, and prefer none.
+${FINISH_CHECK}
 Your final message: one line — tests passing or not, and what you changed.`;
 }
 
@@ -632,6 +642,9 @@ async function buildOne(slug, { push = true, milestone = 'M1', manual = false, n
         `_Review it like any factory PR: merge if it does what the ${growth ? 'mission' : 'milestone'} says. Nothing here spends money._`,
       ].join('\n');
       prUrl = sh('gh', ['pr', 'create', '--draft', '--base', 'main', '--head', branch, '--title', title, '--body', body], work);
+      // Say an agent wrote it (No AI Slop Manifesto). Adding a label GitHub doesn't have yet creates it.
+      const prNumber = String(prUrl).match(/\/pull\/(\d+)/)?.[1];
+      if (prNumber) { try { sh('gh', ['api', `repos/${full}/issues/${prNumber}/labels`, '-f', 'labels[]=agent-written'], work); } catch { /* a label is nice to have, never worth failing a build */ } }
     }
     // On merge, the pipeline marks `milestones` done: the ones that completed, not every one attempted.
     const s = P.writeState(ideaDir, { ...P.readState(ideaDir), stage: stageNow, build: { ...prev, milestone, milestones: golive || growth ? [] : mvp ? completed : [milestone], ...(mvp ? { planned, stopped } : {}), ...(growth ? { experiment: growth.experiment.id, kind: growth.experiment.kind, ...(growth.experiment.payments ? { payments: true } : {}) } : {}), ...(acceptance ? { acceptance: { verdict: acceptance.verdict, unmet: acceptance.unmet.map((u) => u.criterion) } } : {}), ...(golive ? { beacon: 'funnel' } : {}), status: prUrl ? 'pr-open' : 'local', prUrl, testsPassing, engine: run.engine, model: run.info.model || null, effort: run.engine === 'free' ? null : eng.effort || null, manual: !!manual, sandbox: ws.kind, at: now.toISOString(), ...(advice ? { advice } : {}) } });
