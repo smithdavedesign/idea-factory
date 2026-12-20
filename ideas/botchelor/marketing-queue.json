@@ -5734,7 +5734,7 @@
     },
     {
       "id": 229,
-      "status": "sent",
+      "status": "expired",
       "createdAt": "2026-12-17T22:51:14.634Z",
       "channel": "taaft_thread",
       "kind": "card",
@@ -6332,7 +6332,7 @@
       "draft claudeai": "ok",
       "stats": "ok",
       "covers": "ok",
-      "draft taaft_thread": "ok",
+      "draft taaft_thread": "fail",
       "draft mcp": "fail",
       "draft discord": "fail",
       "news": "ok",
@@ -6404,7 +6404,8 @@
     "warned:draft x:2026-12-20": true,
     "warned:draft threads:2026-12-20": true,
     "warned:draft discord:2026-12-20": true,
-    "warned:ask-watch:2026-12-20": true
+    "warned:ask-watch:2026-12-20": true,
+    "warned:draft taaft_thread:2026-12-20": true
   },
   "newsHold": {
     "name": "Character.AI",
