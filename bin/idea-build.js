@@ -45,6 +45,7 @@ const path = require('path');
 const { execFileSync, spawnSync } = require('child_process');
 const { claudeTask, FREE_MODEL } = require('../lib/claude');
 const { scanPatch, formatFindings, knownSecrets } = require('../lib/secret-scan');
+const slop = require('../lib/slop-scan');
 const { startSession } = require('../lib/sandbox');
 const UL = require('../lib/usage-limit');
 const MACHINE = require('../lib/machine');
@@ -289,15 +290,21 @@ function acceptancePrompt(item) {
 The feature: ${item.title}. Its acceptance criteria:
 ${item.acceptance.map((a, i) => `${i + 1}. ${a}`).join('\n')}
 For each criterion, find the code that meets it and a test that checks it (run \`npm test\` if you need to). A criterion is met only if the code does it and a test would fail without it.
-Write .acceptance.json at the repo root: {"verdict": "pass" | "fail", "met": ["<criterion>", …], "unmet": [{"criterion": "<criterion>", "why": "<what's missing>"}]}. "pass" only when every criterion is met.
-Your final message: pass or fail, and the unmet criteria.`;
+Then grade craft and polish, in the code and pages this feature changed (\`git diff main\`): would a senior engineer and designer send any of it back as generic AI output? Look for code or wrapper elements it doesn't need, comments that restate the code, \`any\` or type assertions that dodge the types, components that duplicate ones the repo already has, stock UI (purple-blue gradients, identical rounded-shadow cards, default colours where DESIGN.md or the CSS defines the product's own), and marketing clichés or filler copy. List only clear cases you can point to, each with its file and line; taste alone isn't a finding.
+Write .acceptance.json at the repo root: {"verdict": "pass" | "fail", "met": ["<criterion>", …], "unmet": [{"criterion": "<criterion>", "why": "<what's missing>"}], "craft": [{"file": "<path>", "line": <number>, "note": "<what to change>"}]}. "pass" only when every criterion is met and "craft" is empty.
+Your final message: pass or fail, the unmet criteria and the craft notes.`;
 }
 
 /** The builder's round on what the acceptance check found missing (pure). */
-function acceptanceFixPrompt(unmet) {
-  return `A review of your feature found these acceptance criteria not met:
+function acceptanceFixPrompt(unmet, craft = []) {
+  return [
+    unmet.length ? `A review of your feature found these acceptance criteria not met:
 ${unmet.map((u, i) => `${i + 1}. ${u.criterion}: ${u.why}`).join('\n')}
-Finish them: the code, and a test for each that would fail without it. Keep \`npm test\` passing. Don't touch .acceptance.json. Your final message: one line, what you changed.`;
+Finish them: the code, and a test for each that would fail without it.` : '',
+    craft.length ? `The review also sent back these craft and polish notes. Fix each at the line it names, without changing what the feature does:
+${craft.map((c) => `- ${c.file}${c.line ? `:${c.line}` : ''}: ${c.note}`).join('\n')}` : '',
+    "Keep `npm test` passing. Don't touch .acceptance.json. Your final message: one line, what you changed.",
+  ].filter(Boolean).join('\n');
 }
 
 /** .acceptance.json → {verdict, met, unmet} (pure); anything unreadable is a fail with why. */
@@ -306,9 +313,10 @@ function parseAcceptance(text) {
     const j = JSON.parse(String(text || ''));
     const unmet = (Array.isArray(j.unmet) ? j.unmet : []).map((u) => (typeof u === 'string' ? { criterion: u, why: '' } : { criterion: String(u?.criterion || ''), why: String(u?.why || '') })).filter((u) => u.criterion);
     const met = (Array.isArray(j.met) ? j.met : []).map(String);
-    const verdict = j.verdict === 'pass' && !unmet.length ? 'pass' : 'fail';
-    return { verdict, met, unmet };
-  } catch { return { verdict: 'fail', met: [], unmet: [{ criterion: 'the acceptance check', why: 'it wrote no readable .acceptance.json' }] }; }
+    const craft = (Array.isArray(j.craft) ? j.craft : []).map((c) => ({ file: String(c?.file || ''), line: Number(c?.line) || null, note: String(c?.note || '') })).filter((c) => c.note);
+    const verdict = j.verdict === 'pass' && !unmet.length && !craft.length ? 'pass' : 'fail';
+    return { verdict, met, unmet, craft };
+  } catch { return { verdict: 'fail', met: [], unmet: [{ criterion: 'the acceptance check', why: 'it wrote no readable .acceptance.json' }], craft: [] }; }
 }
 
 /** The milestones in ROADMAP.md, in order ("## M1 …", "## M2 …"). */
@@ -552,9 +560,9 @@ async function buildOne(slug, { push = true, milestone = 'M1', manual = false, n
       const judgeOpts = { ...runOpts, timeoutMs: ACCEPTANCE_ROUND_MINUTES * 60_000, engines: ['claude'] };
       const check = async () => { await ws.claude(acceptancePrompt(growth.item), judgeOpts); return parseAcceptance(await ws.readFile('.acceptance.json')); };
       acceptance = await check();
-      if (acceptance.verdict === 'fail' && acceptance.unmet.length) {
-        emit({ component: 'build', event: milestone, status: 'info', subject: { idea: slug }, message: `acceptance: ${acceptance.unmet.length} criteria unmet, asking the builder to finish them` });
-        await ws.claude(acceptanceFixPrompt(acceptance.unmet), { ...runOpts, timeoutMs: ACCEPTANCE_ROUND_MINUTES * 60_000, engines: ['claude'] });
+      if (acceptance.verdict === 'fail' && (acceptance.unmet.length || acceptance.craft.length)) {
+        emit({ component: 'build', event: milestone, status: 'info', subject: { idea: slug }, message: `acceptance: ${acceptance.unmet.length} criteria unmet, ${acceptance.craft.length} craft note(s), asking the builder to fix them` });
+        await ws.claude(acceptanceFixPrompt(acceptance.unmet, acceptance.craft), { ...runOpts, timeoutMs: ACCEPTANCE_ROUND_MINUTES * 60_000, engines: ['claude'] });
         testsPassing = await ws.test();
         patch = await ws.patch();
         acceptance = { ...(await check()), fixRound: true };
@@ -592,6 +600,23 @@ async function buildOne(slug, { push = true, milestone = 'M1', manual = false, n
       return failBuild(`secret scan: credential-shaped strings still in the changes after a repair round, so no PR was opened: ${formatFindings(findings, 5).replace(/\n/g, '; ')}`, { ...usage, findings: findings.slice(0, 20) });
     }
 
+    // Anti-slop: one repair round with line notes, then the PR lists what's left. Type escapes still left keep the
+    // PR from merging itself (lib/autonomy.js); the rest is for the owner to see.
+    let craft = slop.scanPatch(patch);
+    let craftRepaired = false;
+    if (craft.length) {
+      emit({ component: 'build', event: milestone, status: 'info', subject: { idea: slug }, message: `anti-slop check: ${craft.length} finding(s), asking the builder to fix them`, data: { findings: craft.slice(0, 20) } });
+      await ws.claude(slop.craftRepairPrompt(craft), { ...runOpts, timeoutMs: 15 * 60_000, engines: run.engine === 'free' ? ['free'] : ['claude', 'free'] });
+      testsPassing = await ws.test();
+      patch = await ws.patch();
+      craft = slop.scanPatch(patch);
+      craftRepaired = true;
+      // The repair round can't be allowed to bring a credential back in.
+      if (scanPatch(patch, { known }).length) return failBuild('secret scan: the anti-slop repair round added credential-shaped strings, so no PR was opened', usage);
+    }
+    const craftBlocking = craft.filter((f) => f.blocking).length;
+    usage.craft = craft.length;
+
     // What a sandboxed builder asked the credential broker for: checked, then run here on the Mac.
     const provisioned = [];
     const provisionText = await ws.provisionFile();
@@ -621,9 +646,10 @@ async function buildOne(slug, { push = true, milestone = 'M1', manual = false, n
       const exp = growth?.experiment;
       const body = [
         `${golive ? `**${slug}**, made launch-ready (SEO basics, privacy and terms, payment link, visit beacon, Cloudflare Worker)` : growth ? `One growth change to **${slug}** (${growthLabel}), from the growth loop` : mvp ? `The MVP for **${slug}** (${planned.join(', ')} in one run)` : `${milestone} for **${slug}**`}, built by the idea pipeline${golive || growth ? '' : ', tests first'}. Engine: ${engine}. Built in ${ws.kind === 'docker' ? 'the factory\'s Docker sandbox' : 'host mode (on the Mac)'}.`, '',
-        ...(acceptance ? [`**Acceptance** (checked by a separate review run${acceptance.fixRound ? ', after one fix round' : ''}): ${acceptance.verdict === 'pass' ? '✅ every criterion met' : `❌ ${acceptance.unmet.length} unmet`}`,
+        ...(acceptance ? [`**Acceptance** (checked by a separate review run${acceptance.fixRound ? ', after one fix round' : ''}): ${acceptance.verdict === 'pass' ? '✅ every criterion met, no craft notes' : `❌ ${acceptance.unmet.length} unmet, ${acceptance.craft.length} craft note(s)`}`,
           ...growth.item.acceptance.map((a) => `- ${acceptance.unmet.some((u) => u.criterion === a) ? '❌' : '✅'} ${a}`),
-          ...acceptance.unmet.filter((u) => u.why).map((u) => `  - unmet: ${u.criterion}: ${u.why}`), ''] : []),
+          ...acceptance.unmet.filter((u) => u.why).map((u) => `  - unmet: ${u.criterion}: ${u.why}`),
+          ...acceptance.craft.slice(0, 10).map((c) => `  - craft: ${c.file}${c.line ? `:${c.line}` : ''}: ${c.note}`), ''] : []),
         ...(exp ? [`**The experiment** (\`${exp.id}\`): ${exp.hypothesis}`,
           `- Metric: ${valueText(exp.metric, exp.baseline)} now; the target is ${valueText(exp.metric, exp.target)} within ${exp.windowDays} days of the merge.`,
           '- **Merging starts the experiment; closing this PR abandons it.** The pipeline judges it when the window ends.', ''] : []),
@@ -632,6 +658,7 @@ async function buildOne(slug, { push = true, milestone = 'M1', manual = false, n
           ...(stopped ? [`Stopped: ${stopped}. Merging marks ${completed.length ? completed.join(', ') : 'nothing'} done; the next build starts at the first one that isn't.`] : []), ''] : []),
         `Tests: ${testsPassing ? '✅ passing' : '❌ failing'} (\`npm test\` run by the pipeline after the build).`,
         `Secret scan: clean${repaired ? ' after one repair round' : ''}.`,
+        craft.length ? `Anti-slop check: ❌ ${craft.length} left${craftRepaired ? ' after one repair round' : ''}${craftBlocking ? `, ${craftBlocking} of them type escapes, so this PR won't merge itself` : ''}:\n${slop.formatFindings(craft, 10).split('\n').map((l) => `- \`${l.replace(/`/g, "'")}\``).join('\n')}` : `Anti-slop check: clean${craftRepaired ? ' after one repair round' : ''}.`,
         `Screenshot proof: ${shots.ok ? `✅ ${shots.files.length} screenshots at the top of README.md${shotsReminded ? ' (after one reminder)' : ''}` : `❌ ${shots.problem}${shotsReminded ? ', even after one reminder' : ''}`}.`,
         ...gallery,
         ...(provisioned.length ? [`Provisioned through the credential broker: ${provisioned.join('; ')}.`] : []),
@@ -647,7 +674,7 @@ async function buildOne(slug, { push = true, milestone = 'M1', manual = false, n
       if (prNumber) { try { sh('gh', ['api', `repos/${full}/issues/${prNumber}/labels`, '-f', 'labels[]=agent-written'], work); } catch { /* a label is nice to have, never worth failing a build */ } }
     }
     // On merge, the pipeline marks `milestones` done: the ones that completed, not every one attempted.
-    const s = P.writeState(ideaDir, { ...P.readState(ideaDir), stage: stageNow, build: { ...prev, milestone, milestones: golive || growth ? [] : mvp ? completed : [milestone], ...(mvp ? { planned, stopped } : {}), ...(growth ? { experiment: growth.experiment.id, kind: growth.experiment.kind, ...(growth.experiment.payments ? { payments: true } : {}) } : {}), ...(acceptance ? { acceptance: { verdict: acceptance.verdict, unmet: acceptance.unmet.map((u) => u.criterion) } } : {}), ...(golive ? { beacon: 'funnel' } : {}), status: prUrl ? 'pr-open' : 'local', prUrl, testsPassing, engine: run.engine, model: run.info.model || null, effort: run.engine === 'free' ? null : eng.effort || null, manual: !!manual, sandbox: ws.kind, at: now.toISOString(), ...(advice ? { advice } : {}) } });
+    const s = P.writeState(ideaDir, { ...P.readState(ideaDir), stage: stageNow, build: { ...prev, milestone, milestones: golive || growth ? [] : mvp ? completed : [milestone], ...(mvp ? { planned, stopped } : {}), ...(growth ? { experiment: growth.experiment.id, kind: growth.experiment.kind, ...(growth.experiment.payments ? { payments: true } : {}) } : {}), ...(acceptance ? { acceptance: { verdict: acceptance.verdict, unmet: acceptance.unmet.map((u) => u.criterion) } } : {}), craft: { findings: craft.length, blocking: craftBlocking }, ...(golive ? { beacon: 'funnel' } : {}), status: prUrl ? 'pr-open' : 'local', prUrl, testsPassing, engine: run.engine, model: run.info.model || null, effort: run.engine === 'free' ? null : eng.effort || null, manual: !!manual, sandbox: ws.kind, at: now.toISOString(), ...(advice ? { advice } : {}) } });
     emit({ component: 'build', event: milestone, status: testsPassing ? 'ok' : 'fail', subject: { idea: slug, pr: prUrl || undefined }, durationMs: Date.now() - now.getTime(), data: { ...usage, testsPassing, prUrl, repaired, shotsReminded },
       message: `${mvp ? `MVP (${completed.join(', ') || 'nothing complete'}${stopped ? `; stopped: ${stopped.slice(0, 120)}` : ''})` : milestone} ${prUrl ? `PR ${prUrl}` : 'built locally'}, tests ${testsPassing ? 'passing' : 'failing'}, engine ${run.engine}${advice ? `, advisor ${advice.difficulty}` : ''}` });
     return { ok: true, slug, milestone, prUrl, testsPassing, engine: run.engine, model: run.info.model, builderReason: run.reason, state: s, ...(mvp ? { planned, completed, stopped } : {}) };
