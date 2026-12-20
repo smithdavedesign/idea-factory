@@ -6288,7 +6288,7 @@
     ]
   },
   "last": {
-    "watch": "2026-12-19T14:33:48.368Z",
+    "watch": "2026-12-20T06:26:11.041Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
@@ -6314,7 +6314,7 @@
       "draft ai_agents_weekly": "ok",
       "draft help-indiehackers": "ok",
       "draft help-mcp": "ok",
-      "watch": "fail",
+      "watch": "ok",
       "listings": "ok",
       "draft modelcontextprotocol": "ok",
       "draft bluesky": "ok",
