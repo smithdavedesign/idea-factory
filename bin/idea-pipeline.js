@@ -66,6 +66,7 @@ const REV = require('../lib/revenue');
 const LF = require('../lib/launch-facts');
 const GL = require('../lib/golive');
 const A = require('../lib/autonomy');
+const PG = require('../lib/plan-gate');
 const { commitAuthor } = require('../lib/author');
 const G = require('../lib/growth');
 const BS = require('../lib/build-slots');
@@ -698,7 +699,7 @@ async function tick({ forceDaily = false, forceGrowth = false } = {}) {
     for (const slug of ideaDirs()) {
       const s = P.readState(path.join(IDEAS, slug));
       const b = s.build || {};
-      if (b.status !== 'pr-open' || !b.prUrl) continue;
+      if (b.status !== 'pr-open' || !b.prUrl || b.planOnly) continue; // a plan PR waits for David, below
       let pr;
       try { pr = JSON.parse(gh(['pr', 'view', b.prUrl, '--json', 'state,mergeable,statusCheckRollup,files,createdAt,headRefOid'])); } catch { continue; }
       // A check run that failed within seconds may be a job GitHub never started (account billing): its
@@ -752,7 +753,15 @@ async function tick({ forceDaily = false, forceGrowth = false } = {}) {
     const s = P.readState(path.join(IDEAS, slug));
     if (!['building', 'live'].includes(s.stage) || s.build?.status !== 'pr-open' || !s.build.prUrl) continue;
     let prState = null;
-    try { prState = JSON.parse(execFileSync('gh', ['pr', 'view', s.build.prUrl, '--json', 'state'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] })).state; } catch { continue; }
+    let prLabels = [];
+    try { ({ state: prState, labels: prLabels = [] } = JSON.parse(execFileSync('gh', ['pr', 'view', s.build.prUrl, '--json', 'state,labels'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }))); } catch { continue; }
+    // A plan PR (lib/plan-gate.js): David's plan-approved label closes it and queues the plan item to be built.
+    if (s.build.planOnly && prState === 'OPEN') {
+      if (PG.planReviewDecision({ state: prState, labels: prLabels }).action !== 'approve') continue;
+      try { execFileSync('gh', ['pr', 'close', s.build.prUrl, '--comment', 'Plan approved: the pipeline builds it on its next feature run, in a new PR that carries this plan.'], { stdio: 'pipe' }); } catch (e) { fail(`close plan ${slug} ${s.build.prUrl}`, e); continue; }
+      save(slug, PG.withApprovedPlan(s, s.build, now), `plan approved for ${s.build.item}: built on the next feature run`);
+      continue;
+    }
     const m = s.build.milestone || 'M1';
     const doneNow = (Array.isArray(s.build.milestones) ? s.build.milestones : [m]).filter((x) => P.isRoadmapBuild(x) && x !== 'MVP');
     // A growth PR merged starts its experiment's window; closed, the experiment is abandoned (lib/growth.js).

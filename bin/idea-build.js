@@ -46,6 +46,7 @@ const { execFileSync, spawnSync } = require('child_process');
 const { claudeTask, FREE_MODEL } = require('../lib/claude');
 const { scanPatch, formatFindings, knownSecrets } = require('../lib/secret-scan');
 const slop = require('../lib/slop-scan');
+const PG = require('../lib/plan-gate');
 const { startSession } = require('../lib/sandbox');
 const UL = require('../lib/usage-limit');
 const MACHINE = require('../lib/machine');
@@ -257,13 +258,13 @@ Your final message: one line — tests passing or not, and what's left for David
  * idea about its funnel (pure). `exp` is the experiment (lib/growth.js newExperiment), `task` the mission
  * (missionTask), `briefFile` the brief with the funnel, lessons and the playbook's rules.
  */
-function growthPrompt(slug, { exp, task, briefFile = null, signalUrl = '', provision = 'direct', ui = true } = {}) {
+function growthPrompt(slug, { exp, task, briefFile = null, signalUrl = '', provision = 'direct', ui = true, approved = null } = {}) {
   const { valueText } = require('../lib/growth');
   const what = exp.kind === 'feature' ? 'Build one feature from the weekly plan, to move one number in its funnel, and nothing beyond it.' : 'Make one change, to test one idea about its funnel, and nothing else.';
   return `You are in the repo for "${slug}", a live product. ${what} Read README.md, PRD.md, REVENUE.md, BUILD.md and GROWTH.md (if present) first${briefFile ? `, then the brief in ${briefFile}: the mission, the product's funnel numbers, what earlier experiments taught, the playbook's rules and gstack's review checklist` : ''}.
 ${OWNERSHIP}${ui ? `
 ${ANTISLOP_UI}` : ''}
-${PLAN_FOR_RISKY}
+${approved ? PG.approvedPlanNote(approved) : PLAN_FOR_RISKY}
 The mission: ${task}
 The experiment: ${exp.hypothesis} Metric: ${valueText(exp.metric, exp.baseline)} now; the target is ${valueText(exp.metric, exp.target)} within ${exp.windowDays} days of the merge.
 1. Make the change, and keep to the mission: no refactors, no features beyond it, no new dependencies unless the mission needs one. Never change a price or hard-code a payment link or key.
@@ -465,6 +466,18 @@ async function buildOne(slug, { push = true, milestone = 'M1', manual = false, n
   fs.mkdirSync(path.dirname(work), { recursive: true });
   sh('gh', ['repo', 'clone', full, work, '--', '-q'], ROOT);
   sh('git', ['checkout', '-q', '-b', branch], work);
+  // An approved plan (lib/plan-gate.js) comes back from its plan PR's branch, so the builder builds that plan.
+  const approvedPlan = isFeature && growth.item ? PG.approvedPlan(state, growth.item.id) : null;
+  if (approvedPlan?.file) {
+    try {
+      sh('git', ['fetch', '-q', 'origin', approvedPlan.branch], work);
+      const text = execFileSync('git', ['show', `FETCH_HEAD:${approvedPlan.file}`], { cwd: work, encoding: 'utf8' });
+      fs.mkdirSync(path.dirname(path.join(work, approvedPlan.file)), { recursive: true });
+      fs.writeFileSync(path.join(work, approvedPlan.file), text);
+    } catch { /* the plan branch is gone: the prompt still names the plan, and the builder writes the change without it */ }
+  }
+  // A feature on a live product plans first, and stops for David when the plan says it's hard to undo.
+  const planGate = isFeature && state.stage === 'live' && !!growth.item && !approvedPlan && policy.growth?.planGate !== false;
   // The record has the review; the product repo gets a copy for the builder.
   for (const f of ['REVIEW.md', 'REVENUE.md']) if (fs.existsSync(path.join(ideaDir, f)) && !fs.existsSync(path.join(work, f))) fs.copyFileSync(path.join(ideaDir, f), path.join(work, f));
 
@@ -512,6 +525,10 @@ async function buildOne(slug, { push = true, milestone = 'M1', manual = false, n
       fallback: eng.fallback }; // subscription first, the free pool only if it can't take the work (never for growth builds)
     const fellBackOf = (r) => r.engine === 'free' || (!!r.info.model && !!eng.model && !r.info.model.includes(eng.model));
     const deadline = now.getTime() + mvpPolicy.maxMinutes * 60_000;
+    if (planGate) {
+      const gated = await planFirst({ ws, runOpts, growth, slug, full, work, branch, push, prev, now, ideaDir, failBuild });
+      if (gated) return gated;
+    }
     const steps = []; // one per milestone attempted: {milestone, ok, testsPassing, engine, model, fellBack}
     let run = null;
     let testsPassing = false;
@@ -520,7 +537,7 @@ async function buildOne(slug, { push = true, milestone = 'M1', manual = false, n
       if (k > 0 && Date.now() > deadline) { stopped = `time budget (${mvpPolicy.maxMinutes} min) used before ${m}`; break; }
       progress(k, m);
       const text = growth
-        ? growthPrompt(slug, { exp: growth.experiment, task: growth.task, briefFile: ws.gstackFile, signalUrl: policy.signalUrl, provision: ws.kind === 'docker' ? 'file' : 'direct', ui: growth.experiment.kind !== 'instrumentation' })
+        ? growthPrompt(slug, { exp: growth.experiment, task: growth.task, briefFile: ws.gstackFile, signalUrl: policy.signalUrl, provision: ws.kind === 'docker' ? 'file' : 'direct', ui: growth.experiment.kind !== 'instrumentation', approved: approvedPlan })
         : golive
         ? goLivePrompt(slug, { price: priceOf(ideaDir), signalUrl: policy.signalUrl, gstackFile: ws.gstackFile, provision: ws.kind === 'docker' ? 'file' : 'direct', ownerNote })
         : prompt(slug, m, ownerNote, { gstackFile: ws.gstackFile, provision: ws.kind === 'docker' ? 'file' : 'direct', mvp: mvp ? { all: planned, index: k } : null });
@@ -662,7 +679,8 @@ async function buildOne(slug, { push = true, milestone = 'M1', manual = false, n
         `Screenshot proof: ${shots.ok ? `✅ ${shots.files.length} screenshots at the top of README.md${shotsReminded ? ' (after one reminder)' : ''}` : `❌ ${shots.problem}${shotsReminded ? ', even after one reminder' : ''}`}.`,
         ...gallery,
         ...(provisioned.length ? [`Provisioned through the credential broker: ${provisioned.join('; ')}.`] : []),
-        run.reason ? `Builder note: ${run.reason}` : `Builder: ${run.info.result.slice(0, 300)}`, '',
+        run.reason ? `Builder note: ${run.reason}` : `Builder: ${run.info.result.slice(0, 300)}`,
+        sessionLine({ slug, startedAt: now, engine: run.engine, model: run.info.model }), '',
         golive ? (fs.existsSync(path.join(work, 'LAUNCH-READY.md')) ? fs.readFileSync(path.join(work, 'LAUNCH-READY.md'), 'utf8').slice(0, 6000) : '_No LAUNCH-READY.md written._')
           : growth ? (fs.existsSync(path.join(work, 'GROWTH.md')) ? fs.readFileSync(path.join(work, 'GROWTH.md'), 'utf8').slice(-6000) : '_No GROWTH.md written._')
           : fs.existsSync(path.join(work, 'BUILD.md')) ? fs.readFileSync(path.join(work, 'BUILD.md'), 'utf8').slice(0, 6000) : '_No BUILD.md written._', '',
@@ -681,6 +699,53 @@ async function buildOne(slug, { push = true, milestone = 'M1', manual = false, n
   } finally {
     await ws.close();
   }
+}
+
+/**
+ * Where the run that wrote a PR left its record (No AI Slop Manifesto: link the session). The pipeline's
+ * events in the system log carry the idea's slug and the build's start time, so this line finds them.
+ */
+function sessionLine({ slug, startedAt, engine, model }) {
+  const at = new Date(startedAt).toISOString();
+  return `Session: the ${engine === 'free' ? 'free pool' : model || 'Claude'} run that started ${at}. Its steps are in the system log (\`~/.system-events/events.jsonl\`, component \`build\`, idea \`${slug}\`), and its record in \`ideas/${slug}/state.json\`.`;
+}
+
+/**
+ * The plan gate (lib/plan-gate.js): one planning run that writes docs/plans/<date>-<name>.html and a verdict. A
+ * risky change stops here as a PR with only the plan, labelled plan-review, and the result is returned; a change
+ * that isn't risky returns null and the build goes on (its plan page stays in the PR for the record).
+ */
+async function planFirst({ ws, runOpts, growth, slug, full, work, branch, push, prev, now, ideaDir, failBuild }) {
+  const today = now.toLocaleDateString('en-CA');
+  emit({ component: 'build', event: 'GROWTH', status: 'info', subject: { idea: slug }, message: `${slug}: planning ${growth.item.title} before any code (plan gate)` });
+  await ws.claude(PG.planGatePrompt(growth.item, today), { ...runOpts, timeoutMs: 20 * 60_000 });
+  const verdict = PG.parsePlanGate(await ws.readFile(PG.PLAN_VERDICT_FILE));
+  if (!verdict.risky) return null;
+  const patch = PG.onlyPaths(await ws.patch(), /^docs\/plans\//);
+  const file = verdict.file || PG.planFileOf(patch);
+  if (!patch.trim() || !file) return failBuild(`plan gate: the change looks hard to undo (${verdict.why || 'no reason given'}) but no plan page was written to docs/plans/, so nothing was built`);
+  if (scanPatch(patch, { known: knownSecrets(ws.secrets) }).length) return failBuild('secret scan: credential-shaped strings in the plan page, so no PR was opened');
+  await ws.stage(patch);
+  // Only the plan goes in: whatever else the planner touched stays out of the commit.
+  sh('git', ['reset', '-q'], work);
+  sh('git', ['add', '--', 'docs/plans'], work);
+  const title = `Plan: ${slug} (${growth.item.title})`;
+  sh('git', [...authorArgs(commitAuthor({ exec: execFileSync })), 'commit', '-q', '-m', title], work);
+  let prUrl = null;
+  if (push) {
+    sh('git', ['push', '-q', '-u', 'origin', branch], work);
+    const body = [
+      `A plan for **${growth.item.title}** on **${slug}**, a live product. The planner found it hard to undo: ${verdict.why || 'it touches schema, sign-in, payments, secrets or data'}.`, '',
+      `**No code has been written.** Read the plan in \`${file}\`. To build it, add the \`${PG.PLAN_APPROVED_LABEL}\` label: the pipeline closes this PR and builds the plan on its next feature run. To drop it, close this PR.`, '',
+      '_Opened by the idea pipeline\'s plan gate (lib/plan-gate.js). Nothing here spends money._',
+    ].join('\n');
+    prUrl = sh('gh', ['pr', 'create', '--draft', '--base', 'main', '--head', branch, '--title', title, '--body', body], work);
+    const prNumber = String(prUrl).match(/\/pull\/(\d+)/)?.[1];
+    if (prNumber) { try { sh('gh', ['api', `repos/${full}/issues/${prNumber}/labels`, '-f', `labels[]=${PG.PLAN_REVIEW_LABEL}`, '-f', 'labels[]=agent-written'], work); } catch { /* a label is nice to have */ } }
+  }
+  const s = P.writeState(ideaDir, { ...P.readState(ideaDir), build: { ...prev, milestone: 'GROWTH', status: prUrl ? 'pr-open' : 'local', planOnly: true, prUrl, branch, planFile: file, item: growth.item.id, experiment: growth.experiment.id, kind: 'feature', at: now.toISOString() } });
+  emit({ component: 'build', event: 'GROWTH', status: 'ok', subject: { idea: slug, pr: prUrl || undefined }, message: `${slug}: plan for ${growth.item.title} waits for David (${verdict.why || 'hard to undo'})${prUrl ? `: ${prUrl}` : ''}` });
+  return { ok: true, slug, milestone: 'GROWTH', prUrl, planOnly: true, testsPassing: true, engine: null, model: null, state: s };
 }
 
 /** What the builder gets when the secret scan finds something (pure). */
@@ -750,7 +815,7 @@ async function openWorkspace({ slug, milestone, work, input, lifetimeMs, startSe
       claude: (text, opts) => claudeTask(text, { ...opts, env: { ...opts.env, ...(fs.existsSync(MAC_CHROME) ? { CHROMIUM_PATH: MAC_CHROME } : {}) }, cwd: work, tools: tools(work, gstackFile ? [gstackFile] : [], { broker }), addDirs: gstackFile ? [inputDir] : [] }),
       test: async () => spawnSync('npm', ['test', '--silent'], { cwd: work, encoding: 'utf8', timeout: 10 * 60_000, env: { ...process.env, CI: '1', npm_config_ignore_scripts: 'true' } }).status === 0,
       // Stage all, then reset node_modules: an :(exclude) pathspec on an ignored path makes git 2.5x exit 1.
-      patch: async () => { sh('git', ['add', '-A', '--', '.'], work); sh('git', ['reset', '-q', '--', 'node_modules', '.acceptance.json'], work); return execFileSync('git', ['diff', '--cached', '--binary'], { cwd: work, encoding: 'utf8', maxBuffer: 200 * 1024 * 1024 }); },
+      patch: async () => { sh('git', ['add', '-A', '--', '.'], work); sh('git', ['reset', '-q', '--', 'node_modules', '.acceptance.json', PG.PLAN_VERDICT_FILE], work); return execFileSync('git', ['diff', '--cached', '--binary'], { cwd: work, encoding: 'utf8', maxBuffer: 200 * 1024 * 1024 }); },
       readFile: async (rel) => { try { return fs.readFileSync(path.join(work, rel), 'utf8'); } catch { return ''; } },
       fileSizes: async (rels) => Object.fromEntries(rels.flatMap((p) => { try { return [[p, fs.lstatSync(path.join(work, p)).size]]; } catch { return []; } })),
       provisionFile: async () => null, // on the host the builder runs the broker itself
@@ -779,7 +844,7 @@ async function openWorkspace({ slug, milestone, work, input, lifetimeMs, startSe
       claude: (text, opts) => claudeTask(text, { ...opts, sandbox, oauthToken, cwd: info.workdir, tools: tools(info.workdir, gstackFile ? [gstackFile] : [], { sandbox: true }), addDirs: gstackFile ? [inputDir] : [] }),
       test: async () => (await sb.exec('npm', ['test', '--silent'], { env: { CI: '1', npm_config_ignore_scripts: 'true' }, timeoutMs: 10 * 60_000 })).code === 0,
       // .provision is a request to the host and .acceptance.json a review's verdict: never part of the product repo.
-      patch: async () => fs.readFileSync(await sb.patch(['.provision', '.acceptance.json']), 'utf8'),
+      patch: async () => fs.readFileSync(await sb.patch(['.provision', '.acceptance.json', PG.PLAN_VERDICT_FILE]), 'utf8'),
       readFile: async (rel) => { const r = await sb.exec('cat', [rel], { timeoutMs: 30_000 }); return r.code === 0 ? r.output : ''; },
       // "<size> <path>" per file that exists; a missing one only writes to stderr.
       fileSizes: async (rels) => {
@@ -805,7 +870,8 @@ async function openWorkspace({ slug, milestone, work, input, lifetimeMs, startSe
   }
 }
 
-module.exports = { buildOne, goLivePrompt, growthPrompt, mvpMilestones, rangeText, tools, milestones, nextMilestone, prompt, milestoneText, engineOrder, manualBuildTarget, buildMessage, engineLabel, buildInput, extractSection, GSTACK_BUILD_SECTIONS, repairPrompt, openWorkspace, sandboxToken, provisionCommands, screenshotRefs, screenshotProof, screenshotPrompt, acceptancePrompt, acceptanceFixPrompt, parseAcceptance };
+module.exports = {
+  sessionLine, buildOne, goLivePrompt, growthPrompt, mvpMilestones, rangeText, tools, milestones, nextMilestone, prompt, milestoneText, engineOrder, manualBuildTarget, buildMessage, engineLabel, buildInput, extractSection, GSTACK_BUILD_SECTIONS, repairPrompt, openWorkspace, sandboxToken, provisionCommands, screenshotRefs, screenshotProof, screenshotPrompt, acceptancePrompt, acceptanceFixPrompt, parseAcceptance };
 
 if (require.main === module) {
   const slug = process.argv[2];

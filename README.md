@@ -57,9 +57,11 @@ Each idea's lifecycle is in `ideas/<slug>/state.json`, which RepoHQ reads. The r
 
 ## Keeping slop out (2026-12-20)
 
-Every build prompt carries the same guidance (`lib/craft.js`), from the AI factory upgrade spec: own the code and reuse before rewriting, keep `GUARDRAILS.md`'s checks passing and add one when a mistake repeats, check the work against the spec before stopping, and, in go-live and growth builds, keep the generic AI look out of pages and copy. A risky growth change on a live product writes a one-page plan to `docs/plans/` first. Every pipeline PR gets the `agent-written` label.
+Every build prompt carries the same guidance (`lib/craft.js`), from the AI factory upgrade spec: own the code and reuse before rewriting, keep `GUARDRAILS.md`'s checks passing and add one when a mistake repeats, check the work against the spec before stopping, and, in go-live and growth builds, keep the generic AI look out of pages and copy. Every pipeline PR gets the `agent-written` label and a Session line saying which run wrote it and where its steps are in the system log.
 
 After the build and before the PR, an anti-slop check reads the diff (`lib/slop-scan.js`, the same rules as RepoHQ's factory judge): `@ts-ignore` or `any` without a written reason, comments that restate the code, stock marketing copy, and repeated stock gradients or cards. The builder gets one repair round with the line notes; what's left is listed in the PR, and a type escape still left fails the PR (`lib/autonomy.js`). A feature's acceptance review also grades craft and polish, with file and line notes the builder fixes in its one fix round.
+
+A feature on a live product is planned before any code (`lib/plan-gate.js`): one run writes a one-page plan to `docs/plans/` and says whether the change is hard to undo (schema or migrations, sign-in or sessions, payments, secrets or provisioning, deleting people's data). If it isn't, the build goes on. If it is, or the planner gives no clear answer, the build stops there: the PR holds only the plan, labelled `plan-review`, and never merges itself. Adding the `plan-approved` label closes it, and the next feature run builds that item with the approved plan in hand. Closing the plan PR drops the item. `policy.growth.planGate: false` turns the gate off.
 
 ## Logs
 
