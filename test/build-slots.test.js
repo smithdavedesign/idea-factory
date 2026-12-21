@@ -90,3 +90,24 @@ test('slots: live ones are build jobs; a dead or reused pid is stale; results co
   assert.deepEqual(BS.takeResults(dir), [], 'each result is read once');
   fs.rmSync(dir, { recursive: true, force: true });
 });
+
+test('one heavy job at a time: no automatic build while an image or video renders or waits for memory', () => {
+  const M = require('../lib/machine');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'media-'));
+  assert.equal(M.mediaBusy({ dir }), null);
+  fs.writeFileSync(path.join(dir, 'media-gen.waiting'), JSON.stringify({ kind: 'video', need_gb: 9 }));
+  assert.deepEqual(M.mediaBusy({ dir }), { state: 'waiting', kind: 'video' });
+  fs.writeFileSync(path.join(dir, 'media-gen.rendering'), 'not json');
+  assert.deepEqual(M.mediaBusy({ dir }), { state: 'rendering', kind: 'image or video' }, 'rendering first; the marker alone is enough');
+  assert.equal(M.mediaBusy({ dir, now: Date.now() + M.MEDIA_MARKER_MAX_MS + 60_000 }), null, 'a marker a dead worker left behind is ignored');
+  fs.rmSync(dir, { recursive: true, force: true });
+
+  const idle = docker(5922, [{ name: 'litellm', mb: 499 }]);
+  assert.ok(BS.capacity({ running: 0, cfg, probe: idle }).automatic >= 1);
+  const held = BS.capacity({ running: 0, cfg, probe: { ...idle, media: { state: 'waiting', kind: 'image' } } });
+  assert.equal(held.automatic, 0);
+  assert.match(held.autoReason, /an image is waiting for memory on the Mac, and one heavy job runs at a time/);
+  assert.ok(held.requests >= 1, 'a build David asks for still starts');
+  const p = BS.probe(() => { throw new Error('no docker'); }, () => ({ state: 'rendering', kind: 'video' }));
+  assert.deepEqual(p.media, { state: 'rendering', kind: 'video' });
+});
