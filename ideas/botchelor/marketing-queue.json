@@ -6399,7 +6399,10 @@
       "t1_19tc3w2lt4z5t",
       "t1_19tc3w02k3if8",
       "t1_19tcbpsm3ad4x",
-      "t1_19u0zwzm82zkx"
+      "t1_19u0zwzm82zkx",
+      "t1_19uft9915amn5",
+      "t1_19uft10s52ko1",
+      "t1_19ufspbxpogw1"
     ],
     "news": {
       "https://blog.character.ai/rss/": [
@@ -6428,7 +6431,7 @@
     ]
   },
   "last": {
-    "watch": "2026-12-21T00:36:46.011Z",
+    "watch": "2026-12-21T03:41:23.200Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
@@ -6494,7 +6497,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-12-21T00:36:25.980Z",
+    "syncAt": "2026-12-21T03:40:45.710Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
