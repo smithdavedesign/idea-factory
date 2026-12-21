@@ -112,6 +112,13 @@
       "_why": "Feature builds from the weekly plan: one per product at a time, on Opus at xhigh (Claude Code drops to fallbackModel on the subscription if Opus is unavailable; never the free pool). Each is checked against its acceptance criteria by a separate run (one fix round), smoke-tested on its Vercel preview against production before it merges itself, and judged as an experiment when its window ends. Payment code waits for David (autonomy.ownerOnlyPatterns). maxPerDay across products; policy.schedule decides when."
     }
   },
+  "pacing": {
+    "enabled": true,
+    "weeklyStarts": null,
+    "headroom": 0.85,
+    "minPerDay": 2,
+    "_why": "Spread the Claude subscription's weekly allowance across the week (lib/pacing.js; David, 2026-12-21, after the weekly limit ran out on Dec 20, four days before its reset, and held every build and the phone bridge). The pipeline counts the Claude runs it starts by itself (builds, weekly plans). weeklyStarts: how many of those a week may hold; null learns it: when a run stops at the weekly limit, the pace becomes headroom of the starts in the 7 days before. Nothing is paced until one of the two is known. Then at most a seventh of the pace starts in any 24 hours (never under minPerDay) and never more than the pace in 7 days. Start build now is never paced, and build.concurrency still decides how many run at once. This replaces 'no daily or weekly cap on builds' (2026-10-13) only once a limit has been hit. enabled false turns it off."
+  },
   "autonomy": {
     "merge": true,
     "revert": true,
