@@ -73,6 +73,7 @@ const BS = require('../lib/build-slots');
 const SCH = require('../lib/schedule');
 const PL = require('../lib/plan');
 const UL = require('../lib/usage-limit');
+const PC = require('../lib/pacing');
 
 const ROOT = path.resolve(__dirname, '..');
 // The record and the pipeline's own files. IDEA_PIPELINE_DATA points them elsewhere (the tick tests).
@@ -272,7 +273,8 @@ async function tick({ forceDaily = false, forceGrowth = false } = {}) {
     }
     // The subscription is at its usage limit: hold the builds this pipeline starts itself until it resets.
     const hold = UL.holdAfter(pstate.usageHold, done);
-    if (done.some((x) => x.usageLimited)) { pstate.usageHold = hold; writePstate(); }
+    // A weekly limit also teaches the pace for the weeks after it (lib/pacing.js).
+    if (done.some((x) => x.usageLimited)) { pstate.usageHold = hold; pstate.pacing = PC.recordLimit(pstate.pacing, done, new Date()); writePstate(); }
     return done;
   };
   const finished = takeResults();
@@ -618,7 +620,10 @@ async function tick({ forceDaily = false, forceGrowth = false } = {}) {
     const c = BS.capacity({ running: busy.size, pending: launched, cfg: cc,
       probe: probed || (probed = process.env.IDEA_BUILD_PROBE ? JSON.parse(process.env.IDEA_BUILD_PROBE) : BS.probe()) });
     // At the Claude usage limit only David's requests start (lib/usage-limit.js).
-    return UL.holdActive(pstate.usageHold, new Date()) ? { ...c, automatic: 0, autoReason: `the Claude subscription is at its usage limit until ${pstate.usageHold.until}` } : c;
+    if (UL.holdActive(pstate.usageHold, new Date())) return { ...c, automatic: 0, autoReason: `the Claude subscription is at its usage limit until ${pstate.usageHold.until}` };
+    // Paced so the week's allowance lasts the week (lib/pacing.js); David's requests aren't.
+    const pace = PC.mayStart(policy.pacing, pstate.pacing, new Date());
+    return pace.ok ? c : { ...c, automatic: 0, autoReason: pace.reason };
   };
 
   /** Starts a build job detached (bin/idea-build-job.js) and records its slot; in the tick tests, runs it here. */
@@ -649,7 +654,7 @@ async function tick({ forceDaily = false, forceGrowth = false } = {}) {
     if (!gate.ok) return { started: false, reason: gate.reason };
     const c = capacityNow();
     if ((kind === 'request' ? c.requests : c.automatic) < 1) return { started: false, reason: kind === 'request' ? c.reason : c.autoReason };
-    if (kind !== 'request') { pstate.schedule = SCH.counted(sched, now, pstate.schedule, policy.schedule); writePstate(); }
+    if (kind !== 'request') { pstate.schedule = SCH.counted(sched, now, pstate.schedule, policy.schedule); pstate.pacing = PC.recordStart(pstate.pacing, new Date()); writePstate(); }
     busy.add(slug);
     launched++;
     await startJob({ slug, milestone, opts, kind, requestId, startedAt: new Date().toISOString() });
@@ -933,7 +938,10 @@ async function tick({ forceDaily = false, forceGrowth = false } = {}) {
       if (!due.due) continue;
       const gate = SCH.mayStart('plan', now, pstate.schedule, policy.schedule);
       if (!gate.ok) break;
+      // A weekly plan is a Claude run too: paced and counted like a build (lib/pacing.js).
+      if (!PC.mayStart(policy.pacing, pstate.pacing, new Date()).ok) break;
       pstate.schedule = SCH.counted('plan', now, pstate.schedule, policy.schedule);
+      pstate.pacing = PC.recordStart(pstate.pacing, new Date());
       writePstate();
       const { planOne } = require('./idea-plan');
       let r;
