@@ -5933,7 +5933,7 @@
     },
     {
       "id": 238,
-      "status": "sent",
+      "status": "expired",
       "createdAt": "2026-12-18T16:14:58.354Z",
       "channel": "chatbotrefugees_sunday",
       "kind": "reddit",
