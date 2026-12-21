@@ -111,6 +111,14 @@ Module._load = function (request, parent, ...rest) {
   return realLoad.call(this, request, parent, ...rest);
 };
 process.env.IDEA_PIPELINE_DATA = DATA;
+// A stand-in gstack: the build reads its plan and review sections from the installed copy, which a CI runner
+// doesn't have (this test failed everywhere but the Mac until 2026-12-21).
+const GSTACK_DIR = path.join(T, 'gstack');
+fs.mkdirSync(path.join(GSTACK_DIR, 'plan-eng-review'), { recursive: true });
+fs.mkdirSync(path.join(GSTACK_DIR, 'review'), { recursive: true });
+fs.writeFileSync(path.join(GSTACK_DIR, 'plan-eng-review', 'SKILL.md'), '### Step 0: Scope Challenge\nscope\n## Review Sections\n### 1. Architecture review\narch\n### 2. Code\n### 3. Test review\ntests\n### Test Framework Detection\n');
+fs.writeFileSync(path.join(GSTACK_DIR, 'review', 'checklist.md'), '## Review Categories\ncats\n## Severity Classification\n## Fix-First Heuristic\nfix\n## Suppressions\n');
+process.env.IDEA_GSTACK_DIR = GSTACK_DIR;
 process.env.IDEA_SANDBOX_CMD = `${process.execPath} ${SESSION}`;
 process.env.SYSTEM_EVENTS_DIR = path.join(T, 'events');
 process.env.FAKE_EXPECT_TOKEN = TOKEN;
