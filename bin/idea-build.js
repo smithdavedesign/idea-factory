@@ -75,7 +75,8 @@ const SYSTEM = 'You are building one milestone of a small product, tests first. 
   "when a test needs a fake one, build it at runtime from a prefix and a repeated filler, e.g. ['sk', 'ant', 'api03', 'A1b2C3d4'.repeat(6)].join('-'), so secret scanners don't flag the repo. " +
   'Never read files outside the repository, and never print, log or save environment variables.';
 
-const GSTACK = path.join(process.env.HOME, '.claude', 'skills', 'gstack');
+// IDEA_GSTACK_DIR: a stand-in for the installed gstack, so the tests don't depend on what this machine has installed.
+const GSTACK = process.env.IDEA_GSTACK_DIR || path.join(process.env.HOME, '.claude', 'skills', 'gstack');
 /** gstack sections the builder applies: plan before coding, self-review after (from the installed copy). */
 const GSTACK_BUILD_SECTIONS = [
   ['plan-eng-review/SKILL.md', /^### Step 0: Scope Challenge/, /^## Review Sections/],
