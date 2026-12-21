@@ -28,6 +28,21 @@ export const CORS_HEADERS = {
   'Access-Control-Max-Age': '86400',
 };
 
+/**
+ * User agents that say they aren't a person: search and AI crawlers, link-preview fetchers, HTTP libraries and
+ * headless browsers (the same families as botchelor lib/bots.ts). The endpoint took a signal from anything that
+ * posted one, so RepoHQ counted 1,734 Botchelor "visitors" in the week Botchelor's own analytics, which drops
+ * these, counted 54 new ones (2026-12-09). A browser always sends a user agent, so a signal without one isn't
+ * from a page either.
+ */
+export const BOT_UA = /bot[/;+)-]|\+https?:\/\/|crawler|spider|scraper|headless|lighthouse|pagespeed|prerender|phantomjs|puppeteer|playwright|selenium|GPTBot|ChatGPT-User|OAI-SearchBot|Claude-User|ClaudeBot|anthropic-ai|Perplexity|Bytespider|CCBot|facebookexternalhit|facebookcatalog|meta-externalagent|Slack-ImgProxy|WhatsApp|Cardyb|Embedly|Iframely|vkShare|Pinterest|BingPreview|Google-InspectionTool|GoogleOther|Slurp|python-requests|python-httpx|python-urllib|aiohttp|node-fetch|undici|axios\/|go-http-client|okhttp|curl\/|wget\//i;
+
+/** True when a signal's sender isn't a person's browser (pure). */
+export function isBot(userAgent) {
+  const ua = String(userAgent || '').trim();
+  return !ua || BOT_UA.test(ua);
+}
+
 /** RepoHQ's parseSignal, unchanged in behaviour. */
 export function parseSignal(body) {
   if (!body || typeof body !== 'object' || Array.isArray(body)) return { ok: false, error: 'expected a JSON object' };
@@ -97,6 +112,8 @@ export async function handleSignal(request, env, query = (sql, params) => neonQu
   try { body = JSON.parse(text); } catch { /* invalid below */ }
   const parsed = parseSignal(body);
   if (!parsed.ok) return parsed.silent ? json({ ok: true }) : json({ ok: false, error: parsed.error }, 400);
+  // A bot's signal is answered like any other and never stored: it isn't a visitor, a signup or a Buy click.
+  if (isBot(request.headers.get('user-agent'))) return json({ ok: true });
   if (!env.DATABASE_URL) return json({ ok: false, error: 'not configured' }, 503);
   const { slug, kind, email, referrer } = parsed.signal;
   const ipHash = await hashIp(clientIp(request.headers), env.IDEA_SIGNAL_SALT);
