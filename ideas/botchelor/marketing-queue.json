@@ -3191,7 +3191,8 @@
       "approvedBy": "auto",
       "postedAt": "2026-11-22T23:43:25.767Z",
       "postUrl": null,
-      "thing": "t1_19t1kag7dsgar"
+      "thing": "t1_19t1kag7dsgar",
+      "removedSeen": "not found"
     },
     {
       "id": 125,
@@ -3234,7 +3235,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -3265,7 +3266,7 @@
         "views": 12,
         "likes": 1,
         "comments": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -3327,7 +3328,8 @@
       "approvedBy": "auto",
       "postedAt": "2026-11-23T16:22:15.954Z",
       "postUrl": "https://www.reddit.com/r/JanitorAI_Refuges/comments/1y3mkg8/im_the_dev_not_a_janitor_replacement_but_a/",
-      "thing": "t3_1y3mkg8"
+      "thing": "t3_1y3mkg8",
+      "removedSeen": "not found"
     },
     {
       "id": 131,
@@ -3362,7 +3364,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -3468,7 +3470,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -3516,7 +3518,7 @@
         "views": 33,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -3569,7 +3571,8 @@
       "approvedBy": "auto",
       "postedAt": "2026-11-24T20:41:41.201Z",
       "postUrl": null,
-      "thing": "t1_19t4wn13nl339"
+      "thing": "t1_19t4wn13nl339",
+      "removedSeen": "not found"
     },
     {
       "id": 140,
@@ -3593,7 +3596,8 @@
       "approvedBy": "auto",
       "postedAt": "2026-11-28T19:44:52.954Z",
       "postUrl": null,
-      "thing": "t1_19tbz0n5ia6g2"
+      "thing": "t1_19tbz0n5ia6g2",
+      "removedSeen": "not found"
     },
     {
       "id": 141,
@@ -3677,7 +3681,8 @@
       "error": "waiting for the next run: Reddit blocked this request (HTTP 404, a web page instead of JSON); waiting for the next run",
       "postedAt": "2026-11-28T20:17:01.975Z",
       "postUrl": null,
-      "thing": "t1_19tc0g94tunmp"
+      "thing": "t1_19tc0g94tunmp",
+      "removedSeen": "not found"
     },
     {
       "id": 145,
@@ -3696,7 +3701,8 @@
       "approvedBy": "auto",
       "postedAt": "2026-11-29T16:21:58.275Z",
       "postUrl": "https://www.reddit.com/r/aigamedev/comments/1y8ik5b/my_ai_dating_show_picks_the_ending_before_the_llm/",
-      "thing": "t3_1y8ik5b"
+      "thing": "t3_1y8ik5b",
+      "removedSeen": "not found"
     },
     {
       "id": 146,
@@ -3798,7 +3804,7 @@
         "views": 3,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -3865,7 +3871,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -4018,7 +4024,8 @@
       "approvedBy": "auto",
       "postedAt": "2026-12-02T16:04:23.551Z",
       "postUrl": "https://www.reddit.com/r/SideProject/comments/1yb2gtk/i_built_a_blinddate_show_for_original_characters/",
-      "thing": "t3_1yb2gtk"
+      "thing": "t3_1yb2gtk",
+      "removedSeen": "not found"
     },
     {
       "id": 160,
@@ -4092,7 +4099,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -4238,7 +4245,8 @@
       "approvedBy": "auto",
       "postedAt": "2026-12-05T16:54:56.589Z",
       "postUrl": null,
-      "thing": "t1_19to916yz9bj7"
+      "thing": "t1_19to916yz9bj7",
+      "removedSeen": "not found"
     },
     {
       "id": 169,
@@ -4282,7 +4290,7 @@
         "views": 3,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -4302,7 +4310,8 @@
       "approvedBy": "auto",
       "postedAt": "2026-12-06T16:31:38.940Z",
       "postUrl": "https://www.reddit.com/r/mcp/comments/1yee5na/botchelor_mcp_update_toolslist_now_defaults_to_38/",
-      "thing": "t3_1yee5na"
+      "thing": "t3_1yee5na",
+      "removedSeen": "not found"
     },
     {
       "id": 172,
@@ -4407,7 +4416,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -4559,7 +4568,7 @@
         "views": 14,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -4625,7 +4634,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -4700,7 +4709,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -4781,7 +4790,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -4877,7 +4886,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -4933,7 +4942,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -5040,7 +5049,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -5133,7 +5142,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -5189,7 +5198,7 @@
         "views": 4,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -5239,7 +5248,8 @@
       "approvedBy": "auto",
       "postedAt": "2026-12-12T16:18:38.161Z",
       "postUrl": null,
-      "thing": "t1_19u0p0bnx2kbn"
+      "thing": "t1_19u0p0bnx2kbn",
+      "removedSeen": "not found"
     },
     {
       "id": 208,
@@ -5274,7 +5284,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -5389,7 +5399,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -5678,7 +5688,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -5847,7 +5857,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -5903,7 +5913,7 @@
         "views": 6,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -6022,7 +6032,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -6115,7 +6125,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -6171,7 +6181,7 @@
         "views": 3,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -6263,7 +6273,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -6318,10 +6328,10 @@
         "at": "2026-12-21T02:09:21.412Z"
       },
       "stats": {
-        "views": 9,
+        "views": 21,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-21T15:13:09.091Z"
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -6406,6 +6416,12 @@
         "ok": true,
         "how": "native video",
         "at": "2026-12-22T02:24:22.956Z"
+      },
+      "stats": {
+        "likes": 0,
+        "comments": 0,
+        "reposts": 0,
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -6456,6 +6472,12 @@
         "ok": true,
         "how": "thumbnail",
         "at": "2026-12-22T02:24:44.531Z"
+      },
+      "stats": {
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "at": "2026-12-22T23:20:53.988Z"
       }
     },
     {
@@ -6550,7 +6572,9 @@
       "t1_19ufspbxpogw1",
       "t1_19ufxskk72dyd",
       "t1_19ugo0y2utcf6",
-      "t1_19ughobpj7qqs"
+      "t1_19ughobpj7qqs",
+      "t1_19uicjlbmfu6b",
+      "t1_19uicjlbmfu6b"
     ],
     "news": {
       "https://blog.character.ai/rss/": [
@@ -6570,7 +6594,8 @@
         "https://blog.character.ai/characters-character-the-women-powering-character-ai/",
         "https://blog.character.ai/cai-books/",
         "https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/",
-        "https://blog.character.ai/character-ai-receives-court-approval-for-sales-to-smirks-and-pangs-and-disney/"
+        "https://blog.character.ai/character-ai-receives-court-approval-for-sales-to-smirks-and-pangs-and-disney/",
+        "https://blog.character.ai/answers-to-frequently-asked-questions-from-smirks-and-pangs/"
       ]
     },
     "asks": [
@@ -6579,7 +6604,7 @@
     ]
   },
   "last": {
-    "watch": "2026-12-22T09:58:09.949Z",
+    "watch": "2026-12-22T23:21:59.485Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
@@ -6645,16 +6670,16 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-12-22T09:58:06.969Z",
+    "syncAt": "2026-12-22T23:20:53.988Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
     "warned:draft claudeai:2026-11-18": true,
     "warned:draft help-indiehackers:2026-11-18": true,
     "warned:draft help-sideproject:2026-11-18": true,
-    "coversDay": "2026-12-21",
+    "coversDay": "2026-12-22",
     "told": {},
-    "statsDay": "2026-12-21",
+    "statsDay": "2026-12-22",
     "warned:draft help-indiehackers:2026-11-20": true,
     "warned:watch:2026-11-20": true,
     "warned:watch:2026-11-21": true,
@@ -6665,8 +6690,8 @@
     "warned:draft x:2026-11-22": true,
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
-    "newsAt": "2026-12-22T06:27:51.774Z",
-    "asksAt": "2026-12-22T04:27:11.969Z",
+    "newsAt": "2026-12-22T23:20:53.988Z",
+    "asksAt": "2026-12-22T23:20:53.988Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,
@@ -6702,13 +6727,20 @@
     "warned:draft discord:2026-12-21": true,
     "warned:draft x:2026-12-21": true,
     "warned:draft threads:2026-12-21": true,
-    "warned:draft taaft_thread:2026-12-21": true
+    "warned:draft taaft_thread:2026-12-21": true,
+    "warned:draft ai_agents_weekly:2026-12-22": true,
+    "warned:draft mcp:2026-12-22": true,
+    "warned:draft bluesky:2026-12-22": true,
+    "warned:draft discord:2026-12-22": true,
+    "warned:draft x:2026-12-22": true,
+    "warned:draft threads:2026-12-22": true,
+    "warned:draft taaft_thread:2026-12-22": true
   },
   "newsHold": {
     "name": "Character.AI",
     "topic": "Character.AI",
-    "title": "Character.ai Receives Court Approval for Sales to Smirks and Pangs and Disney",
-    "link": "https://blog.character.ai/character-ai-receives-court-approval-for-sales-to-smirks-and-pangs-and-disney/",
-    "since": "2026-12-18T05:12:56.971Z"
+    "title": "Answers to Frequently Asked Questions from Smirks and Pangs",
+    "link": "https://blog.character.ai/answers-to-frequently-asked-questions-from-smirks-and-pangs/",
+    "since": "2026-12-22T23:20:53.988Z"
   }
 }
