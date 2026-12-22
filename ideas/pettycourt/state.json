@@ -6,7 +6,7 @@
     "summary": "A fun summons-and-jury twist on AI-judge apps, but there is zero evidence anyone pays for a joke verdict and the flow is copyable in a weekend. If it's worth anything, it's a Court mode inside tiebreak, not its own product.",
     "at": "2026-10-13T08:00:55.104Z"
   },
-  "updatedAt": "2026-12-17T22:15:53.007Z",
+  "updatedAt": "2026-12-22T22:51:13.211Z",
   "ownerApproved": true,
   "ownerDecision": {
     "decision": "build",
@@ -146,7 +146,7 @@
     "beacon": "funnel"
   },
   "funnel": {
-    "at": "2026-12-17T22:15:53.007Z",
+    "at": "2026-12-22T22:51:13.211Z",
     "d7": {
       "visit": 0,
       "signup": 0,
@@ -154,7 +154,7 @@
       "checkout": 0
     },
     "prev7": {
-      "visit": 1,
+      "visit": 0,
       "signup": 0,
       "activate": 0,
       "checkout": 0
