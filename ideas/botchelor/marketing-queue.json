@@ -1,5 +1,5 @@
 {
-  "nextId": 261,
+  "nextId": 267,
   "paused": false,
   "items": [
     {
@@ -6504,6 +6504,109 @@
         "how": "native video",
         "at": "2026-12-22T02:25:23.593Z"
       }
+    },
+    {
+      "id": 261,
+      "status": "drafted",
+      "createdAt": "2026-12-23T02:24:26.534Z",
+      "channel": "video",
+      "kind": "video",
+      "title": "",
+      "body": "Botchelor Day 10: how did Teo and Marisol's date end? Tenth date, just friends, or disaster?\nYesterday's answer: Teo and Inés → a second date 💘\n\"Four boxes of disappointment. How tidy.\" 😳\n\nCall it in the comments: the answer is in tomorrow's episode.\nNot everything made the cut 👀\nText Teo yourself, right now: botchelor.com/text/teo?s=tiktok\nCan't wait? The whole date: botchelor.com/episodes/8cb43368-0dd9-40bf-b4e3-e04f3ed980c3?s=tiktok\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #aidrama",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-23-teo-brandt-marisol-pine/post.mp4",
+      "episode": "8cb43368-0dd9-40bf-b4e3-e04f3ed980c3",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-23-teo-brandt-marisol-pine",
+      "hash": "1b3196c5bc11491b",
+      "sentAt": "2026-12-23T02:24:30.548Z",
+      "error": "couldn't reach David: whatsapp: mp4. Use a file inside the agent workspace or another allowed media folder.. The outcome may be partial; inspect the operation's status and the target before retrying. No local fallback was attempted.; slack: mp4. Use a file inside the agent workspace or another allowed media folder.. The outcome may be partial; inspect the operation's status and the target before retrying. No local fallback was attempted."
+    },
+    {
+      "id": 262,
+      "status": "posted",
+      "createdAt": "2026-12-23T02:24:30.551Z",
+      "channel": "tiktok_inbox",
+      "kind": "tiktok-inbox",
+      "title": "",
+      "body": "Botchelor Day 10: how did Teo and Marisol's date end? Tenth date, just friends, or disaster?\nYesterday's answer: Teo and Inés → a second date 💘\n\"Four boxes of disappointment. How tidy.\" 😳\n\nCall it in the comments: the answer is in tomorrow's episode.\nNot everything made the cut 👀\nVote, text the cast, or watch the whole date: botchelor.com\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #aidrama",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-23-teo-brandt-marisol-pine/post.mp4",
+      "episode": "8cb43368-0dd9-40bf-b4e3-e04f3ed980c3",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-23-teo-brandt-marisol-pine",
+      "hash": "65583734af084b8f",
+      "approvedAt": "2026-12-23T02:24:30.551Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-23T02:24:56.213Z",
+      "postUrl": null,
+      "thing": "v_inbox_file~v2.7722319613115123743"
+    },
+    {
+      "id": 263,
+      "status": "posted",
+      "createdAt": "2026-12-23T02:24:30.553Z",
+      "channel": "bluesky_video",
+      "kind": "bluesky",
+      "title": "",
+      "body": "Botchelor Day 10: how did Teo and Marisol's date end? Tenth date, just friends, or disaster?\n\nhttps://botchelor.com/text/teo?s=bluesky\nAI characters, AI-written date.",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-23-teo-brandt-marisol-pine/post.mp4",
+      "episode": "8cb43368-0dd9-40bf-b4e3-e04f3ed980c3",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-23-teo-brandt-marisol-pine",
+      "hash": "f8f1cb50d8d784b6",
+      "approvedAt": "2026-12-23T02:24:30.553Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-23T02:25:23.223Z",
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n5cjasn7vt2u",
+      "thing": "at://did:plc:wrbm5blnt2i4p5fe7hhdyfzv/app.bsky.feed.post/3n5cjasn7vt2u",
+      "image": {
+        "source": "kit",
+        "kit": "2026-12-23-teo-brandt-marisol-pine",
+        "ok": true,
+        "how": "native video",
+        "at": "2026-12-23T02:25:23.223Z"
+      }
+    },
+    {
+      "id": 264,
+      "status": "approved",
+      "createdAt": "2026-12-23T02:24:30.555Z",
+      "channel": "x_video",
+      "kind": "x",
+      "title": "",
+      "body": "Botchelor Day 10: how did Teo and Marisol's date end? Tenth date, just friends, or disaster?\n\nAI characters, AI-written date. The whole date: link in bio.",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-23-teo-brandt-marisol-pine/post.mp4",
+      "episode": "8cb43368-0dd9-40bf-b4e3-e04f3ed980c3",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-23-teo-brandt-marisol-pine",
+      "hash": "112b66c5ee00e2ef",
+      "approvedAt": "2026-12-23T02:24:30.555Z",
+      "approvedBy": "auto"
+    },
+    {
+      "id": 265,
+      "status": "approved",
+      "createdAt": "2026-12-23T02:24:30.557Z",
+      "channel": "youtube_shorts",
+      "kind": "youtube",
+      "title": "Botchelor Day 10: how did Teo and Marisol's date end? Tenth date, just friends, or disaster? #Shorts",
+      "body": "Botchelor Day 10: how did Teo and Marisol's date end? Tenth date, just friends, or disaster?\nYesterday's answer: Teo and Inés → a second date 💘\n\"Four boxes of disappointment. How tidy.\" 😳\n\nCall it in the comments: the answer is in tomorrow's episode.\nNot everything made the cut 👀\nText Teo yourself, right now: botchelor.com/text/teo?s=youtube\nCan't wait? The whole date: botchelor.com/episodes/8cb43368-0dd9-40bf-b4e3-e04f3ed980c3?s=youtube\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #aidrama",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-23-teo-brandt-marisol-pine/post.mp4",
+      "episode": "8cb43368-0dd9-40bf-b4e3-e04f3ed980c3",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-23-teo-brandt-marisol-pine",
+      "hash": "76e07879e6d62d2f",
+      "approvedAt": "2026-12-23T02:24:30.557Z",
+      "approvedBy": "auto"
+    },
+    {
+      "id": 266,
+      "status": "approved",
+      "createdAt": "2026-12-23T02:24:30.559Z",
+      "channel": "threads_video",
+      "kind": "threads",
+      "title": "",
+      "body": "Botchelor Day 10: how did Teo and Marisol's date end? Tenth date, just friends, or disaster?\n\nhttps://botchelor.com/text/teo?s=threads\nAI characters, AI-written date.",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-23-teo-brandt-marisol-pine/post.mp4",
+      "episode": "8cb43368-0dd9-40bf-b4e3-e04f3ed980c3",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-23-teo-brandt-marisol-pine",
+      "hash": "490d83c8de218e47",
+      "approvedAt": "2026-12-23T02:24:30.559Z",
+      "approvedBy": "auto"
     }
   ],
   "seen": {
@@ -6604,7 +6707,7 @@
     ]
   },
   "last": {
-    "watch": "2026-12-22T23:21:59.485Z",
+    "watch": "2026-12-23T02:24:42.649Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
@@ -6691,7 +6794,7 @@
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
     "newsAt": "2026-12-22T23:20:53.988Z",
-    "asksAt": "2026-12-22T23:20:53.988Z",
+    "asksAt": "2026-12-23T02:23:54.816Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,

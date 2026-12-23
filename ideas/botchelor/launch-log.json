@@ -1389,6 +1389,20 @@
       "postUrl": "https://www.threads.com/@botchelor/post/DhO-WbHwHwd",
       "postedAt": "2026-12-22T02:25:23.593Z",
       "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #260 on his phone; link tagged utm_content=threads_video."
+    },
+    {
+      "channel": "TikTok drafts (@botchelorcom)",
+      "url": null,
+      "postUrl": null,
+      "postedAt": "2026-12-23T02:24:56.213Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #262 on his phone; link tagged utm_content=tiktok_inbox."
+    },
+    {
+      "channel": "Bluesky (video)",
+      "url": null,
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n5cjasn7vt2u",
+      "postedAt": "2026-12-23T02:25:23.223Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #263 on his phone; link tagged utm_content=bluesky_video."
     }
   ]
 }
