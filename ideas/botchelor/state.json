@@ -6,7 +6,7 @@
     "summary": "A fun, weekend-buildable concept, but there is no evidence anyone wants a watch-only AI date for their OC or would pay for it, and moderation plus companion-chatbot and contest-law exposure is heavy for a near-zero-overhead owner. The only reachable audience (pro-AI OC roleplayers) is narrow and may skew young or NSFW.",
     "at": "2026-10-13T08:55:27.449Z"
   },
-  "updatedAt": "2026-12-23T00:54:10.874Z",
+  "updatedAt": "2026-12-23T01:09:43.063Z",
   "ownerApproved": true,
   "ownerDecision": {
     "decision": "build",
@@ -150,9 +150,9 @@
     "M4"
   ],
   "funnel": {
-    "at": "2026-12-23T00:54:10.874Z",
+    "at": "2026-12-23T01:09:43.063Z",
     "d7": {
-      "visit": 706,
+      "visit": 707,
       "signup": 0,
       "activate": 2,
       "checkout": 1
@@ -177,7 +177,7 @@
     "referrers7d": [
       {
         "host": "direct",
-        "visitors": 693
+        "visitors": 694
       },
       {
         "host": "websitelaunches.com",
@@ -196,7 +196,7 @@
         "visitors": 2
       }
     ],
-    "burst7d": 350
+    "burst7d": 331
   },
   "growth": {
     "stage": "park",
