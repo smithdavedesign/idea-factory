@@ -1403,6 +1403,27 @@
       "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n5cjasn7vt2u",
       "postedAt": "2026-12-23T02:25:23.223Z",
       "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #263 on his phone; link tagged utm_content=bluesky_video."
+    },
+    {
+      "channel": "X (video)",
+      "url": null,
+      "postUrl": "https://x.com/botchelorLLC/status/2135562421628813341",
+      "postedAt": "2026-12-23T02:25:32.995Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #264 on his phone; link tagged utm_content=x_video."
+    },
+    {
+      "channel": "YouTube Shorts",
+      "url": null,
+      "postUrl": "https://www.youtube.com/shorts/6wiyhgrWyOo",
+      "postedAt": "2026-12-23T02:25:46.103Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #265 on his phone; link tagged utm_content=youtube_shorts."
+    },
+    {
+      "channel": "Threads (video)",
+      "url": null,
+      "postUrl": "https://www.threads.com/@botchelor/post/DhRjRPOhWwl",
+      "postedAt": "2026-12-23T02:26:28.061Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #266 on his phone; link tagged utm_content=threads_video."
     }
   ]
 }

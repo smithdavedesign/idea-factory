@@ -6565,7 +6565,7 @@
     },
     {
       "id": 264,
-      "status": "approved",
+      "status": "posted",
       "createdAt": "2026-12-23T02:24:30.555Z",
       "channel": "x_video",
       "kind": "x",
@@ -6576,11 +6576,21 @@
       "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-23-teo-brandt-marisol-pine",
       "hash": "112b66c5ee00e2ef",
       "approvedAt": "2026-12-23T02:24:30.555Z",
-      "approvedBy": "auto"
+      "approvedBy": "auto",
+      "postedAt": "2026-12-23T02:25:32.995Z",
+      "postUrl": "https://x.com/botchelorLLC/status/2135562421628813341",
+      "thing": "2135562421628813341",
+      "image": {
+        "source": "kit",
+        "kit": "2026-12-23-teo-brandt-marisol-pine",
+        "ok": true,
+        "how": "native video",
+        "at": "2026-12-23T02:25:32.995Z"
+      }
     },
     {
       "id": 265,
-      "status": "approved",
+      "status": "posted",
       "createdAt": "2026-12-23T02:24:30.557Z",
       "channel": "youtube_shorts",
       "kind": "youtube",
@@ -6591,11 +6601,21 @@
       "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-23-teo-brandt-marisol-pine",
       "hash": "76e07879e6d62d2f",
       "approvedAt": "2026-12-23T02:24:30.557Z",
-      "approvedBy": "auto"
+      "approvedBy": "auto",
+      "postedAt": "2026-12-23T02:25:46.103Z",
+      "postUrl": "https://www.youtube.com/shorts/6wiyhgrWyOo",
+      "thing": "6wiyhgrWyOo",
+      "image": {
+        "source": "kit",
+        "kit": "2026-12-23-teo-brandt-marisol-pine",
+        "ok": true,
+        "how": "thumbnail",
+        "at": "2026-12-23T02:25:46.103Z"
+      }
     },
     {
       "id": 266,
-      "status": "approved",
+      "status": "posted",
       "createdAt": "2026-12-23T02:24:30.559Z",
       "channel": "threads_video",
       "kind": "threads",
@@ -6606,7 +6626,17 @@
       "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-23-teo-brandt-marisol-pine",
       "hash": "490d83c8de218e47",
       "approvedAt": "2026-12-23T02:24:30.559Z",
-      "approvedBy": "auto"
+      "approvedBy": "auto",
+      "postedAt": "2026-12-23T02:26:28.061Z",
+      "postUrl": "https://www.threads.com/@botchelor/post/DhRjRPOhWwl",
+      "thing": "18127956437473499",
+      "image": {
+        "source": "kit",
+        "kit": "2026-12-23-teo-brandt-marisol-pine",
+        "ok": true,
+        "how": "native video",
+        "at": "2026-12-23T02:26:28.061Z"
+      }
     }
   ],
   "seen": {
@@ -6773,7 +6803,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-12-22T23:20:53.988Z",
+    "syncAt": "2026-12-23T02:23:54.816Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
