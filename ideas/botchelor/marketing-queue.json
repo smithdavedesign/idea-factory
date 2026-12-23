@@ -6880,7 +6880,13 @@
     "warned:draft x:2026-12-22": true,
     "warned:draft threads:2026-12-22": true,
     "warned:draft taaft_thread:2026-12-22": true,
-    "warned:watch:2026-12-22": true
+    "warned:watch:2026-12-22": true,
+    "warned:draft ai_agents_weekly:2026-12-23": true,
+    "warned:draft mcp:2026-12-23": true,
+    "warned:draft bluesky:2026-12-23": true,
+    "warned:draft discord:2026-12-23": true,
+    "warned:draft x:2026-12-23": true,
+    "warned:draft threads:2026-12-23": true
   },
   "newsHold": {
     "name": "Character.AI",
