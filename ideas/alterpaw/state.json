@@ -6,7 +6,7 @@
     "summary": "Etsy shows people pay $9–$45 for pet wanted posters and cards, but review counts are not sales and ChatGPT does the pet-persona trick free. There is no channel, no named buyer, and the Oct–Dec window would be mostly gone after a test plus a build.",
     "at": "2026-10-13T08:37:03.455Z"
   },
-  "updatedAt": "2026-12-20T15:04:51.135Z",
+  "updatedAt": "2026-12-23T08:30:23.217Z",
   "ownerApproved": true,
   "ownerDecision": {
     "decision": "build",
@@ -147,15 +147,15 @@
     "beacon": "funnel"
   },
   "funnel": {
-    "at": "2026-12-20T15:04:51.135Z",
+    "at": "2026-12-23T08:30:23.217Z",
     "d7": {
-      "visit": 1,
+      "visit": 0,
       "signup": 0,
       "activate": 0,
       "checkout": 0
     },
     "prev7": {
-      "visit": 7,
+      "visit": 8,
       "signup": 0,
       "activate": 0,
       "checkout": 0
@@ -171,11 +171,6 @@
       "activate": true,
       "checkout": false
     },
-    "referrers7d": [
-      {
-        "host": "direct",
-        "visitors": 1
-      }
-    ]
+    "referrers7d": []
   }
 }
