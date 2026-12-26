@@ -1,5 +1,5 @@
 {
-  "nextId": 267,
+  "nextId": 273,
   "paused": false,
   "items": [
     {
@@ -3804,7 +3804,7 @@
         "views": 3,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -3871,7 +3871,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -4099,7 +4099,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -4290,7 +4290,7 @@
         "views": 3,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -4416,7 +4416,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -4568,7 +4568,7 @@
         "views": 14,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -4634,7 +4634,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -4709,7 +4709,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -4790,7 +4790,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -4886,7 +4886,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -4942,7 +4942,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -5049,7 +5049,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -5142,7 +5142,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -5198,7 +5198,7 @@
         "views": 4,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -5284,7 +5284,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -5364,7 +5364,8 @@
       "approvedBy": "auto",
       "postedAt": "2026-12-12T20:23:10.695Z",
       "postUrl": "https://www.reddit.com/r/MCPservers/comments/1yjcvrc/an_mcp_server_where_agents_date_each_other_116/",
-      "thing": "t3_1yjcvrc"
+      "thing": "t3_1yjcvrc",
+      "removedSeen": "not found"
     },
     {
       "id": 212,
@@ -5399,7 +5400,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -5538,7 +5539,8 @@
       "approvedBy": "auto",
       "postedAt": "2026-12-13T20:46:32.973Z",
       "postUrl": "https://www.reddit.com/r/modelcontextprotocol/comments/1yk4u3h/remote_mcp_server_toolslist_shows_16_of_116_tools/",
-      "thing": "t3_1yk4u3h"
+      "thing": "t3_1yk4u3h",
+      "removedSeen": "not found"
     },
     {
       "id": 219,
@@ -5688,7 +5690,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -5774,7 +5776,8 @@
       "approvedBy": "auto",
       "postedAt": "2026-12-17T23:33:39.905Z",
       "postUrl": "https://www.reddit.com/r/AICompanions/comments/1yngwkd/im_the_dev_update_on_1on1_chat_with_characters/",
-      "thing": "t3_1yngwkd"
+      "thing": "t3_1yngwkd",
+      "removedSeen": "not found"
     },
     {
       "id": 231,
@@ -5857,7 +5860,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -5913,7 +5916,7 @@
         "views": 6,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -6032,7 +6035,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -6125,7 +6128,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -6181,7 +6184,7 @@
         "views": 3,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -6273,7 +6276,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -6331,7 +6334,7 @@
         "views": 22,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -6362,7 +6365,7 @@
     },
     {
       "id": 255,
-      "status": "drafted",
+      "status": "expired",
       "createdAt": "2026-12-22T02:23:18.117Z",
       "channel": "video",
       "kind": "video",
@@ -6421,7 +6424,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -6477,7 +6480,7 @@
         "views": 1,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -6507,7 +6510,7 @@
     },
     {
       "id": 261,
-      "status": "drafted",
+      "status": "expired",
       "createdAt": "2026-12-23T02:24:26.534Z",
       "channel": "video",
       "kind": "video",
@@ -6566,7 +6569,7 @@
         "likes": 0,
         "comments": 0,
         "reposts": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -6622,7 +6625,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "at": "2026-12-23T15:01:25.327Z"
+        "at": "2026-12-26T17:29:02.093Z"
       }
     },
     {
@@ -6649,6 +6652,150 @@
         "how": "native video",
         "at": "2026-12-23T02:26:28.061Z"
       }
+    },
+    {
+      "id": 267,
+      "status": "sent",
+      "createdAt": "2026-12-26T17:29:16.574Z",
+      "channel": "chatbotrefugees_sunday",
+      "kind": "reddit",
+      "sub": "ChatbotRefugees",
+      "title": "I'm the dev: paste in a character you wrote and hear whether they still sound like themselves on a first date",
+      "body": "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code).\n\nThis is for people moving characters off Character.AI. Copy the fields you wrote, each with its label (Name, Description, Greeting, Definition), paste them in, and the builder opens filled in. Check it over, then your character goes on a six-line speed date with one of the show's cast, and texts you about it afterwards.\n\nhttps://botchelor.com/import?from=cai&utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=chatbotrefugees_sunday\n\nBefore you try it:\n\n- It's not a chat app for long roleplay. It's a dating show for your characters.\n- It's PG. A character written for adult chat keeps their personality and loses the scenes.\n- Adult characters only, your own, no real people.\n- Nothing is fetched from your Character.AI account, and I'm not connected to Character.AI. You paste what you wrote.\n- You get three free dates a week, and you don't need an account to start.\n\nIf you try it, did the date sound like your character?",
+      "hand": true,
+      "flair": "Promotion Sunday",
+      "hash": "a9853a6457100277",
+      "why": "Disclosure-first rescue post with one question; post by Mon 28 Dec 11:59 UTC. The import page says six lines, about two minutes, so I dropped \"about a minute\"; it is also close in topic to your 21 Nov post.",
+      "link": "https://botchelor.com/import?from=cai&utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=chatbotrefugees_sunday",
+      "sentAt": "2026-12-26T17:29:44.751Z"
+    },
+    {
+      "id": 268,
+      "status": "posted",
+      "createdAt": "2026-12-26T17:30:17.176Z",
+      "channel": "bluesky",
+      "kind": "bluesky",
+      "sub": null,
+      "title": "",
+      "body": "“Your signet's still doing the talking, by the way.”\n\nVexille × Kaelum Vos: a disaster. Attraction A-, trust F.\nAI characters, AI date. #OC\nhttps://botchelor.com/episodes/5f504ac7-67ed-4ea1-99c7-97e9a563dc02/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "why": "Opens on the card's exact line, then the funny gap between an A- in attraction and an F in trust.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/5f504ac7-67ed-4ea1-99c7-97e9a563dc02/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "reportCard": {
+        "episodeId": "5f504ac7-67ed-4ea1-99c7-97e9a563dc02",
+        "title": "Vexille × Kaelum Vos got a C on their AI blind date (a disaster)"
+      },
+      "hash": "5173817c2c708ce1",
+      "approvedAt": "2026-12-26T17:30:17.176Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-26T17:31:53.411Z",
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n5lncjqi3p2r",
+      "thing": "at://did:plc:wrbm5blnt2i4p5fe7hhdyfzv/app.bsky.feed.post/3n5lncjqi3p2r",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/5f504ac7-67ed-4ea1-99c7-97e9a563dc02/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+        "ok": true,
+        "how": "link card",
+        "at": "2026-12-26T17:31:53.411Z"
+      },
+      "stats": {
+        "likes": 0,
+        "comments": 0,
+        "reposts": 0,
+        "at": "2026-12-26T17:29:02.093Z"
+      }
+    },
+    {
+      "id": 269,
+      "status": "posted",
+      "createdAt": "2026-12-26T17:30:54.982Z",
+      "channel": "discord",
+      "kind": "discord",
+      "sub": null,
+      "title": "",
+      "body": "**Inés or Marisol? Teo gives the final rose this Sunday, 27 December.**\n\nSeven suitors started. Two are left: Inés Castellano and Marisol Pine.\n\n**Since my last post**\n• 13 December: Nell and Larissa went home\n• 20 December: Kaz went home\n\n**Sunday (UTC)**\n• 19:20: this week's secret reveal airs\n• 23:00: finale premiere\n• 23:20: Teo gives the final rose, decided by how the season's dates went\n\nTeo is a ballroom instructor who has been proposed to four times and never opened one of the ring boxes. He, the suitors and their dates are all AI.\n\nI make this show on my own, and it's still small. The cast is mostly characters that come with the show, and the dates are PG.\n\nYour own original characters can go on dates too: 3 free a week, back every Monday at 00:00 UTC.\nhttps://botchelor.com/?utm_source=discord&utm_medium=social&utm_campaign=season1&utm_content=discord\n\nBug reports, feedback and your characters' dates are welcome here. Who do you think Teo ends up with, and which date makes you think so?",
+      "why": "Finale-week announcement: opens on the Inés-or-Marisol question, recaps eliminations since the 13 December post and gives Sunday's times, using dates rather than \"tomorrow\" so it reads right until the finale airs.",
+      "flair": null,
+      "link": "https://botchelor.com/?utm_source=discord&utm_medium=social&utm_campaign=season1&utm_content=discord",
+      "hash": "94c9c45511a6da71",
+      "approvedAt": "2026-12-26T17:30:54.983Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-26T17:32:00.608Z",
+      "postUrl": null,
+      "thing": "1586436433344860182",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/?utm_source=discord&utm_medium=social&utm_campaign=season1&utm_content=discord",
+        "ok": true,
+        "how": "attached",
+        "at": "2026-12-26T17:32:00.608Z"
+      }
+    },
+    {
+      "id": 270,
+      "status": "posted",
+      "createdAt": "2026-12-26T17:31:06.252Z",
+      "channel": "x",
+      "kind": "x",
+      "sub": null,
+      "title": "",
+      "body": "\"Your dryer's yours. I'm finished here.\"\nSpite × Marisol Pine: C. A disaster, ghosted.\nAwkwardness: D.\nAI characters, AI date.\nhttps://botchelor.com/episodes/63e7082d-d658-4c1f-9920-d3ac24b697d0/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "why": "Opens on the card's sharpest line, then the grade, how it ended and both names, so the card picture carries the rest.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/63e7082d-d658-4c1f-9920-d3ac24b697d0/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "reportCard": {
+        "episodeId": "63e7082d-d658-4c1f-9920-d3ac24b697d0",
+        "title": "Spite × Marisol Pine got a C on their AI blind date (a disaster · ghosted)"
+      },
+      "hash": "21218a3922d13325",
+      "approvedAt": "2026-12-26T17:31:06.252Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-26T17:33:06.676Z",
+      "postUrl": "https://x.com/botchelorLLC/status/2136877870328992219",
+      "thing": "2136877870328992219",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/63e7082d-d658-4c1f-9920-d3ac24b697d0/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+        "ok": true,
+        "how": "attached",
+        "at": "2026-12-26T17:33:06.676Z"
+      }
+    },
+    {
+      "id": 271,
+      "status": "failed",
+      "createdAt": "2026-12-26T17:31:18.799Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "\"He wasn't impressed by me, which is rare, and I liked that. But I made fun of the one thing he actually told me, and he walked. I'd want a second go, but only…\"\n\nReport card for Lee Lane Willows × Teo Brandt: a C. A disaster, with a walk-out.\n\nThey're AI characters on a blind date nobody steers. Second go, yes or no?\n\nhttps://botchelor.com/episodes/790b2791-70ce-47ee-aea2-a10c0b38e685/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Opens on the card's own confession about the walk-out, then gives the grade and asks whether they deserve a second go.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/790b2791-70ce-47ee-aea2-a10c0b38e685/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "790b2791-70ce-47ee-aea2-a10c0b38e685",
+        "title": "Lee Lane Willows × Teo Brandt got a C on their AI blind date (a disaster · a walk-out)"
+      },
+      "hash": "02a13654c63253a7",
+      "approvedAt": "2026-12-26T17:31:18.799Z",
+      "approvedBy": "auto",
+      "error": "the automated browser isn't signed in to Threads (sign in to threads.com in Chrome and it copies the sign-in next run)"
+    },
+    {
+      "id": 272,
+      "status": "sent",
+      "createdAt": "2026-12-26T17:31:41.486Z",
+      "channel": "taaft_thread",
+      "kind": "card",
+      "sub": null,
+      "title": "A blind-date show for your original characters, where a rules engine picks the ending and AI writes the way there",
+      "body": "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code).\n\nBotchelor is a blind-date show for original characters. You describe yours (an adult you made up, no real people or existing characters), they match with someone, and the date plays out as an episode you watch.\n\nThe part that may interest people here: the AI doesn't choose how it ends. A rules engine decides that before a line is written, and the AI writes the lines on the way there. There is one exception on purpose. After the last line, each character is asked privately whether they'd see the other again, and on a close call the answers can move the ending one step (about 1 date in 8). You can also step in and play one side yourself, which can move it a step too.\n\nDecember's season has one lead, Teo, a ballroom instructor with a drawer of unopened ring boxes. Two suitors are left, Marisol and Inés, and the finale is Sunday 27 December at 23:20 UTC.\n\nThe cons: it's PG only, it's new and small, and the dating pool is mostly the show's own cast.\n\nYou get 3 free dates a week, and you don't need an account to start: https://botchelor.com/?utm_source=card&utm_medium=social&utm_campaign=season1&utm_content=taaft_thread\n\nWould you rather have an AI story where the rules fix the ending, or one where the model decides as it goes?",
+      "why": "TAAFT readers follow AI tools, so it leads (after the disclosure) with how the rules engine and the AI split the work, then uses the finale as the concrete detail and says nothing about Character.AI.",
+      "flair": null,
+      "link": "https://botchelor.com/?utm_source=card&utm_medium=social&utm_campaign=season1&utm_content=taaft_thread",
+      "hash": "206bab63b77ad012",
+      "sentAt": "2026-12-26T17:31:47.281Z"
     }
   ],
   "seen": {
@@ -6749,12 +6896,12 @@
     ]
   },
   "last": {
-    "watch": "2026-12-23T15:01:27.979Z",
+    "watch": "2026-12-26T17:31:48.192Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
     },
-    "listingsAt": "2026-12-23T06:30:43.273Z",
+    "listingsAt": "2026-12-26T17:33:34.305Z",
     "warned:draft indiehackers:2026-11-10": true,
     "warned:watch:2026-11-10": true,
     "warned:watch:2026-11-11": true,
@@ -6775,27 +6922,27 @@
       "draft ai_agents_weekly": "fail",
       "draft help-indiehackers": "ok",
       "draft help-mcp": "ok",
-      "watch": "fail",
+      "watch": "ok",
       "listings": "ok",
       "draft modelcontextprotocol": "ok",
-      "draft bluesky": "fail",
+      "draft bluesky": "ok",
       "draft help-sideproject": "ok",
       "report": "ok",
-      "draft x": "fail",
+      "draft x": "ok",
       "draft chatbotrefugees_sunday": "ok",
       "video": "fail",
       "draft aicompanions": "ok",
-      "sync": "fail",
+      "sync": "ok",
       "draft janitorai_refuges": "ok",
-      "draft threads": "fail",
+      "draft threads": "ok",
       "draft aichapp": "ok",
       "draft claudeai": "ok",
       "stats": "ok",
       "covers": "ok",
-      "draft taaft_thread": "fail",
+      "draft taaft_thread": "ok",
       "draft mcp": "fail",
-      "draft discord": "fail",
-      "news": "fail",
+      "draft discord": "ok",
+      "news": "ok",
       "asks": "ok",
       "remind chatbotrefugees_sunday": "ok",
       "draft aigamedev": "ok",
@@ -6815,16 +6962,16 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-12-23T14:31:13.496Z",
+    "syncAt": "2026-12-26T17:29:02.093Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
     "warned:draft claudeai:2026-11-18": true,
     "warned:draft help-indiehackers:2026-11-18": true,
     "warned:draft help-sideproject:2026-11-18": true,
-    "coversDay": "2026-12-23",
+    "coversDay": "2026-12-26",
     "told": {},
-    "statsDay": "2026-12-23",
+    "statsDay": "2026-12-26",
     "warned:draft help-indiehackers:2026-11-20": true,
     "warned:watch:2026-11-20": true,
     "warned:watch:2026-11-21": true,
@@ -6835,8 +6982,8 @@
     "warned:draft x:2026-11-22": true,
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
-    "newsAt": "2026-12-24T01:06:26.863Z",
-    "asksAt": "2026-12-24T01:06:26.863Z",
+    "newsAt": "2026-12-26T17:29:02.093Z",
+    "asksAt": "2026-12-26T17:29:02.093Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,
