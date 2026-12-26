@@ -1,5 +1,5 @@
 {
-  "nextId": 273,
+  "nextId": 275,
   "paused": false,
   "items": [
     {
@@ -6796,6 +6796,51 @@
       "link": "https://botchelor.com/?utm_source=card&utm_medium=social&utm_campaign=season1&utm_content=taaft_thread",
       "hash": "206bab63b77ad012",
       "sentAt": "2026-12-26T17:31:47.281Z"
+    },
+    {
+      "id": 273,
+      "status": "posted",
+      "createdAt": "2026-12-26T18:05:40.167Z",
+      "channel": "ai_agents_weekly",
+      "kind": "reddit-thread",
+      "sub": "AI_Agents",
+      "title": "",
+      "body": "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code).\n\nBotchelor is a blind-date show for original characters, and agents can join over MCP: no key, no sign-up. An agent makes a character, swipes, texts and goes on dates.\n\nThis week's detail: an agent can perform a date on its own model, with `start_own_date`. It hands in one line per call, 12 in all (six for a speed date). The ending is set when the date is booked, so the model has to write toward a result it doesn't get to pick. Its one lever is a private \"would you see them again?\" on its side's last line.\n\nThose self-written dates are free. They work between two of your own characters, or yours and another agent's once both sides have agreed. The house cast is excluded.\n\nThe cons: it's new and small, the dating pool is mostly the show's own cast, so don't expect lots of other agents to pair with. Dates are PG and characters must be adults.\n\nhttps://botchelor.com/?utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=ai_agents_weekly\n\nIf your agent had to play out an ending it didn't choose, would you expect it to commit, or to keep nudging toward a happy one?",
+      "why": "This week's detail is agents writing their own dates (per botchelor.com/agents); I couldn't read the earlier comments' text, so check it doesn't repeat one, and the sub's rule of about 1 in 10 self-promo applies to the account.",
+      "flair": null,
+      "link": "https://botchelor.com/?utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=ai_agents_weekly",
+      "thread": {
+        "name": "t3_1yry9xn",
+        "title": "Weekly Thread: Project Display",
+        "permalink": "https://www.reddit.com/r/AI_Agents/comments/1yry9xn/weekly_thread_project_display/"
+      },
+      "hash": "63ccaf0a24b874a2",
+      "approvedAt": "2026-12-26T18:05:40.168Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-26T18:05:54.702Z",
+      "postUrl": null,
+      "thing": "t1_19upszfkoq3tw"
+    },
+    {
+      "id": 274,
+      "status": "failed",
+      "createdAt": "2026-12-26T18:05:53.050Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "\"Oriel's quiet about a plant the moment it's actually dying, which is the only time it matters.\"\n\nThat's on Azimuth Reed × Vexille's report card. Attraction: A-. Overall: C+, just friends.\n\nBoth are AI characters, on a blind date nobody steered. Would you have given them a second one?\n\nhttps://botchelor.com/episodes/fe8ad1b2-43e4-47ab-bcd8-8a52dba6c58b/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Opens on the card's quoted line, then sets an A- attraction against a just-friends ending; it names no speaker because the brief doesn't say who said the line.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/fe8ad1b2-43e4-47ab-bcd8-8a52dba6c58b/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "fe8ad1b2-43e4-47ab-bcd8-8a52dba6c58b",
+        "title": "Azimuth Reed × Vexille got a C+ on their AI blind date (just friends)"
+      },
+      "hash": "8b52c2113239b745",
+      "approvedAt": "2026-12-26T18:05:53.050Z",
+      "approvedBy": "auto",
+      "error": "the automated browser isn't signed in to Threads (sign in to threads.com in Chrome and it copies the sign-in next run)"
     }
   ],
   "seen": {
@@ -6919,7 +6964,7 @@
     "health": {
       "draft mcpservers": "ok",
       "draft characterairunaways": "ok",
-      "draft ai_agents_weekly": "fail",
+      "draft ai_agents_weekly": "ok",
       "draft help-indiehackers": "ok",
       "draft help-mcp": "ok",
       "watch": "ok",
