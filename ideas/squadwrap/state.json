@@ -7,7 +7,7 @@
     "at": "2026-10-13T06:29:40.990Z",
     "notionAt": "2026-10-13T06:29:42.454Z"
   },
-  "updatedAt": "2026-12-27T23:29:12.640Z",
+  "updatedAt": "2026-12-27T23:45:32.223Z",
   "ownerApproved": true,
   "ownerDecision": {
     "decision": "build",
@@ -35,8 +35,8 @@
         "id": "deployed",
         "owner": "agent",
         "label": "Live on a free tier",
-        "done": true,
-        "evidence": "https://squadwrap.vercel.app"
+        "done": false,
+        "evidence": "no live URL answered yet (Vercel project via the credential broker)"
       },
       {
         "id": "legal",
@@ -50,7 +50,7 @@
         "owner": "agent",
         "label": "Launch-ready: SEO basics, share image, sitemap, privacy and terms live",
         "done": false,
-        "evidence": "1/9 launch checks · missing: Home page answers, Page title, Meta description, Social share image (og:image), robots.txt, sitemap.xml, Privacy page, Terms page"
+        "evidence": "checked once it's live (the go-live build adds what's missing)"
       },
       {
         "id": "price",
@@ -89,15 +89,15 @@
       }
     ],
     "next": {
-      "id": "legal",
-      "label": "Privacy policy and terms pages",
+      "id": "deployed",
+      "label": "Live on a free tier",
       "owner": "agent"
     },
-    "done": 4,
+    "done": 3,
     "total": 10,
     "buyer": "The person who runs a 4–12 person friend/roommate/club group chat (ages ~20–35) and posts year-in-review content in December; first reached through David's own group chats and r/roommates-style communities",
     "price": "$6 once",
-    "updatedAt": "2026-12-27T23:29:12.640Z"
+    "updatedAt": "2026-12-27T23:45:32.223Z"
   },
   "revenue": {
     "mrr": 0,

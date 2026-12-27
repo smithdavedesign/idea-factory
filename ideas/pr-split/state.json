@@ -7,7 +7,7 @@
     "at": "2026-10-10T19:04:52.289Z",
     "notionAt": "2026-10-10T19:06:17.271Z"
   },
-  "updatedAt": "2026-12-27T23:29:12.640Z",
+  "updatedAt": "2026-12-27T23:45:32.223Z",
   "ownerDecision": {
     "decision": "build",
     "at": "2026-10-11T19:43:35.618Z",
@@ -39,8 +39,8 @@
         "id": "deployed",
         "owner": "agent",
         "label": "Live on a free tier",
-        "done": true,
-        "evidence": "https://pr-split.vercel.app"
+        "done": false,
+        "evidence": "no live URL answered yet (Vercel project via the credential broker)"
       },
       {
         "id": "legal",
@@ -54,7 +54,7 @@
         "owner": "agent",
         "label": "Launch-ready: SEO basics, share image, sitemap, privacy and terms live",
         "done": false,
-        "evidence": "1/9 launch checks · missing: Home page answers, Page title, Meta description, Social share image (og:image), robots.txt, sitemap.xml, Privacy page, Terms page"
+        "evidence": "checked once it's live (the go-live build adds what's missing)"
       },
       {
         "id": "price",
@@ -93,15 +93,15 @@
       }
     ],
     "next": {
-      "id": "legal",
-      "label": "Privacy policy and terms pages",
+      "id": "deployed",
+      "label": "Live on a free tier",
       "owner": "agent"
     },
-    "done": 4,
+    "done": 3,
     "total": 10,
     "buyer": "A senior developer or tech lead (2-20 person team) who reviews or ships 20+ file AI-generated branches weekly and pays for their own dev tools (Cursor/Copilot/Claude); reachable as people who post about giant AI PRs on Hacker News, r/ClaudeAI and dev.to",
     "price": "$9 once",
-    "updatedAt": "2026-12-27T23:29:12.640Z"
+    "updatedAt": "2026-12-27T23:45:32.223Z"
   },
   "build": {
     "milestone": "GOLIVE",

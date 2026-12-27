@@ -6,7 +6,7 @@
     "summary": "A fun summons-and-jury twist on AI-judge apps, but there is zero evidence anyone pays for a joke verdict and the flow is copyable in a weekend. If it's worth anything, it's a Court mode inside tiebreak, not its own product.",
     "at": "2026-10-13T08:00:55.104Z"
   },
-  "updatedAt": "2026-12-27T23:29:12.640Z",
+  "updatedAt": "2026-12-27T23:45:32.223Z",
   "ownerApproved": true,
   "ownerDecision": {
     "decision": "build",
@@ -34,8 +34,8 @@
         "id": "deployed",
         "owner": "agent",
         "label": "Live on a free tier",
-        "done": true,
-        "evidence": "https://pettycourt.1426davejobs.workers.dev"
+        "done": false,
+        "evidence": "no live URL answered yet (Vercel project via the credential broker)"
       },
       {
         "id": "legal",
@@ -49,7 +49,7 @@
         "owner": "agent",
         "label": "Launch-ready: SEO basics, share image, sitemap, privacy and terms live",
         "done": false,
-        "evidence": "1/9 launch checks · missing: Home page answers, Page title, Meta description, Social share image (og:image), robots.txt, sitemap.xml, Privacy page, Terms page"
+        "evidence": "checked once it's live (the go-live build adds what's missing)"
       },
       {
         "id": "price",
@@ -88,15 +88,15 @@
       }
     ],
     "next": {
-      "id": "legal",
-      "label": "Privacy policy and terms pages",
+      "id": "deployed",
+      "label": "Live on a free tier",
       "owner": "agent"
     },
-    "done": 4,
+    "done": 3,
     "total": 10,
     "buyer": "The plaintiff: an 18-35 year old in a group chat of 3-10 friends, a couple or a roommate house, mid-dispute, paying on impulse from a personal card. Findable only through the places where people post petty disputes, not by email.",
     "price": "$3 once",
-    "updatedAt": "2026-12-27T23:29:12.640Z"
+    "updatedAt": "2026-12-27T23:45:32.223Z"
   },
   "revenue": {
     "mrr": 0,
