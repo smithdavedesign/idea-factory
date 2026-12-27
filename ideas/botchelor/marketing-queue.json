@@ -1,5 +1,5 @@
 {
-  "nextId": 285,
+  "nextId": 286,
   "paused": false,
   "items": [
     {
@@ -7086,6 +7086,27 @@
       "approvedAt": "2026-12-27T16:23:40.643Z",
       "approvedBy": "auto",
       "error": "the automated browser isn't signed in to Threads (sign in to threads.com in Chrome and it copies the sign-in next run)"
+    },
+    {
+      "id": 285,
+      "status": "failed",
+      "createdAt": "2026-12-27T16:55:29.871Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "Would you trust your date with a watering can?\n\nSuzy: \"Straight answer: yes, and you can trust me with a can.\"\n\nB+ and a third date. Inés Castellano came away \"smitten\". Chemistry A, Trust A, Attraction only C+.\n\nBoth are AI characters, on a blind date nobody steered.\n\nhttps://botchelor.com/episodes/4a6a66cd-2dde-41ee-ae2f-259bc9766089/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Opens on the watering-can question, answers it with Suzy's exact line, then gives the verdict, including the weak C+.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/4a6a66cd-2dde-41ee-ae2f-259bc9766089/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "4a6a66cd-2dde-41ee-ae2f-259bc9766089",
+        "title": "Suzy × Inés Castellano got a B+ on their AI blind date (a third date)"
+      },
+      "hash": "1cccac39864d5b46",
+      "approvedAt": "2026-12-27T16:55:29.871Z",
+      "approvedBy": "auto",
+      "error": "the automated browser isn't signed in to Threads (sign in to threads.com in Chrome and it copies the sign-in next run)"
     }
   ],
   "seen": {
@@ -7182,16 +7203,22 @@
     },
     "asks": [
       "t3_1ya0r2i",
-      "t3_1yoohc7"
+      "t3_1yoohc7",
+      "t3_1yuaonw",
+      "t3_1ytenne",
+      "t3_1yuwenr",
+      "t3_1yq89xf",
+      "t3_1yuepb5",
+      "t3_1yrv6w3"
     ]
   },
   "last": {
-    "watch": "2026-12-27T14:20:28.720Z",
+    "watch": "2026-12-27T17:26:04.502Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
     },
-    "listingsAt": "2026-12-26T17:33:34.305Z",
+    "listingsAt": "2026-12-27T17:57:17.542Z",
     "warned:draft indiehackers:2026-11-10": true,
     "warned:watch:2026-11-10": true,
     "warned:watch:2026-11-11": true,
@@ -7212,7 +7239,7 @@
       "draft ai_agents_weekly": "ok",
       "draft help-indiehackers": "ok",
       "draft help-mcp": "ok",
-      "watch": "ok",
+      "watch": "fail",
       "listings": "ok",
       "draft modelcontextprotocol": "ok",
       "draft bluesky": "ok",
@@ -7252,7 +7279,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-12-27T13:47:19.476Z",
+    "syncAt": "2026-12-27T19:57:34.419Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
@@ -7272,8 +7299,8 @@
     "warned:draft x:2026-11-22": true,
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
-    "newsAt": "2026-12-27T13:47:19.476Z",
-    "asksAt": "2026-12-27T16:20:30.183Z",
+    "newsAt": "2026-12-27T19:57:34.419Z",
+    "asksAt": "2026-12-27T19:27:18.029Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,
@@ -7281,7 +7308,7 @@
     "warned:asks:2026-11-30": true,
     "warned:watch:2026-12-09": true,
     "warned:news:2026-12-12": true,
-    "askWatchAt": "2026-12-20T17:00:48.878Z",
+    "askWatchAt": "2026-12-27T17:26:00.257Z",
     "warned:ask-watch:2026-12-12": true,
     "warned:sync:2026-12-12": true,
     "warned:watch:2026-12-12": true,
@@ -7329,7 +7356,9 @@
     "warned:news:2026-12-23": true,
     "warned:sync:2026-12-23": true,
     "warned:video:2026-12-23": true,
-    "warned:sync:2026-12-26": true
+    "warned:sync:2026-12-26": true,
+    "warned:ask-watch:2026-12-27": true,
+    "warned:watch:2026-12-27": true
   },
   "newsHold": {
     "name": "Character.AI",
