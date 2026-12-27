@@ -1487,6 +1487,27 @@
       "postUrl": "https://www.threads.com/@botchelor/post/Dhb0eDXRWCu",
       "postedAt": "2026-12-27T02:09:12.897Z",
       "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #280 on his phone; link tagged utm_content=threads_video."
+    },
+    {
+      "channel": "r/mcp",
+      "url": "https://www.reddit.com/r/mcp/",
+      "postUrl": "https://www.reddit.com/r/mcp/comments/1yuwa4i/botchelor_mcp_update_default_toolslist_went_from/",
+      "postedAt": "2026-12-27T16:23:43.054Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #281 on his phone; flair \"showcase\"; link tagged utm_content=mcp."
+    },
+    {
+      "channel": "Bluesky",
+      "url": null,
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n5nzxuck2x2t",
+      "postedAt": "2026-12-27T16:23:53.563Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #282 on his phone; link tagged utm_content=bluesky."
+    },
+    {
+      "channel": "X",
+      "url": null,
+      "postUrl": "https://x.com/botchelorLLC/status/2137223043978235924",
+      "postedAt": "2026-12-27T16:24:31.625Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #283 on his phone; link tagged utm_content=x."
     }
   ]
 }
