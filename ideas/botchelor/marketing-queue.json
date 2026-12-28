@@ -7340,7 +7340,7 @@
       "draft ai_agents_weekly": "ok",
       "draft help-indiehackers": "ok",
       "draft help-mcp": "ok",
-      "watch": "ok",
+      "watch": "fail",
       "listings": "ok",
       "draft modelcontextprotocol": "ok",
       "draft bluesky": "ok",
@@ -7461,7 +7461,8 @@
     "warned:ask-watch:2026-12-27": true,
     "warned:watch:2026-12-27": true,
     "warned:news:2026-12-27": true,
-    "warned:sync:2026-12-27": true
+    "warned:sync:2026-12-27": true,
+    "warned:watch:2026-12-28": true
   },
   "newsHold": {
     "name": "Character.AI",
