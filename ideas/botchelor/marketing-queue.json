@@ -1,5 +1,5 @@
 {
-  "nextId": 286,
+  "nextId": 292,
   "paused": false,
   "items": [
     {
@@ -7107,6 +7107,107 @@
       "approvedAt": "2026-12-27T16:55:29.871Z",
       "approvedBy": "auto",
       "error": "the automated browser isn't signed in to Threads (sign in to threads.com in Chrome and it copies the sign-in next run)"
+    },
+    {
+      "id": 286,
+      "status": "drafted",
+      "createdAt": "2026-12-28T02:08:48.996Z",
+      "channel": "video",
+      "kind": "video",
+      "title": "",
+      "body": "This week on Botchelor: 6 dates (Dec 21 to 27)\n\nHow do you think they ended? 👀\n\nTeo × Inés\nTeo × Inés\nTeo × Marisol\nTeo × Marisol\nTeo × Inés\nTeo × Marisol\n\nThe whole week: botchelor.com/week/2026-12-21?s=tiktok\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #weeklyrecap",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-27-zz-cut-week-2026-12-21/post.mp4",
+      "episode": "eeb698e1-4cfa-471c-ae48-900dba7c1111",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-27-zz-cut-week-2026-12-21",
+      "cut": "week-2026-12-21",
+      "hash": "5fb4da9895fd4dac",
+      "sentAt": "2026-12-28T02:08:53.570Z",
+      "error": "couldn't reach David: whatsapp: hatsApp with: openclaw channels login --channel whatsapp --account default.. The outcome may be partial; inspect the operation's status and the target before retrying. No local fallback was attempted.; slack: or team:<team-id>:user:<user-id> until a workspace install is authenticated. The outcome may be partial; inspect the operation's status and the target before retrying. No local fallback was attempted."
+    },
+    {
+      "id": 287,
+      "status": "failed",
+      "createdAt": "2026-12-28T02:08:53.573Z",
+      "channel": "tiktok_inbox",
+      "kind": "tiktok-inbox",
+      "title": "",
+      "body": "This week on Botchelor: 6 dates (Dec 21 to 27)\n\nHow do you think they ended? 👀\n\nTeo × Inés\nTeo × Inés\nTeo × Marisol\nTeo × Marisol\nTeo × Inés\nTeo × Marisol\n\nVote, text the cast, or watch the whole date: botchelor.com\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #weeklyrecap",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-27-zz-cut-week-2026-12-21/post.mp4",
+      "episode": "eeb698e1-4cfa-471c-ae48-900dba7c1111",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-27-zz-cut-week-2026-12-21",
+      "cut": "week-2026-12-21",
+      "hash": "4e70012ff3a4b390",
+      "approvedAt": "2026-12-28T02:08:53.573Z",
+      "approvedBy": "auto",
+      "error": "fetch failed"
+    },
+    {
+      "id": 288,
+      "status": "failed",
+      "createdAt": "2026-12-28T02:08:53.575Z",
+      "channel": "bluesky_video",
+      "kind": "bluesky",
+      "title": "",
+      "body": "This week on Botchelor: 6 dates (Dec 21 to 27)\n\nhttps://botchelor.com/week/2026-12-21?s=bluesky\nAI characters, AI-written date.",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-27-zz-cut-week-2026-12-21/post.mp4",
+      "episode": "eeb698e1-4cfa-471c-ae48-900dba7c1111",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-27-zz-cut-week-2026-12-21",
+      "cut": "week-2026-12-21",
+      "hash": "2dfc35e76af46ae2",
+      "approvedAt": "2026-12-28T02:08:53.575Z",
+      "approvedBy": "auto",
+      "error": "fetch failed"
+    },
+    {
+      "id": 289,
+      "status": "failed",
+      "createdAt": "2026-12-28T02:08:53.578Z",
+      "channel": "x_video",
+      "kind": "x",
+      "title": "",
+      "body": "This week on Botchelor: 6 dates (Dec 21 to 27)\n\nAI characters, AI-written date. The whole date: link in bio.",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-27-zz-cut-week-2026-12-21/post.mp4",
+      "episode": "eeb698e1-4cfa-471c-ae48-900dba7c1111",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-27-zz-cut-week-2026-12-21",
+      "cut": "week-2026-12-21",
+      "hash": "8396363b4eccb597",
+      "approvedAt": "2026-12-28T02:08:53.578Z",
+      "approvedBy": "auto",
+      "error": "fetch failed"
+    },
+    {
+      "id": 290,
+      "status": "failed",
+      "createdAt": "2026-12-28T02:08:53.579Z",
+      "channel": "youtube_shorts",
+      "kind": "youtube",
+      "title": "This week on Botchelor: 6 dates (Dec 21 to 27) #Shorts",
+      "body": "This week on Botchelor: 6 dates (Dec 21 to 27)\n\nHow do you think they ended? 👀\n\nTeo × Inés\nTeo × Inés\nTeo × Marisol\nTeo × Marisol\nTeo × Inés\nTeo × Marisol\n\nThe whole week: botchelor.com/week/2026-12-21?s=youtube\nEvery character is AI, and every date is AI-generated fiction.\n\n#botchelor #aicharacters #datingshow #realitytv #originalcharacter #weeklyrecap",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-27-zz-cut-week-2026-12-21/post.mp4",
+      "episode": "eeb698e1-4cfa-471c-ae48-900dba7c1111",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-27-zz-cut-week-2026-12-21",
+      "cut": "week-2026-12-21",
+      "hash": "409ec3c14082fbf8",
+      "approvedAt": "2026-12-28T02:08:53.579Z",
+      "approvedBy": "auto",
+      "error": "fetch failed"
+    },
+    {
+      "id": 291,
+      "status": "failed",
+      "createdAt": "2026-12-28T02:08:53.581Z",
+      "channel": "threads_video",
+      "kind": "threads",
+      "title": "",
+      "body": "This week on Botchelor: 6 dates (Dec 21 to 27)\n\nhttps://botchelor.com/week/2026-12-21?s=threads\nAI characters, AI-written date.",
+      "media": "/Users/davidsmith/BotchelorClips/posts/2026-12-27-zz-cut-week-2026-12-21/post.mp4",
+      "episode": "eeb698e1-4cfa-471c-ae48-900dba7c1111",
+      "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-27-zz-cut-week-2026-12-21",
+      "cut": "week-2026-12-21",
+      "hash": "69be5b3b87b82d57",
+      "approvedAt": "2026-12-28T02:08:53.581Z",
+      "approvedBy": "auto",
+      "error": "fetch failed"
     }
   ],
   "seen": {
@@ -7213,7 +7314,7 @@
     ]
   },
   "last": {
-    "watch": "2026-12-28T00:08:46.931Z",
+    "watch": "2026-12-28T03:46:08.439Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
@@ -7259,7 +7360,7 @@
       "draft taaft_thread": "ok",
       "draft mcp": "ok",
       "draft discord": "ok",
-      "news": "ok",
+      "news": "fail",
       "asks": "ok",
       "remind chatbotrefugees_sunday": "ok",
       "draft aigamedev": "ok",
@@ -7279,7 +7380,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-12-27T23:08:28.030Z",
+    "syncAt": "2026-12-28T03:13:20.386Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
@@ -7299,8 +7400,8 @@
     "warned:draft x:2026-11-22": true,
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
-    "newsAt": "2026-12-27T19:57:34.419Z",
-    "asksAt": "2026-12-27T22:38:27.777Z",
+    "newsAt": "2026-12-28T02:08:48.996Z",
+    "asksAt": "2026-12-28T04:46:08.752Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,
@@ -7358,7 +7459,9 @@
     "warned:video:2026-12-23": true,
     "warned:sync:2026-12-26": true,
     "warned:ask-watch:2026-12-27": true,
-    "warned:watch:2026-12-27": true
+    "warned:watch:2026-12-27": true,
+    "warned:news:2026-12-27": true,
+    "warned:sync:2026-12-27": true
   },
   "newsHold": {
     "name": "Character.AI",
