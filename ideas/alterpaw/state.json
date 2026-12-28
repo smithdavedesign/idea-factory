@@ -6,7 +6,7 @@
     "summary": "Etsy shows people pay $9–$45 for pet wanted posters and cards, but review counts are not sales and ChatGPT does the pet-persona trick free. There is no channel, no named buyer, and the Oct–Dec window would be mostly gone after a test plus a build.",
     "at": "2026-10-13T08:37:03.455Z"
   },
-  "updatedAt": "2026-12-27T01:15:18.646Z",
+  "updatedAt": "2026-12-28T01:35:27.475Z",
   "ownerApproved": true,
   "ownerDecision": {
     "decision": "build",
@@ -41,15 +41,15 @@
         "id": "legal",
         "owner": "agent",
         "label": "Privacy policy and terms pages",
-        "done": true,
-        "evidence": "live on the site"
+        "done": false,
+        "evidence": "not checked yet"
       },
       {
         "id": "launchReady",
         "owner": "agent",
         "label": "Launch-ready: SEO basics, share image, sitemap, privacy and terms live",
-        "done": true,
-        "evidence": "9/9 launch checks"
+        "done": false,
+        "evidence": "1/9 launch checks · missing: Home page answers, Page title, Meta description, Social share image (og:image), robots.txt, sitemap.xml, Privacy page, Terms page"
       },
       {
         "id": "price",
@@ -88,15 +88,15 @@
       }
     ],
     "next": {
-      "id": "payments",
-      "label": "Stripe product created and mapped to the repo in RepoHQ",
-      "owner": "david"
+      "id": "legal",
+      "label": "Privacy policy and terms pages",
+      "owner": "agent"
     },
-    "done": 7,
+    "done": 5,
     "total": 10,
     "buyer": "A dog or cat owner who posts their pet often on Instagram, TikTok or Reddit, or a friend or relative buying that owner a funny gift in the Oct–Dec gift season",
     "price": "$9 once",
-    "updatedAt": "2026-12-27T01:15:18.646Z"
+    "updatedAt": "2026-12-28T01:35:27.475Z"
   },
   "revenue": {
     "mrr": 0,
