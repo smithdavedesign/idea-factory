@@ -1508,6 +1508,20 @@
       "postUrl": "https://x.com/botchelorLLC/status/2137223043978235924",
       "postedAt": "2026-12-27T16:24:31.625Z",
       "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #283 on his phone; link tagged utm_content=x."
+    },
+    {
+      "channel": "Bluesky",
+      "url": null,
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n5qodd64pf2f",
+      "postedAt": "2026-12-28T17:33:32.668Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #293 on his phone; link tagged utm_content=bluesky."
+    },
+    {
+      "channel": "X",
+      "url": null,
+      "postUrl": "https://x.com/botchelorLLC/status/2137603107131670752",
+      "postedAt": "2026-12-28T17:34:59.903Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #294 on his phone; link tagged utm_content=x."
     }
   ]
 }
