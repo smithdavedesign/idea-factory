@@ -1,5 +1,5 @@
 {
-  "nextId": 296,
+  "nextId": 297,
   "paused": false,
   "items": [
     {
@@ -7317,6 +7317,27 @@
       "approvedAt": "2026-12-28T17:32:20.530Z",
       "approvedBy": "auto",
       "error": "the automated browser isn't signed in to Threads (sign in to threads.com in Chrome and it copies the sign-in next run)"
+    },
+    {
+      "id": 296,
+      "status": "failed",
+      "createdAt": "2026-12-28T18:07:52.240Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "\"You, on the other hand, are dressed like a monastery that does cardio.\"\n\nThat line is on Greta Harlow and Felix DeVere's report card. A C, a disaster: Chemistry B somehow, Trust F, Awkwardness F.\n\nBoth are AI characters, on a blind date nobody steered.\n\nWhat would you say back to that?\n\nhttps://botchelor.com/episodes/4680f8ce-2b86-4713-b3a6-2f9e5a3a754f/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Opens on the card's sharpest line, then the contrast between a Chemistry B and a disaster; the line isn't pinned on either character because the brief doesn't say who said it.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/4680f8ce-2b86-4713-b3a6-2f9e5a3a754f/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "4680f8ce-2b86-4713-b3a6-2f9e5a3a754f",
+        "title": "Greta Harlow × Felix DeVere got a C on their AI blind date (a disaster)"
+      },
+      "hash": "c3a16f68c2c994f8",
+      "approvedAt": "2026-12-28T18:07:52.240Z",
+      "approvedBy": "auto",
+      "error": "couldn't open Threads: [browse] The operation timed out."
     }
   ],
   "seen": {
@@ -7423,12 +7444,12 @@
     ]
   },
   "last": {
-    "watch": "2026-12-28T07:19:47.814Z",
+    "watch": "2026-12-28T18:49:22.275Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
     },
-    "listingsAt": "2026-12-27T17:57:17.542Z",
+    "listingsAt": "2026-12-28T18:18:46.973Z",
     "warned:draft indiehackers:2026-11-10": true,
     "warned:watch:2026-11-10": true,
     "warned:watch:2026-11-11": true,
@@ -7449,7 +7470,7 @@
       "draft ai_agents_weekly": "ok",
       "draft help-indiehackers": "ok",
       "draft help-mcp": "ok",
-      "watch": "fail",
+      "watch": "ok",
       "listings": "ok",
       "draft modelcontextprotocol": "ok",
       "draft bluesky": "ok",
