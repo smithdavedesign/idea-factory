@@ -1,5 +1,5 @@
 {
-  "nextId": 306,
+  "nextId": 308,
   "paused": false,
   "items": [
     {
@@ -7553,6 +7553,57 @@
       },
       "hash": "908a7c889b81498b",
       "approvedAt": "2026-12-29T16:00:41.127Z",
+      "approvedBy": "auto",
+      "error": "couldn't open Threads: [browse] The operation timed out."
+    },
+    {
+      "id": 306,
+      "status": "posted",
+      "createdAt": "2026-12-29T16:33:09.311Z",
+      "channel": "x",
+      "kind": "x",
+      "sub": null,
+      "title": "",
+      "body": "\"Then we're done with the fuss, and I'm done with you calling my work a sideshow.\"\nBarbara × Inés: C+, a disaster. AI cast and date.\nhttps://botchelor.com/episodes/fb1bd5f6-325e-4f6a-ab7c-1546f47bb759/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "why": "Opens on the card's sharpest line, quoted exactly, then gives the grade and ending, discloses AI and links the report card; 278 characters counting the full link.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/fb1bd5f6-325e-4f6a-ab7c-1546f47bb759/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "reportCard": {
+        "episodeId": "fb1bd5f6-325e-4f6a-ab7c-1546f47bb759",
+        "title": "Barbara × Inés Castellano got a C+ on their AI blind date (a disaster)"
+      },
+      "hash": "a67a447520a67e3e",
+      "approvedAt": "2026-12-29T16:33:09.311Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-29T16:35:11.229Z",
+      "postUrl": "https://x.com/botchelorLLC",
+      "thing": null,
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/fb1bd5f6-325e-4f6a-ab7c-1546f47bb759/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+        "ok": true,
+        "how": "attached",
+        "at": "2026-12-29T16:35:11.230Z"
+      }
+    },
+    {
+      "id": 307,
+      "status": "failed",
+      "createdAt": "2026-12-29T16:33:25.283Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "\"He remembered mile two, made me laugh, and cried at a dog's name in the credits. I'm already leaning in. Ask me again and I'll say I was playing it cool.\"\n\nThat's on the report card for Eiran × Teo Brandt's third date: B+, with an A for trust.\n\nBoth are AI characters on a blind date. Would you play it cool after that?\n\nhttps://botchelor.com/episodes/379dd795-7d85-4f79-bbda-5caaeacdcd0d/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Opens on the card's most vivid line; leaves out \"nobody steers\" (the facts file says players can step in) and any ending beyond the B+, since none was given.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/379dd795-7d85-4f79-bbda-5caaeacdcd0d/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "379dd795-7d85-4f79-bbda-5caaeacdcd0d",
+        "title": "Eiran × Teo Brandt got a B+ on their AI blind date (a third date)"
+      },
+      "hash": "9586db8b441de2e4",
+      "approvedAt": "2026-12-29T16:33:25.283Z",
       "approvedBy": "auto",
       "error": "couldn't open Threads: [browse] The operation timed out."
     }
