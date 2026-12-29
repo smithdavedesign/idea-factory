@@ -7577,7 +7577,7 @@
     ]
   },
   "last": {
-    "watch": "2026-12-28T23:26:23.133Z",
+    "watch": "2026-12-29T07:25:39.950Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
@@ -7603,7 +7603,7 @@
       "draft ai_agents_weekly": "ok",
       "draft help-indiehackers": "ok",
       "draft help-mcp": "ok",
-      "watch": "fail",
+      "watch": "ok",
       "listings": "ok",
       "draft modelcontextprotocol": "ok",
       "draft bluesky": "ok",
@@ -7643,7 +7643,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-12-28T23:56:38.243Z",
+    "syncAt": "2026-12-29T06:52:48.616Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
@@ -7663,8 +7663,8 @@
     "warned:draft x:2026-11-22": true,
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
-    "newsAt": "2026-12-28T23:56:38.243Z",
-    "asksAt": "2026-12-28T23:56:38.243Z",
+    "newsAt": "2026-12-29T06:21:00.836Z",
+    "asksAt": "2026-12-29T03:37:43.732Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,
