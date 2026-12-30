@@ -1,0 +1,20 @@
+{
+  "_what": "Posts Dave marked as posted on his marketing dashboard. The marketing loop reads this file and logs each one once (bin/idea-market.js, step \"dashboard\"). Written by the dashboard sync; not by hand.",
+  "updatedAt": "2026-12-30T20:34:26.987Z",
+  "marks": [
+    {
+      "id": "seed-bluesky-oc-dec20",
+      "channel": "Bluesky",
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n53irqghac26",
+      "postedAt": "2026-12-20T07:28:18.763Z",
+      "title": "Made a blind-date show for OCs: paste in your character and they go on a short date nobody scripts."
+    },
+    {
+      "id": "seed-tumblr-oc-dec20",
+      "channel": "Tumblr (@botchelor)",
+      "postUrl": "https://www.tumblr.com/botchelor/836503679545868288/i-made-a-silly-thing-for-oc-people-and-id-love",
+      "postedAt": "2026-12-20T07:34:00.000Z",
+      "title": "I made a silly thing for OC people and I'd love for you to try to break it."
+    }
+  ]
+}
