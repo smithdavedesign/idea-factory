@@ -1,5 +1,5 @@
 {
-  "nextId": 315,
+  "nextId": 318,
   "paused": false,
   "items": [
     {
@@ -7754,6 +7754,76 @@
         "how": "native video",
         "at": "2026-12-30T02:39:10.667Z"
       }
+    },
+    {
+      "id": 315,
+      "status": "posted",
+      "createdAt": "2026-12-30T17:35:24.536Z",
+      "channel": "bluesky",
+      "kind": "bluesky",
+      "sub": null,
+      "title": "",
+      "body": "\"Noted. Ninety seconds in and I'm the weather.\"\nFinnian × Marisol's blind date (all AI): C+, a disaster. Chemistry F, awkwardness A-. #OC\nhttps://botchelor.com/episodes/81c38b84-887b-4b9c-bfe8-acba2a503ead/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "why": "Opens on the card's funniest short line, then the verdict and the contrast between an F in chemistry and an A- in awkwardness; about 295 of 300 characters.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/81c38b84-887b-4b9c-bfe8-acba2a503ead/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "reportCard": {
+        "episodeId": "81c38b84-887b-4b9c-bfe8-acba2a503ead",
+        "title": "Finnian Tempest × Marisol Pine got a C+ on their AI blind date (a disaster)"
+      },
+      "hash": "932d12328ebf01f2",
+      "approvedAt": "2026-12-30T17:35:24.538Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-30T17:37:07.619Z",
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n5vphl4oxc2t",
+      "thing": "at://did:plc:wrbm5blnt2i4p5fe7hhdyfzv/app.bsky.feed.post/3n5vphl4oxc2t",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/81c38b84-887b-4b9c-bfe8-acba2a503ead/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+        "ok": true,
+        "how": "link card",
+        "at": "2026-12-30T17:37:07.619Z"
+      }
+    },
+    {
+      "id": 316,
+      "status": "approved",
+      "createdAt": "2026-12-30T17:35:36.799Z",
+      "channel": "x",
+      "kind": "x",
+      "sub": null,
+      "title": "",
+      "body": "Trust: F. Can that still be a slow burn?\nSylvia Crestwell × Solomon Cascade got a C+: just friends. AI characters, AI date.\nhttps://botchelor.com/episodes/875b5e30-e019-42a0-b593-11603ef6abb4/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "why": "Opens on the card's sharpest contrast, an F in trust against a slow-burn ending, then gives the names and verdict and lets the card show the rest.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/875b5e30-e019-42a0-b593-11603ef6abb4/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "reportCard": {
+        "episodeId": "875b5e30-e019-42a0-b593-11603ef6abb4",
+        "title": "Sylvia Crestwell × Solomon Cascade got a C+ on their AI blind date (just friends · a slow burn)"
+      },
+      "hash": "7ba008c028f2be6f",
+      "approvedAt": "2026-12-30T17:35:36.799Z",
+      "approvedBy": "auto"
+    },
+    {
+      "id": 317,
+      "status": "approved",
+      "createdAt": "2026-12-30T17:35:49.117Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "\"Teo Brandt is the first man in a long time who has made me laugh at the wrong moment, and I'm annoyed about how much I liked it.\"\n\nThat's Marisol Pine, on the report card for their 19th date. It got a B+, with an A- for attraction.\n\nBoth are AI characters, on a blind date nobody steers.\n\nhttps://botchelor.com/episodes/1f497c6c-1585-46c7-8a55-baf12a302e68/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Opens on Marisol's annoyed admission, then gives the grade and the AI context; it states no ending because none was supplied.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/1f497c6c-1585-46c7-8a55-baf12a302e68/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "1f497c6c-1585-46c7-8a55-baf12a302e68",
+        "title": "Marisol Pine × Teo Brandt got a B+ on their AI blind date (a 19th date)"
+      },
+      "hash": "51968381c11f92c1",
+      "approvedAt": "2026-12-30T17:35:49.117Z",
+      "approvedBy": "auto"
     }
   ],
   "seen": {
@@ -7860,7 +7930,7 @@
     ]
   },
   "last": {
-    "watch": "2026-12-29T23:10:59.303Z",
+    "watch": "2026-12-30T17:37:00.715Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
@@ -7886,7 +7956,7 @@
       "draft ai_agents_weekly": "ok",
       "draft help-indiehackers": "ok",
       "draft help-mcp": "ok",
-      "watch": "fail",
+      "watch": "ok",
       "listings": "ok",
       "draft modelcontextprotocol": "ok",
       "draft bluesky": "ok",
@@ -7926,7 +7996,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-12-30T01:11:01.702Z",
+    "syncAt": "2026-12-30T10:35:31.487Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
@@ -7946,8 +8016,8 @@
     "warned:draft x:2026-11-22": true,
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
-    "newsAt": "2026-12-30T00:41:00.357Z",
-    "asksAt": "2026-12-30T01:11:01.702Z",
+    "newsAt": "2026-12-30T17:35:07.666Z",
+    "asksAt": "2026-12-30T17:35:07.666Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,
@@ -8009,7 +8079,8 @@
     "warned:news:2026-12-27": true,
     "warned:sync:2026-12-27": true,
     "warned:watch:2026-12-28": true,
-    "warned:watch:2026-12-29": true
+    "warned:watch:2026-12-29": true,
+    "warned:watch:2026-12-30": true
   },
   "newsHold": {
     "name": "Character.AI",
