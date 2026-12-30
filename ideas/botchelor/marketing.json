@@ -500,6 +500,10 @@
   "threads": {
     "handle": "botchelor"
   },
+  "dashboard": {
+    "marksUrl": "https://raw.githubusercontent.com/smithdavedesign/idea-factory/dashboard-posted/ideas/botchelor/dashboard-posted.json"
+  },
+  "_dashboard_why": "dashboard: David's marketing board (a private page he asked for on 2026-12-30, tied to this loop). The board reads this folder's queue and launch log from GitHub. What he marks as posted there is written to dashboard-posted.json on the side branch `dashboard-posted`, and every tick logs each new mark once (lib/market.js dashboardMarks), so a hand post counts toward its channel's cooldown and shows on the public log. Remove `marksUrl` to switch it off.",
   "publicLog": true,
   "_publicLog_why": "publicLog: send this calendar, every post and `spend` to botchelor.com/marketing every 3 hours (lib/market-sync.js; David 2026-11-15 'full transparency'). Only `publicNote`, `skipped[].why`, `spend` and `upcoming` text is shown; `note`/`angle` stay private.",
   "skipped": [

@@ -9,6 +9,7 @@
 //   node bin/idea-market.js list [slug]     the open drafts
 //   node bin/idea-market.js stats [slug]    read how the posts do now (tick: once a day) and print views per post
 //   node bin/idea-market.js covers [slug]   set the cover of every posted Short that has none (tick: once a day)
+//   node bin/idea-market.js dashboard [slug]   log what David marked as posted on his marketing board (tick: every run)
 //
 // Every post but Reddit carries a picture (lib/market-media.js): the video kit's cover, or the linked page's og:image.
 //
@@ -532,7 +533,7 @@ async function publish(ctx, item, reddit) {
   return res;
 }
 
-function logPost(ctx, item, ch) {
+function logPost(ctx, item, ch, { byHand = false } = {}) {
   const file = path.join(ctx.dir, 'launch-log.json');
   const log = readJson(file, { posts: [] });
   (log.posts ||= []).push({
@@ -540,10 +541,51 @@ function logPost(ctx, item, ch) {
     url: ch.sub ? `https://www.reddit.com/r/${ch.sub}/` : null,
     postUrl: item.postUrl || null,
     postedAt: item.postedAt,
-    note: `Posted by the marketing loop (bin/idea-market.js) after David approved draft #${item.id} on his phone${item.flair ? `; flair "${item.flair}"` : ''}; link tagged utm_content=${ch.id}.`,
+    note: `${byHand ? `Posted by David by hand (draft #${item.id}); marked on his marketing board` : `Posted by the marketing loop (bin/idea-market.js) after David approved draft #${item.id} on his phone`}${item.flair ? `; flair "${item.flair}"` : ''}; link tagged utm_content=${ch.id}.`,
   });
   writeJson(file, log);
   ctx.launchLog = log;
+}
+
+/** A draft David posted himself: "mk done <n> <link>", or a mark on his marketing board. */
+function markDone(ctx, item, { url, at, byHand = false } = {}) {
+  item.status = 'posted';
+  item.postedAt = at || new Date().toISOString();
+  if (url && /^https?:\/\//.test(url)) item.postUrl = url.split(/\s/)[0];
+  const ch = channelOf(ctx, item.channel) || { id: item.channel, kind: item.kind };
+  if (!item.replyTo && !item.helpOn) logPost(ctx, item, ch, { byHand });
+}
+
+/**
+ * The marketing board's marks (marketing.json `dashboard.marksUrl`; lib/market.js `dashboardMarks`): what David
+ * marked as posted on his board is logged here once, so a channel he posted to by hand isn't drafted again before
+ * its cooldown is up and the public log shows the post. Reads one small file; posts nothing.
+ */
+async function dashboardStep(ctx, now = new Date()) {
+  const url = ctx.cfg.dashboard?.marksUrl;
+  if (!url) return null;
+  const raw = await io.fetchDashboardMarks(url);
+  if (!raw) return null;
+  const seen = (ctx.queue.seen.dashboard ||= []);
+  const plan = M.dashboardMarks(raw, { queue: ctx.queue, launchLog: ctx.launchLog, seen, now });
+  if (!plan.seen.length) return plan;
+  for (const d of plan.done) markDone(ctx, d.item, { url: d.url, at: d.postedAt, byHand: true });
+  if (plan.log.length) {
+    const file = path.join(ctx.dir, 'launch-log.json');
+    const log = readJson(file, { posts: [] });
+    (log.posts ||= []).push(...plan.log.map((l) => l.entry));
+    writeJson(file, log);
+    ctx.launchLog = log;
+  }
+  ctx.queue.seen.dashboard = [...seen, ...plan.seen].slice(-1000);
+  saveQueue(ctx);
+  const n = plan.done.length + plan.log.length;
+  if (n) {
+    const what = [...plan.done.map((d) => `#${d.item.id} ${d.url}`), ...plan.log.map((l) => `${l.entry.channel} ${l.entry.postUrl}`)];
+    emit({ component: 'market', event: 'dashboard', status: 'ok', subject: { idea: ctx.cfg.slug }, message: `logged ${n} post${n === 1 ? '' : 's'} David marked on his marketing board: ${what.join(', ').slice(0, 300)}` });
+    io.tell(`👍 Logged from your marketing board:\n${what.map((w) => `· ${w}`).join('\n')}`);
+  }
+  return plan;
 }
 
 const needsReddit = (item) => Boolean(item.replyTo) || String(item.kind || '').startsWith('reddit');
@@ -859,11 +901,7 @@ async function handleReply(ctx, text, channel, reddit) {
     return say(`⏭ Skipped #${item.id}.`);
   }
   if (r.cmd === 'done') {
-    item.status = 'posted';
-    item.postedAt = new Date().toISOString();
-    if (r.text && /^https?:\/\//.test(r.text)) item.postUrl = r.text.split(/\s/)[0];
-    const ch = channelOf(ctx, item.channel) || { id: item.channel, kind: item.kind };
-    if (!item.replyTo && !item.helpOn) logPost(ctx, item, ch);
+    markDone(ctx, item, { url: r.text });
     saveQueue(ctx);
     return say(`👍 Logged #${item.id} as posted${item.postUrl ? ` (${item.postUrl})` : ''}.`);
   }
@@ -986,6 +1024,10 @@ async function tick(slug, now = new Date()) {
 
   await step('post', () => postApproved(ctx, reddit, now), { logsItself: true });
 
+  // What David marked as posted on his marketing board, before anything is drafted: a hand post counts toward
+  // its channel's cooldown.
+  if (ctx.cfg.dashboard?.marksUrl) await step('dashboard', () => dashboardStep(ctx, now));
+
   // Drafts nobody answered for 3 days expire, so their channel can come due again.
   for (const it of ctx.queue.items) if (['sent', 'drafted'].includes(it.status) && now - Date.parse(it.sentAt || it.createdAt) > EXPIRE_AFTER_MS) it.status = 'expired';
   saveQueue(ctx);
@@ -1033,6 +1075,13 @@ async function main() {
       console.log(JSON.stringify(await syncMarketing(ctx, reddit)));
       return 'done';
     }
+    if (cmd === 'dashboard') {
+      // Read the marketing board's marks now (the tick does it every run) and print what was logged.
+      const ctx = load(slug);
+      const plan = await dashboardStep(ctx);
+      console.log(plan ? JSON.stringify({ done: plan.done.map((d) => `#${d.item.id} ${d.url}`), logged: plan.log.map((l) => `${l.entry.channel} ${l.entry.postUrl}`) }) : 'no marks file (set dashboard.marksUrl in marketing.json, or nothing is marked yet)');
+      return 'done';
+    }
     if (cmd === 'stats') {
       // Read every recent post's numbers now (the tick does it once a day) and print them.
       const ctx = load(slug);
@@ -1075,4 +1124,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { draftPrompt, writeDraft, load, handleReply, tick, drain, cutKit, followKit, findReportCard };
+module.exports = { draftPrompt, writeDraft, load, handleReply, tick, drain, cutKit, followKit, findReportCard, dashboardStep };

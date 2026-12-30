@@ -44,5 +44,6 @@ r/SillyTavernAI (open source or self-hosted only), r/JanitorAI_Official, r/aipar
 r/InternetIsBeautiful, r/webgames.
 
 ## After you post
-Tell Claude the links (or reply `mk done <n> <link>` to the loop's reminder) and they go into launch-log.json, so
-visits trace back to the post.
+Mark it on the marketing board with its link (the board's sync hands it to the loop, which logs it on its next run),
+or reply `mk done <n> <link>` to the loop's reminder. Either way it goes into launch-log.json, so visits trace back
+to the post and the sub's cooldown starts.
