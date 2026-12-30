@@ -40,15 +40,25 @@ Search Console (2026-11-15): Google knows these pages but hasn't crawled most of
   - JanitorAI: https://botchelor.com/alternatives/janitor-ai
   - SpicyChat: https://botchelor.com/alternatives/spicychat
   - Chai: https://botchelor.com/alternatives/chai
-- Bringing a character over from another app: https://botchelor.com/import
+- Bringing a character over from another app: https://botchelor.com/import (what that page is now: "People leaving Character.AI", below)
 - One link per post, the one that fits; tag it with the channel's utm as usual.
 
+## People leaving Character.AI (updated 2026-12-29 from the live pages; read them again before quoting)
+- https://botchelor.com/import?from=cai opens on a short form since 2026-12-28, "Pick up where you two left off": their name, age, who they are, where you two left off (one thing that happened is plenty) and what they call you. "Have them text me": the character texts first, about where you left off, in a chat that opens on the same page. No account for the first 5 replies; a free account has 15 a day.
+  - All they know is what was written in the form. They're private: nobody else can open their page, and they're on no list until their person puts them on the show. What they know can be read, changed or deleted from the chat.
+  - The older way is still there, folded under the form ("Paste a card, a description or a whole chat instead"): the builder opens filled in and they go on a speed date with the cast (six lines, about two minutes). Don't describe the paste and the date as what the page asks for first: until 2026-12-28 it was, and drafts kept saying so.
+- https://botchelor.com/tools/character-ai-export opens a Character.AI data export in the browser. The export is a password-locked ZIP that some computers can't open; the page reads it on the person's device, so they can read, search and save their chats, or bring someone from them. The file isn't uploaded. Free, no sign-up. The password is usually the account's email address in small letters. From what people have found in theirs: no pictures, and a long chat can be missing messages.
+- https://botchelor.com/guides/save-character-ai is the how-to (News, below).
+- Say every time: PG, no NSFW (a character written for adult chat keeps their personality and loses the scenes); their own characters only (fictional adults, no real people, nobody else's story); not connected to Character.AI, and nothing is fetched from an account there.
+- A good closing question for this path: "did their first text sound like them?"
+
 ## News (dated: don't use a line after its re-check date until someone re-checks it)
-- Character.AI is in a court-supervised Chapter 11 sale (its own blog: https://blog.character.ai/an-update-on-character-ai/ on 2026-10-12, and https://blog.character.ai/chapter-11-update-and-transaction-notice/ on 2026-11-05). Bids were due 2026-11-24 and the auction is set for 2026-12-01. It says that if no bid lets the platform keep running, it will be wound down. For now it says the platform is up and running, and that you can export your data in its app or website. Re-check after 2026-12-01.
+- A court approved Character.AI's sale in December 2026, and the platform is running. In its own words: "the Company anticipates closing the transactions on or about December 31, 2026" (https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/, 2026-12-02) and "most users will be able to access their accounts, characters and chat histories without interruption" (https://blog.character.ai/character-ai-receives-court-approval-for-sales-to-smirks-and-pangs-and-disney/, 2026-12-17). Both sentences read on its blog 2026-12-29; its newest post then was the buyer's answers of 2026-12-22 (https://blog.character.ai/answers-to-frequently-asked-questions-from-smirks-and-pangs/). Re-check after 2027-01-02, and whenever its blog posts again.
+  - What the court's order says about chats is on our two pages, each line with its link (read there 2026-12-27): a person's chats are kept only when that person says yes, and chats with characters that pose as a therapist, doctor or lawyer aren't moved. Don't restate the order from memory: link the guide.
   - Our page https://botchelor.com/alternatives/character-ai quotes what it said, with links, and lists 9 other apps with their prices and rules. Link that page in threads about it.
   - Its own help page (https://support.character.ai/hc/en-us/articles/56967715028891-How-do-I-download-my-data, checked 2026-11-23): Export Data is under Profile Settings → Account → Manage Account & Data (web) or Settings → Legal & Privacy (app); "exports can take 3-4 weeks to process", and the emailed link works for 7 days. It doesn't say what the export contains. So the useful advice is: request the export today, and copy each character's fields and the chats you care about by hand too.
-  - Our how-to page (live 2026-11-23): https://botchelor.com/guides/save-character-ai : request the export today, copy each character's fields, save the chats you care about, then bring a character over. Every quote links Character.AI's own page. Link it first in threads where people ask how to keep their characters; it's useful whether or not they try Botchelor.
-  - How to talk about it: help people keep what they made (copy each character's creator fields: Name, Tagline, Description, Greeting, Definition). Quote only what Character.AI has said, with its date. Never gloat, never guess who buys it or what happens next, and never say it is shutting down.
+  - Our how-to page (live 2026-11-23; "What happens to your chats there" added 2026-12-27): https://botchelor.com/guides/save-character-ai : request the export today, copy each character's fields, save the chats you care about, then bring a character over. Every quote links Character.AI's own page or the court's order. Link it first in threads where people ask how to keep their characters; it's useful whether or not they try Botchelor.
+  - How to talk about it: help people keep what they made (copy each character's creator fields: Name, Tagline, Description, Greeting, Definition). Quote only what Character.AI has said, with its date. Never gloat, never guess what happens next, and never say it is shutting down. Its posts name the buyers; say "the new owner" and say nothing about them.
 
 ## Other apps people ask about (for replies to "which app?" threads; name them fairly, never knock them)
 Prices from the US App Store, checked 2026-12-09. Say "about" and don't quote a price you can't see here.
@@ -67,14 +77,14 @@ Where Botchelor fits: someone who wants to watch something (the free show), a da
 - Companion chat past 15 replies a day costs $9.99/month (after a 1-day free trial).
 
 ## Support
-- Discord: https://discord.gg/8VDdRF9YU (feedback, bugs, sharing dates).
+- Discord: https://discord.gg/dpqPgpmt9D (feedback, bugs, sharing dates). This invite never expires (made 2026-12-29; the first one, 8VDdRF9YU, had expired: never use that one).
 - support@botchelor.com, or a reply to the post.
 - Questions people ask: https://botchelor.com/faq · where each kind of question goes: https://botchelor.com/contact
 - Press kit (boilerplate, facts, logo, screenshots, colours): https://botchelor.com/press
 - Security reports: https://botchelor.com/security (and /.well-known/security.txt)
 
 ## Our accounts
-- Reddit u/Outside_Sir_9341 · X @botchelorLLC · Bluesky @botchelor.bsky.social · TikTok @botchelorcom · Discord https://discord.gg/8VDdRF9YU
+- Reddit u/Outside_Sir_9341 · X @botchelorLLC · Bluesky @botchelor.bsky.social · TikTok @botchelorcom · Discord https://discord.gg/dpqPgpmt9D
 
 ## What David can speak to (help answers only)
 
