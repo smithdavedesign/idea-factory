@@ -7732,7 +7732,7 @@
     },
     {
       "id": 314,
-      "status": "approved",
+      "status": "posted",
       "createdAt": "2026-12-30T02:25:30.568Z",
       "channel": "threads_video",
       "kind": "threads",
@@ -7743,7 +7743,17 @@
       "kitDir": "/Users/davidsmith/BotchelorClips/posts/2026-12-30-teo-brandt-ine-s-castellano",
       "hash": "53b943bb1822cb7e",
       "approvedAt": "2026-12-30T02:25:30.569Z",
-      "approvedBy": "auto"
+      "approvedBy": "auto",
+      "postedAt": "2026-12-30T02:39:10.656Z",
+      "postUrl": "https://www.threads.com/@botchelor/post/DhjmSLmsMBR",
+      "thing": "17995206069089173",
+      "image": {
+        "source": "kit",
+        "kit": "2026-12-30-teo-brandt-ine-s-castellano",
+        "ok": true,
+        "how": "native video",
+        "at": "2026-12-30T02:39:10.667Z"
+      }
     }
   ],
   "seen": {
