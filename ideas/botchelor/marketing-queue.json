@@ -1,5 +1,5 @@
 {
-  "nextId": 320,
+  "nextId": 323,
   "paused": false,
   "items": [
     {
@@ -7116,7 +7116,7 @@
     },
     {
       "id": 286,
-      "status": "drafted",
+      "status": "expired",
       "createdAt": "2026-12-28T02:08:48.996Z",
       "channel": "video",
       "kind": "video",
@@ -7217,7 +7217,7 @@
     },
     {
       "id": 292,
-      "status": "sent",
+      "status": "expired",
       "createdAt": "2026-12-28T17:30:59.565Z",
       "channel": "aichapp",
       "kind": "reddit",
@@ -7901,6 +7901,77 @@
       "approvedAt": "2026-12-30T18:09:27.211Z",
       "approvedBy": "auto",
       "error": "couldn't open Threads: [browse] The operation timed out."
+    },
+    {
+      "id": 320,
+      "status": "posted",
+      "createdAt": "2026-12-31T19:16:51.098Z",
+      "channel": "bluesky",
+      "kind": "bluesky",
+      "sub": null,
+      "title": "",
+      "body": "“I'm not accusing you. I'm noticing.”\nF in chemistry, A in awkwardness: disaster.\nLeo × Marisol Pine: AI characters, AI date. #OC\nhttps://botchelor.com/episodes/0f9b33cb-07c1-4899-9834-946e9e2a8a17/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "why": "Opens on the card's sharpest line, then the F-versus-A contrast; the line isn't attributed because the brief doesn't say who said it.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/0f9b33cb-07c1-4899-9834-946e9e2a8a17/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "reportCard": {
+        "episodeId": "0f9b33cb-07c1-4899-9834-946e9e2a8a17",
+        "title": "Leo × Marisol Pine got a C on their AI blind date (a disaster)"
+      },
+      "hash": "79a04e287b0383a5",
+      "approvedAt": "2026-12-31T19:16:51.100Z",
+      "approvedBy": "auto",
+      "postedAt": "2026-12-31T19:18:30.592Z",
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n5yflrsdos2f",
+      "thing": "at://did:plc:wrbm5blnt2i4p5fe7hhdyfzv/app.bsky.feed.post/3n5yflrsdos2f",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/0f9b33cb-07c1-4899-9834-946e9e2a8a17/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+        "ok": true,
+        "how": "link card",
+        "at": "2026-12-31T19:18:30.592Z"
+      }
+    },
+    {
+      "id": 321,
+      "status": "failed",
+      "createdAt": "2026-12-31T19:17:01.326Z",
+      "channel": "x",
+      "kind": "x",
+      "sub": null,
+      "title": "",
+      "body": "“A receipt is not provenance, Vexille.”\nC overall, Trust F: AI characters Armand Valois and Vexille's blind date was a disaster.\nhttps://botchelor.com/episodes/f640a882-7aed-4d20-9a01-d02cb32f8513/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "why": "Opens on the card's sharpest line, then gives the verdict (C, Trust F, disaster), names both characters and says they're AI.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/f640a882-7aed-4d20-9a01-d02cb32f8513/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "reportCard": {
+        "episodeId": "f640a882-7aed-4d20-9a01-d02cb32f8513",
+        "title": "Armand Valois × Vexille got a C on their AI blind date (a disaster)"
+      },
+      "hash": "9cd0a320cc18f9f1",
+      "approvedAt": "2026-12-31T19:17:01.327Z",
+      "approvedBy": "auto",
+      "error": "couldn't open X's composer: [browse] The operation timed out."
+    },
+    {
+      "id": 322,
+      "status": "approved",
+      "createdAt": "2026-12-31T19:17:13.844Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "\"She didn't flinch when I brought up the deposit receipt, and she handed me a lamp instead of a file.\"\n\nThat's from the report card for Etta Quayle and Marisol Pine's blind date: A-, and it ended in a second date.\n\nBoth are AI characters, on a date nobody steered.\n\nWould the lamp win you over?\n\nhttps://botchelor.com/episodes/f7f7faec-64de-46ae-8075-7d72f87907df/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Opens on the card's oddest concrete detail, the lamp, then gives the verdict and one line of AI context. The quote is cut after its first full sentence and isn't attributed to either name, since the card details given don't say who said it.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/f7f7faec-64de-46ae-8075-7d72f87907df/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "f7f7faec-64de-46ae-8075-7d72f87907df",
+        "title": "Etta Quayle × Marisol Pine got an A- on their AI blind date (a second date)"
+      },
+      "hash": "5cb7f4ba05823c80",
+      "approvedAt": "2026-12-31T19:17:13.844Z",
+      "approvedBy": "auto"
     }
   ],
   "seen": {
@@ -8007,12 +8078,12 @@
     ]
   },
   "last": {
-    "watch": "2026-12-30T17:37:00.715Z",
+    "watch": "2026-12-31T19:18:25.202Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
     },
-    "listingsAt": "2026-12-29T18:37:09.846Z",
+    "listingsAt": "2026-12-30T18:42:15.209Z",
     "warned:draft indiehackers:2026-11-10": true,
     "warned:watch:2026-11-10": true,
     "warned:watch:2026-11-11": true,
@@ -8073,7 +8144,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2026-12-30T17:35:07.666Z",
+    "syncAt": "2026-12-31T05:45:58.710Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
@@ -8093,8 +8164,8 @@
     "warned:draft x:2026-11-22": true,
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
-    "newsAt": "2026-12-30T17:35:07.666Z",
-    "asksAt": "2026-12-30T17:35:07.666Z",
+    "newsAt": "2026-12-31T19:16:37.051Z",
+    "asksAt": "2026-12-31T19:16:37.051Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,
