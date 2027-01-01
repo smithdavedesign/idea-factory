@@ -8485,7 +8485,7 @@
       "remind aichapp": "ok",
       "draft sideproject": "ok",
       "ask-watch": "fail",
-      "dashboard": "fail"
+      "dashboard": "ok"
     },
     "report": "2026-12-28",
     "warned:draft help-indiehackers:2026-11-13": true,
