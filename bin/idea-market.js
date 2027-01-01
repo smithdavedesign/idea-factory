@@ -133,6 +133,7 @@ function draftPrompt(ctx, ch, { rules = [], thread, previous, change, reply, hel
     if (recent.length) parts.push(`Our earlier posts there (don't repeat them; say what's new):\n${recent.join('\n')}`);
     parts.push(`Include this exact link once, unchanged: ${M.utmLink(ctx.cfg, ch, reportCard ? M.reportCardPath(reportCard.episodeId) : ch.path)}`);
     if (ch.kind === 'bluesky' || ch.kind === 'x' || ch.kind === 'threads') parts.push(`At most ${{ x: 280, bluesky: 300, threads: 500 }[ch.kind]} characters including the link. Title: "".`);
+    if (ch.kind === 'x') parts.push('No hashtag at the end of a line.');
     if (ch.kind === 'reddit-thread' || ch.kind === 'discord') parts.push('Title: "" (a comment or announcement has none).');
     if (ch.kind === 'hn') parts.push('Hacker News is plain text: no Markdown, no emoji, no hype words. The title starts "Show HN: " and stays under 80 characters. Put the link as the body\'s first line (David pastes it into HN\'s URL field) and then the text, which HN shows as the first comment.');
   }
@@ -412,6 +413,7 @@ async function draftChannel(ctx, ch, reddit) {
   // (2026-11-11: X's draft was over 280 characters and nothing went out on X that day).
   const over = M.checkDraft({ kind: ch.kind, title: d.title, body: d.body }).find((e) => /longer than/.test(e));
   if (over) d = await writeDraft(ctx, ch, { rules, thread, reportCard, previous: d, change: `It is too long: ${over}. Cut it to fit, keeping the link exactly as it is.` });
+  if (ch.kind === 'x') d.body = M.dropLineEndHashtags(d.body);
   const item = M.addItem(ctx.queue, {
     channel: ch.id, kind: ch.kind, sub: ch.sub || null, title: d.title, body: d.body, why: d.why || null, flair: ch.flair || null, link: M.utmLink(ctx.cfg, ch, linkPath),
     ...(thread ? { thread } : {}), ...(reportCard ? { reportCard: { episodeId: reportCard.episodeId, title: reportCard.title } } : {}),
@@ -617,8 +619,8 @@ async function postApproved(ctx, reddit, now = new Date()) {
         // posting; a browser that won't start skips only what needs it (Bluesky, Shorts and Reels still go out); a
         // Reddit block (an HTML 403 instead of JSON) holds this run's other Reddit items and waits up to a day.
         const again = String(item.error || '').startsWith('waiting for the next run: Reddit blocked');
-        // TikTok's page stopped before Post: the same item goes again next run, a counted number of times (M.TIKTOK_RETRIES).
-        if (wait === 'tiktok') item.postTries = (item.postTries || 0) + 1;
+        // X or Threads didn't open in time, or TikTok's page stopped before Post: the same item goes again next run, a counted number of times (M.PAGE_RETRIES, M.TIKTOK_RETRIES).
+        if (wait === 'tiktok' || wait === 'page') item.postTries = (item.postTries || 0) + 1;
         item.error = `waiting for the next run: ${String(e.message || e)}`;
         saveQueue(ctx);
         const why = {
@@ -626,6 +628,7 @@ async function postApproved(ctx, reddit, now = new Date()) {
           browser: 'the browser is unavailable',
           reddit: `Reddit blocked the request (${String(e.message || e).replace(/^.*?\((HTTP[^)]*)\).*$/, '$1')})`,
           tiktok: `TikTok's page stopped before Post (${String(e.message || e).split('\n')[0].slice(0, 140)}), try ${item.postTries} of ${M.TIKTOK_RETRIES + 1}`,
+          page: `the page didn't open in time, try ${item.postTries} of ${M.PAGE_RETRIES + 1}`,
         }[wait];
         emit({ component: 'market', event: 'post', status: wait === 'budget' ? 'ok' : wait === 'reddit' && !again ? 'warn' : 'info', subject: { idea: ctx.cfg.slug, channel: item.channel }, message: `#${item.id} ${item.channel}: ${why}, posting next run` });
         if (wait === 'budget') break;

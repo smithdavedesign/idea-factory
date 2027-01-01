@@ -192,6 +192,15 @@ function runSmoke(prUrl) {
   }
 }
 
+/**
+ * The ideas whose marketing records changed on disk (pure), from `git status --porcelain`. The marketing loop writes
+ * them and never commits. They used to wait for an idea's state to change too: on 2026-12-30 RepoHQ's database was
+ * over its quota, no state changed, and a day of the loop's work never reached the repo.
+ */
+function marketingSlugs(porcelain) {
+  return [...new Set([...String(porcelain || '').matchAll(/ideas\/([^/\s"]+)\/(?:marketing[\w-]*|launch-log)\.json"?$/gm)].map((m) => m[1]))];
+}
+
 function commitRecord(message) {
   try {
     // PLAYBOOK.md: the growth loop proposes rules there from kept experiments.
@@ -1026,7 +1035,11 @@ async function tick({ forceDaily = false, forceGrowth = false } = {}) {
   }
 
   // 6. Commit the record.
-  if (changed.size) out.commit = commitRecord(`pipeline: ${[...changed].join(', ')}`);
+  try {
+    const marketing = marketingSlugs(pub.git(['status', '--porcelain', '--', 'ideas'])).filter((s) => !changed.has(s));
+    const what = [...changed, ...marketing.map((s) => `${s} marketing`)];
+    if (what.length) out.commit = commitRecord(`pipeline: ${what.join(', ')}`);
+  } catch (e) { fail('commit', e); } // a failed push goes out with the next commit
 
   // 7. The record → RepoHQ's Ideas page, and the heartbeat.
   await syncRepoHQ();
@@ -1044,7 +1057,7 @@ async function tick({ forceDaily = false, forceGrowth = false } = {}) {
 }
 
 // `policy` is exported so the tick tests can change a setting (policy.build.startNew) for one test.
-module.exports = { applyDecision, dailyDue, buildable, tick, policy };
+module.exports = { applyDecision, dailyDue, buildable, tick, policy, marketingSlugs };
 
 if (require.main === module) {
   const [cmd, ...rest] = process.argv.slice(2);
