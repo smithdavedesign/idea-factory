@@ -8416,7 +8416,7 @@
     ]
   },
   "last": {
-    "watch": "2027-01-01T14:08:28.920Z",
+    "watch": "2027-01-01T17:17:25.578Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
@@ -8472,7 +8472,7 @@
       "ask-watch": "fail",
       "dashboard": "ok"
     },
-    "report": "2026-12-14",
+    "report": "2026-12-28",
     "warned:draft help-indiehackers:2026-11-13": true,
     "warned:watch:2026-11-13": true,
     "warned:watch:2026-11-14": true,
