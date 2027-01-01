@@ -333,8 +333,8 @@ test('the loop has words for every reason postRetryLater gives for waiting', () 
   const src = require('node:fs').readFileSync(require('node:path').join(__dirname, '..', 'bin', 'idea-market.js'), 'utf8');
   const map = /const why = \{([\s\S]*?)\}\[wait\];/.exec(src);
   assert.ok(map, 'the why map is in postApproved');
-  for (const reason of ['budget', 'browser', 'reddit', 'tiktok']) assert.match(map[1], new RegExp(`\\b${reason}:`), reason);
-  assert.match(src, /if \(wait === 'tiktok'\) item\.postTries = \(item\.postTries \|\| 0\) \+ 1;/);
+  for (const reason of ['budget', 'browser', 'reddit', 'tiktok', 'page']) assert.match(map[1], new RegExp(`\\b${reason}:`), reason);
+  assert.match(src, /if \(wait === 'tiktok' \|\| wait === 'page'\) item\.postTries = \(item\.postTries \|\| 0\) \+ 1;/);
 });
 
 // ─── 2026-11-14: the daily clip is daily ───────────────────────────────────────────────────────────────────
