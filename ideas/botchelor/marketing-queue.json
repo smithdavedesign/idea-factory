@@ -1,5 +1,5 @@
 {
-  "nextId": 334,
+  "nextId": 337,
   "paused": false,
   "items": [
     {
@@ -8224,6 +8224,87 @@
       "approvedAt": "2027-01-01T16:10:09.000Z",
       "approvedBy": "auto",
       "error": "the automated browser isn't signed in to Threads (sign in to threads.com in Chrome and it copies the sign-in next run)"
+    },
+    {
+      "id": 334,
+      "status": "posted",
+      "createdAt": "2027-01-01T16:42:47.129Z",
+      "channel": "bluesky",
+      "kind": "bluesky",
+      "sub": null,
+      "title": "",
+      "body": "Who would water Inés's fig? Teo asked.\nTeo Brandt × Inés Castellano: B+, with an A in Trust. The characters and date are AI. #OC\nhttps://botchelor.com/episodes/8aa799e9-9a04-4235-a1aa-189c7138e723/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "why": "Opens on the card's oddest, funniest detail (the fig), then gives the verdict and lets the card show the rest.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/8aa799e9-9a04-4235-a1aa-189c7138e723/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+      "reportCard": {
+        "episodeId": "8aa799e9-9a04-4235-a1aa-189c7138e723",
+        "title": "Teo Brandt × Inés Castellano got a B+ on their AI blind date (a 22nd date)"
+      },
+      "hash": "f51134aa887a4f22",
+      "approvedAt": "2027-01-01T16:42:47.130Z",
+      "approvedBy": "auto",
+      "postedAt": "2027-01-01T16:43:14.018Z",
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n62nf27wd726",
+      "thing": "at://did:plc:wrbm5blnt2i4p5fe7hhdyfzv/app.bsky.feed.post/3n62nf27wd726",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/8aa799e9-9a04-4235-a1aa-189c7138e723/report-card?utm_source=bluesky&utm_medium=social&utm_campaign=season1&utm_content=bluesky",
+        "ok": true,
+        "how": "link card",
+        "at": "2027-01-01T16:43:14.018Z"
+      }
+    },
+    {
+      "id": 335,
+      "status": "posted",
+      "createdAt": "2027-01-01T16:42:57.717Z",
+      "channel": "x",
+      "kind": "x",
+      "sub": null,
+      "title": "",
+      "body": "\"I like you more for that, which is inconvenient, since I'm meant to be unbothered.\"\nB+: Teo Brandt × Marisol Pine. AI cast and date.\nhttps://botchelor.com/episodes/d4397764-cfdf-46c0-a5b8-0c852249584c/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "why": "Opens on the card's most disarming line, then gives the B+ verdict and both names; the line isn't attributed because the card details don't say who said it.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/d4397764-cfdf-46c0-a5b8-0c852249584c/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "reportCard": {
+        "episodeId": "d4397764-cfdf-46c0-a5b8-0c852249584c",
+        "title": "Teo Brandt × Marisol Pine got a B+ on their AI blind date (an 18th date)"
+      },
+      "hash": "052ee2691680828e",
+      "approvedAt": "2027-01-01T16:42:57.717Z",
+      "approvedBy": "auto",
+      "postedAt": "2027-01-01T16:44:33.100Z",
+      "postUrl": "https://x.com/botchelorLLC/status/2139039975429881907",
+      "thing": "2139039975429881907",
+      "image": {
+        "source": "og",
+        "page": "https://botchelor.com/episodes/d4397764-cfdf-46c0-a5b8-0c852249584c/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+        "ok": true,
+        "how": "attached",
+        "at": "2027-01-01T16:44:33.100Z"
+      }
+    },
+    {
+      "id": 336,
+      "status": "failed",
+      "createdAt": "2027-01-01T16:43:10.221Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "\"Tallow! Carson, that's practically a confession.\"\n\nAnd it still ended as just friends.\n\nVerity Cogsworth and Carson Vallis, two AI characters on a blind date, got a B: Chemistry C+, Attraction B+, Trust B+, Awkwardness B.\n\nWould you have given them a second date?\n\nhttps://botchelor.com/episodes/2c88022c-9400-426c-a066-7c1452ecdf65/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Opens on the card's quoted line against the just-friends ending; leaves out \"nobody steers\" because the facts file says guests can now step into dates.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/2c88022c-9400-426c-a066-7c1452ecdf65/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "2c88022c-9400-426c-a066-7c1452ecdf65",
+        "title": "Verity Cogsworth × Carson Vallis got a B on their AI blind date (just friends)"
+      },
+      "hash": "8fa289266a5b6c60",
+      "approvedAt": "2027-01-01T16:43:10.221Z",
+      "approvedBy": "auto",
+      "error": "couldn't open Threads: [browse] The operation timed out."
     }
   ],
   "seen": {
@@ -8402,7 +8483,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2027-01-01T13:36:43.416Z",
+    "syncAt": "2027-01-01T16:42:25.435Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
