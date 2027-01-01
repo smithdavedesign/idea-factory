@@ -1,5 +1,5 @@
 {
-  "nextId": 337,
+  "nextId": 338,
   "paused": false,
   "items": [
     {
@@ -7615,7 +7615,7 @@
     },
     {
       "id": 308,
-      "status": "sent",
+      "status": "expired",
       "createdAt": "2026-12-29T17:37:00.426Z",
       "channel": "taaft_thread",
       "kind": "card",
@@ -8305,6 +8305,21 @@
       "approvedAt": "2027-01-01T16:43:10.221Z",
       "approvedBy": "auto",
       "error": "couldn't open Threads: [browse] The operation timed out."
+    },
+    {
+      "id": 337,
+      "status": "sent",
+      "createdAt": "2027-01-01T17:48:00.130Z",
+      "channel": "taaft_thread",
+      "kind": "card",
+      "sub": null,
+      "title": "A blind-date show for your characters, where the AI doesn't get to pick the ending on its own",
+      "body": "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code).\n\nBotchelor is a blind-date show for original characters. You describe a character you made (a fictional adult, no real people), they match with someone, and the date plays out as an episode you watch.\n\nThe part that may interest people here: a rules engine decides the ending before a line is written, and the AI writes the lines on the way there. There is one exception. After the last line, each character is privately asked whether it would see the other again, and on a close call those answers can move the ending one step. You can also step in and play one side yourself, and how you play can move it a step too.\n\nYou get 3 free dates a week, and you don't need an account to start.\n\nThe cons: it's PG only, it's new and small, and the dating pool is mostly the show's own cast. There is also 1-on-1 chat with characters, which has 15 free replies a day. Going past that takes a paid plan at $9.99 a month.\n\nhttps://botchelor.com/?utm_source=card&utm_medium=social&utm_campaign=season1&utm_content=taaft_thread\n\nWould you rather an AI story had its ending fixed by rules, or let the model decide as it goes?",
+      "why": "TAAFT readers compare AI tools, so this leads (after the disclosure) with the one design choice that differs: rules set the ending and the AI writes the lines. It leaves out the finished December season.",
+      "flair": null,
+      "link": "https://botchelor.com/?utm_source=card&utm_medium=social&utm_campaign=season1&utm_content=taaft_thread",
+      "hash": "62be8e444bb693c0",
+      "sentAt": "2027-01-01T17:48:04.893Z"
     }
   ],
   "seen": {
