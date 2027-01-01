@@ -1,5 +1,5 @@
 {
-  "nextId": 331,
+  "nextId": 334,
   "paused": false,
   "items": [
     {
@@ -8166,6 +8166,62 @@
         "how": "native video",
         "at": "2027-01-01T02:29:32.073Z"
       }
+    },
+    {
+      "id": 331,
+      "status": "sent",
+      "createdAt": "2027-01-01T16:09:09.248Z",
+      "channel": "chatbotrefugees_sunday",
+      "kind": "reddit",
+      "sub": "ChatbotRefugees",
+      "title": "I'm the dev: bringing a character over from Character.AI? Now they text you first",
+      "body": "Disclosure: I built this. One-person project, built with AI coding tools (Claude Code).\n\nThis is for your own characters from Character.AI. There's now a short form: their name, age, who they are, and where you two left off. One thing that happened is enough. Then they text you first, in a chat on the same page.\n\nNo account for the first 5 replies. With a free account it's 15 a day, and unlimited is $9.99/month or $59.99/year.\n\nThe limits:\n\n- It's PG. A character written for adult chat keeps their personality and loses the scenes.\n- Your own characters only: fictional adults, no real people.\n- They only know what you put in the form. Nothing is fetched from your Character.AI account.\n- It's a small, new project, and it isn't connected to Character.AI.\n\nhttps://botchelor.com/import?from=cai&utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=chatbotrefugees_sunday\n\nIf you try it: did their first text sound like them?",
+      "hand": true,
+      "flair": "Promotion Sunday",
+      "hash": "010e19857e722c9d",
+      "why": "Promotion Sunday rescue post about what's new since 11-21 (a short form, then the character texts first); post with that flair between Sat 2027-01-02 10:00 and Mon 01-04 11:59 UTC.",
+      "link": "https://botchelor.com/import?from=cai&utm_source=reddit&utm_medium=social&utm_campaign=season1&utm_content=chatbotrefugees_sunday",
+      "sentAt": "2027-01-01T16:09:31.484Z"
+    },
+    {
+      "id": 332,
+      "status": "approved",
+      "createdAt": "2027-01-01T16:09:58.511Z",
+      "channel": "x",
+      "kind": "x",
+      "sub": null,
+      "title": "",
+      "body": "\"Brass can smell a bluff.\"\n\nA-, second date: Zalia Gearwrench × Verity Cogsworth. Both characters and the date are AI. #OC\nhttps://botchelor.com/episodes/2e365a96-79ff-4669-a40c-0186acef8951/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "why": "Opens on the card's own line, quoted exactly without guessing who said it, then gives the grade, ending and both names; nothing about Character.AI.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/2e365a96-79ff-4669-a40c-0186acef8951/report-card?utm_source=x&utm_medium=social&utm_campaign=season1&utm_content=x",
+      "reportCard": {
+        "episodeId": "2e365a96-79ff-4669-a40c-0186acef8951",
+        "title": "Zalia Gearwrench × Verity Cogsworth got an A- on their AI blind date (a second date)"
+      },
+      "hash": "dcf227515bb66b3b",
+      "approvedAt": "2027-01-01T16:09:58.511Z",
+      "approvedBy": "auto"
+    },
+    {
+      "id": 333,
+      "status": "approved",
+      "createdAt": "2027-01-01T16:10:09.000Z",
+      "channel": "threads",
+      "kind": "threads",
+      "sub": null,
+      "title": "",
+      "body": "\"We're two instruments that work, Brig.\"\n\nThat's Dax Veer on a blind date with Brig Ransom. Their report card: Chemistry B+, Attraction A, Trust F. C+ overall, and it ended just friends.\n\nBoth are AI characters, on a date nobody steered.\n\nCan an A for attraction survive an F for trust?\n\nhttps://botchelor.com/episodes/12b77fcd-3369-4841-af30-8caea24b9e4a/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "why": "Opens on the character's own line, then sets the A for attraction against the F for trust as the question; nothing about Character.AI.",
+      "flair": null,
+      "link": "https://botchelor.com/episodes/12b77fcd-3369-4841-af30-8caea24b9e4a/report-card?utm_source=threads&utm_medium=social&utm_campaign=season1&utm_content=threads",
+      "reportCard": {
+        "episodeId": "12b77fcd-3369-4841-af30-8caea24b9e4a",
+        "title": "Brig Ransom × Dax Veer got a C+ on their AI blind date (just friends)"
+      },
+      "hash": "794101c048c19826",
+      "approvedAt": "2027-01-01T16:10:09.000Z",
+      "approvedBy": "auto"
     }
   ],
   "seen": {
@@ -8365,7 +8421,7 @@
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
     "newsAt": "2027-01-01T13:36:43.416Z",
-    "asksAt": "2027-01-01T04:29:40.365Z",
+    "asksAt": "2027-01-01T16:08:36.517Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
     "warned:watch:2026-11-30": true,
