@@ -1643,6 +1643,41 @@
       "postedAt": "2026-12-20T07:34:00.000Z",
       "title": "I made a silly thing for OC people and I'd love for you to try to break it.",
       "note": "Posted by David by hand; marked on his marketing board."
+    },
+    {
+      "channel": "TikTok drafts (@botchelorcom)",
+      "url": null,
+      "postUrl": null,
+      "postedAt": "2027-01-01T02:27:45.007Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #326 on his phone; link tagged utm_content=tiktok_inbox."
+    },
+    {
+      "channel": "Bluesky (video)",
+      "url": null,
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n5z5mjucmn26",
+      "postedAt": "2027-01-01T02:28:25.569Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #327 on his phone; link tagged utm_content=bluesky_video."
+    },
+    {
+      "channel": "X (video)",
+      "url": null,
+      "postUrl": "https://x.com/botchelorLLC/status/2138824689183256759",
+      "postedAt": "2027-01-01T02:28:38.097Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #328 on his phone; link tagged utm_content=x_video."
+    },
+    {
+      "channel": "YouTube Shorts",
+      "url": null,
+      "postUrl": "https://www.youtube.com/shorts/dsU33ZZFvpQ",
+      "postedAt": "2027-01-01T02:28:49.377Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #329 on his phone; link tagged utm_content=youtube_shorts."
+    },
+    {
+      "channel": "Threads (video)",
+      "url": null,
+      "postUrl": "https://www.threads.com/@botchelor/post/DhouxqDhkQf",
+      "postedAt": "2027-01-01T02:29:32.073Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #330 on his phone; link tagged utm_content=threads_video."
     }
   ]
 }
