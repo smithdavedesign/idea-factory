@@ -8245,7 +8245,8 @@
         "https://blog.character.ai/cai-books/",
         "https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/",
         "https://blog.character.ai/character-ai-receives-court-approval-for-sales-to-smirks-and-pangs-and-disney/",
-        "https://blog.character.ai/answers-to-frequently-asked-questions-from-smirks-and-pangs/"
+        "https://blog.character.ai/answers-to-frequently-asked-questions-from-smirks-and-pangs/",
+        "https://blog.character.ai/faq-smirks-and-pangs/"
       ]
     },
     "asks": [
@@ -8331,7 +8332,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2027-01-01T04:29:40.365Z",
+    "syncAt": "2027-01-01T07:31:57.525Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
@@ -8351,7 +8352,7 @@
     "warned:draft x:2026-11-22": true,
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
-    "newsAt": "2027-01-01T01:24:23.363Z",
+    "newsAt": "2027-01-01T07:31:57.525Z",
     "asksAt": "2027-01-01T04:29:40.365Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
@@ -8422,7 +8423,7 @@
     "name": "Character.AI",
     "topic": "Character.AI",
     "title": "Answers to Frequently Asked Questions from Smirks and Pangs",
-    "link": "https://blog.character.ai/answers-to-frequently-asked-questions-from-smirks-and-pangs/",
-    "since": "2026-12-22T23:20:53.988Z"
+    "link": "https://blog.character.ai/faq-smirks-and-pangs/",
+    "since": "2027-01-01T07:31:57.525Z"
   }
 }
