@@ -1692,6 +1692,41 @@
       "postUrl": "https://x.com/botchelorLLC/status/2139039975429881907",
       "postedAt": "2027-01-01T16:44:33.100Z",
       "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #335 on his phone; link tagged utm_content=x."
+    },
+    {
+      "channel": "TikTok drafts (@botchelorcom)",
+      "url": null,
+      "postUrl": null,
+      "postedAt": "2027-01-02T02:12:44.685Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #339 on his phone; link tagged utm_content=tiktok_inbox."
+    },
+    {
+      "channel": "Bluesky (video)",
+      "url": null,
+      "postUrl": "https://bsky.app/profile/botchelor.bsky.social/post/3n63nclxut42f",
+      "postedAt": "2027-01-02T02:14:31.333Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #340 on his phone; link tagged utm_content=bluesky_video."
+    },
+    {
+      "channel": "X (video)",
+      "url": null,
+      "postUrl": "https://x.com/botchelorLLC/status/2139183679872418268",
+      "postedAt": "2027-01-02T02:15:07.822Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #341 on his phone; link tagged utm_content=x_video."
+    },
+    {
+      "channel": "YouTube Shorts",
+      "url": null,
+      "postUrl": "https://www.youtube.com/shorts/vhSew20wYQI",
+      "postedAt": "2027-01-02T02:15:41.170Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #342 on his phone; link tagged utm_content=youtube_shorts."
+    },
+    {
+      "channel": "Threads (video)",
+      "url": null,
+      "postUrl": "https://www.threads.com/@botchelor/post/DhrSHOUC-XH",
+      "postedAt": "2027-01-02T02:16:52.229Z",
+      "note": "Posted by the marketing loop (bin/idea-market.js) after David approved draft #343 on his phone; link tagged utm_content=threads_video."
     }
   ]
 }
