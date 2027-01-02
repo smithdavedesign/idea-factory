@@ -15,7 +15,7 @@ fills a comment.
 
 ## The facts to use
 MARKETING-FACTS.md, "People leaving Character.AI" and "News". In short: `/import?from=cai` is a short form and the
-character texts first (10 replies with no account, 15 a day with a free one); `/tools/character-ai-export` opens the
+character texts first (15 replies with no account, 15 a day with a free one); `/tools/character-ai-export` opens the
 export ZIP in the browser, nothing uploaded; `/guides/save-character-ai` is the how-to. PG, own characters only, not
 connected to Character.AI.
 
