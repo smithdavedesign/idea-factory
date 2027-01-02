@@ -8457,7 +8457,7 @@
       "draft ai_agents_weekly": "ok",
       "draft help-indiehackers": "ok",
       "draft help-mcp": "ok",
-      "watch": "ok",
+      "watch": "fail",
       "listings": "ok",
       "draft modelcontextprotocol": "ok",
       "draft bluesky": "ok",
@@ -8584,7 +8584,8 @@
     "warned:watch:2026-12-29": true,
     "warned:watch:2026-12-30": true,
     "warned:watch:2026-12-31": true,
-    "warned:dashboard:2027-01-01": true
+    "warned:dashboard:2027-01-01": true,
+    "warned:watch:2027-01-01": true
   },
   "newsHold": {
     "name": "Character.AI",
