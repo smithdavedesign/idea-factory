@@ -8563,7 +8563,7 @@
     ]
   },
   "last": {
-    "watch": "2027-01-02T04:53:16.032Z",
+    "watch": "2027-01-02T11:40:21.479Z",
     "listings": {
       "awesome-remote-mcp": "OPEN",
       "lobehub": "live"
@@ -8589,7 +8589,7 @@
       "draft ai_agents_weekly": "ok",
       "draft help-indiehackers": "ok",
       "draft help-mcp": "ok",
-      "watch": "fail",
+      "watch": "ok",
       "listings": "ok",
       "draft modelcontextprotocol": "ok",
       "draft bluesky": "ok",
@@ -8630,7 +8630,7 @@
     "warned:draft chatbotrefugees_sunday:2026-11-15": true,
     "warned:draft help-indiehackers:2026-11-15": true,
     "warned:draft help-mcp:2026-11-15": true,
-    "syncAt": "2027-01-02T08:25:53.522Z",
+    "syncAt": "2027-01-02T11:38:46.131Z",
     "warned:draft help-indiehackers:2026-11-17": true,
     "warned:watch:2026-11-17": true,
     "warned:watch:2026-11-18": true,
