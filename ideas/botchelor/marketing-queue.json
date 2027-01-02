@@ -8589,7 +8589,7 @@
       "draft ai_agents_weekly": "ok",
       "draft help-indiehackers": "ok",
       "draft help-mcp": "ok",
-      "watch": "ok",
+      "watch": "fail",
       "listings": "ok",
       "draft modelcontextprotocol": "ok",
       "draft bluesky": "ok",
@@ -8650,7 +8650,7 @@
     "warned:draft x:2026-11-22": true,
     "warned:draft threads:2026-11-22": true,
     "warned:draft help-mcp:2026-11-22": true,
-    "newsAt": "2027-01-02T02:03:28.649Z",
+    "newsAt": "2027-01-02T08:25:53.522Z",
     "asksAt": "2027-01-02T04:52:07.176Z",
     "warned:asks:2026-11-29": true,
     "warned:watch:2026-11-29": true,
@@ -8717,7 +8717,8 @@
     "warned:watch:2026-12-30": true,
     "warned:watch:2026-12-31": true,
     "warned:dashboard:2027-01-01": true,
-    "warned:watch:2027-01-01": true
+    "warned:watch:2027-01-01": true,
+    "warned:watch:2027-01-02": true
   },
   "newsHold": {
     "name": "Character.AI",
